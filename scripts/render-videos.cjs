@@ -12,11 +12,14 @@ const htmlPath = path.join(root, "site/index.html");
 const {HOME_LAYOUT, SUPPORT_URL, BIBLE_BOOKS, isSleep, scriptureOrder, collections, bookPagePath} = require("./bible-order.cjs");
 const dataset = JSON.parse(fs.readFileSync(path.join(root, "data/videos.json"),"utf8"));
 const merch = JSON.parse(fs.readFileSync(path.join(root, "data/merch.json"),"utf8"));
-// The homepage shows a short, hand-picked set of products with photos, not the whole catalog;
-// the full line stays one click away behind merch.shopUrl.
-if(!Array.isArray(merch.products) || merch.products.length<2 || merch.products.length>8) throw Error("Expected 2-8 featured merch products");
+// The merch page lists every live product. The homepage shop section shows only the
+// featuredIds subset (2–8 visually different pieces). Prices belong on /merch/, not on #shop.
 const SHOP_HOST="web-bible-out-loud.printify.me";
 if(new URL(merch.shopUrl).hostname!==SHOP_HOST) throw Error("Invalid Printify shop URL: "+merch.shopUrl);
+if(merch.merchPageUrl!=="/merch/") throw Error("Merch page URL must be /merch/");
+if(!Array.isArray(merch.products) || merch.products.length<2 || merch.products.length>80) throw Error("Expected 2-80 merch products");
+if(!Array.isArray(merch.featuredIds) || merch.featuredIds.length<2 || merch.featuredIds.length>8) throw Error("Expected 2-8 featured merch products");
+if(new Set(merch.featuredIds).size!==merch.featuredIds.length) throw Error("Duplicate featured merch id");
 for(const product of merch.products){
   if(typeof product.name!=="string" || !product.name.trim() || product.name.length>180) throw Error("Invalid merch name");
   // The displayed name is the storefront title, optionally without the shop-name suffix the
@@ -32,9 +35,24 @@ for(const product of merch.products){
   }
   if(!Number.isInteger(product.imageWidth) || !Number.isInteger(product.imageHeight))
     throw Error("Merch photos need width and height so the grid never shifts: "+product.name);
+  if(!(product.price>0) || !(product.priceWas>0)) throw Error("Merch product is missing a sale and was-price: "+product.name);
 }
-if(new Set(merch.products.map(p=>p.url)).size!==merch.products.length) throw Error("Duplicate featured merch product");
+if(new Set(merch.products.map(p=>p.url)).size!==merch.products.length) throw Error("Duplicate merch product");
+if(new Set(merch.products.map(p=>p.id)).size!==merch.products.length) throw Error("Duplicate merch product id");
+const merchById=Object.fromEntries(merch.products.map(p=>[p.id,p]));
+const featuredMerch=merch.featuredIds.map(id=>{
+  if(!merchById[id]) throw Error("featured merch id is not in products: "+id);
+  return merchById[id];
+});
 if(JSON.stringify(merch).toLowerCase().includes("buymeacoffee")) throw Error("Buy Me a Coffee must not appear in data/merch.json");
+const sale=merch.sale;
+if(!sale || sale.headline!=="CHRISTMAS SALE" || sale.subline!=="The whole shop, now at lower prices.")
+  throw Error("Christmas sale copy in merch.json does not match the approved wording");
+if(sale.verse!=="I bring you good news of great joy which will be to all the people." || sale.verseRef!=="LUKE 2:10")
+  throw Error("Christmas sale verse must be the approved Luke 2:10 line");
+if(/limited time|ends soon|while supplies|countdown|hurry/i.test(JSON.stringify(sale)))
+  throw Error("Sale copy must not use dates or scarcity wording");
+const money=n=>"$"+Number(n).toFixed(2);
 if(!Array.isArray(dataset.videos) || dataset.videos.length<1 || dataset.videos.length>400) throw Error("Expected 1-400 published videos");
 const seen=new Set();
 const videos=dataset.videos.map(v=>{
@@ -133,16 +151,17 @@ const sleepSchema={
 };
 // Each card is the product's own storefront mockup: lazy, sized up front so nothing shifts,
 // WebP first with a JPEG fallback, and alt text that is exactly the product name on the card.
-const shopCards=merch.products.map(product=>
-  '<a class="product" href="'+escape(product.url)+'" target="_blank" rel="noopener noreferrer" data-merch-id="'+escape(product.id)+'">'+
+const productCard=(product, prefix, withPrice)=>
+  '<a class="product" href="'+escape(product.url)+'" target="_blank" rel="noopener noreferrer" data-merch-id="'+escape(product.id)+'">'+ 
   '<span class="product-photo"><picture>'+
-  '<source srcset="'+escape(product.image)+'" type="image/webp">'+
-  '<img src="'+escape(product.imageFallback)+'" alt="'+escape(product.name)+'" loading="lazy" decoding="async" width="'+product.imageWidth+'" height="'+product.imageHeight+'">'+
+  '<source srcset="'+escape(prefix+product.image)+'" type="image/webp">'+
+  '<img src="'+escape(prefix+product.imageFallback)+'" alt="'+escape(product.name)+'" loading="lazy" decoding="async" width="'+product.imageWidth+'" height="'+product.imageHeight+'">'+
   '</picture></span>'+
   '<span class="product-body">'+
   '<span class="product-name">'+escape(product.name)+'</span>'+
-  '<span class="product-action">View product ↗</span></span></a>'
-).join("\n        ");
+  (withPrice?'<span class="product-price"><span class="product-price-now">'+money(product.price)+'</span> <span class="product-price-was">'+money(product.priceWas)+'</span></span>':'')+
+  '<span class="product-action">View product ↗</span></span></a>';
+const shopCards=featuredMerch.map(product=>productCard(product,"",false)).join("\n        ");
 const shopFooter='<p>'+escape(merch.shopFooterNote)+'</p>\n        '+
   '<a class="shop-cta" href="'+escape(merch.shopUrl)+'" target="_blank" rel="noopener noreferrer">'+escape(merch.shopLinkLabel)+'</a>';
 
@@ -164,7 +183,9 @@ function renderSection(s){
       list.map(v=>card(v,cardKind[s.collection])).join("\n")+'\n      </div>\n'+close;
   }
   if(s.kind==="shop"){
-    return open+'      <div class="shop-head">\n        <p class="section-kicker">'+escape(s.kicker)+'</p>\n        <h2 id="shop-title">'+escape(s.heading)+'</h2>\n        <p class="section-desc">'+escape(s.description)+'</p>\n      </div>\n'+
+    const merchLink=s.descriptionLink||{href:merch.merchPageUrl,label:merch.merchPageLinkLabel};
+    return open+'      <div class="shop-head">\n        <p class="section-kicker">'+escape(s.kicker)+'</p>\n        <h2 id="shop-title">'+escape(s.heading)+'</h2>\n        <p class="section-desc">'+escape(s.description)+
+      (merchLink?' <a href="'+escape(merchLink.href)+'">'+escape(merchLink.label)+'</a>':'')+'</p>\n      </div>\n'+
       '      <div class="shop-grid">\n        '+shopCards+'\n      </div>\n'+
       '      <div class="shop-footer">\n        '+shopFooter+'\n      </div>\n'+close;
   }
@@ -177,6 +198,39 @@ function renderSection(s){
 const sectionIds=HOME_LAYOUT.sections.map(s=>s.id);
 if(new Set(sectionIds).size!==sectionIds.length)throw Error("Duplicate homepage section id in data/home-layout.json");
 for(const s of HOME_LAYOUT.sections) if(!sectionClass[s.id])throw Error("Unstyled homepage section: "+s.id);
+
+function saleStrip(){
+  return '<div class="sale-strip">\n  <div class="wrap">\n    <a href="'+escape(merch.merchPageUrl)+'">Christmas sale. '+escape(sale.subline)+' See the merch →</a>\n  </div>\n</div>';
+}
+function merchPriceTable(){
+  if(!sale.pricesLive) return '<p class="sale-note">'+escape(sale.subline)+'</p>';
+  return '<table class="sale-prices">\n      <caption>Current shop prices</caption>\n      <thead><tr><th scope="col">Item</th><th scope="col">Was</th><th scope="col">Now</th></tr></thead>\n      <tbody>\n'+
+    sale.prices.map(row=>'        <tr><th scope="row">'+escape(row.item)+'</th><td><s>'+money(row.was)+'</s></td><td>'+money(row.now)+'</td></tr>').join("\n")+
+    '\n      </tbody>\n    </table>\n    <p class="sale-note">'+escape(sale.plusSizeNote)+'</p>';
+}
+function buildMerchPage(){
+  const up="../";
+  const pageUrl="https://webbibleoutloud.com/merch/";
+  const title="Christmas Sale — Scripture shirts, hoodies, crewnecks, and mugs | WEB Bible Out Loud";
+  const desc="Christmas sale in the WEB Bible Out Loud shop. The whole shop, now at lower prices. Scripture-inspired shirts, hoodies, crewnecks, and mugs, with purchases on Printify.";
+  const cards=merch.products.map(product=>productCard(product, up, true)).join("\n        ");
+  const banner='<div class="sale-hero">\n      <picture>\n        <source media="(max-width: 700px)" srcset="'+escape(up+sale.bannerSquare)+'">\n        <img src="'+escape(up+sale.bannerDesktop)+'" alt="Christmas sale banner: the whole shop, now at lower prices." width="'+sale.bannerDesktopWidth+'" height="'+sale.bannerDesktopHeight+'">\n      </picture>\n    </div>';
+  const copy='<div class="sale-copy">\n      <p class="section-kicker">Beyond the screen</p>\n      <h1 id="sale-heading">'+escape(sale.headline)+'</h1>\n      <p class="sale-subline">'+escape(sale.subline)+'</p>\n      <blockquote class="sale-verse">\n        <p>“'+escape(sale.verse)+'”</p>\n        <cite>'+escape(sale.verseRef)+'</cite>\n      </blockquote>\n      <p class="sale-announcement">'+escape(sale.announcement)+'</p>\n      '+merchPriceTable()+'\n    </div>';
+  const ld={"@context":"https://schema.org","@type":"ItemList","name":"WEB Bible Out Loud shop","numberOfItems":merch.products.length,"itemListElement":merch.products.map((p,i)=>({"@type":"ListItem","position":i+1,"name":p.name,"url":p.url}))};
+  const crumbs={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://webbibleoutloud.com/"},{"@type":"ListItem","position":2,"name":"Christmas sale","item":pageUrl}]};
+  return '<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1">\n  <meta name="theme-color" content="#10191d">\n  <title>'+escape(title)+'</title>\n  <meta name="description" content="'+escape(desc)+'">\n  <link rel="canonical" href="'+pageUrl+'">\n  <link rel="stylesheet" href="'+up+'styles.css">\n  <link rel="icon" href="'+up+'favicon.svg" type="image/svg+xml">\n  <meta property="og:type" content="website">\n  <meta property="og:title" content="'+escape(title)+'">\n  <meta property="og:description" content="'+escape(desc)+'">\n  <meta property="og:url" content="'+pageUrl+'">\n  <meta property="og:image" content="https://webbibleoutloud.com/'+escape(sale.bannerDesktop)+'">\n  <meta name="twitter:card" content="summary_large_image">\n  <meta name="robots" content="index,follow">\n  <script type="application/ld+json">'+JSON.stringify(ld)+'</script>\n  <script type="application/ld+json">'+JSON.stringify(crumbs)+'</script>\n  <script data-goatcounter="https://chrisgrowth-webbible.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n</head>\n<body>\n<a class="skip" href="#main">Skip to content</a>\n<header class="site-header">\n  <div class="wrap header-inner">\n    <a class="brand" href="/">\n      <span class="brand-mark" aria-hidden="true">W</span>\n      <span><span class="brand-title">Bible Out Loud</span><span class="brand-kicker">World English Bible</span></span>\n    </a>\n    <nav class="site-nav" aria-label="Main navigation">\n      <a href="/#stories">Stories</a>\n      <a href="/books/">Books</a>\n      <a href="/sleep/">For Sleep</a>\n      <a class="nav-shop" href="/merch/" aria-current="page">Shop</a>\n    </nav>\n  </div>\n</header>\n<main id="main">\n  <section id="sale" class="shop merch-page section-pad" aria-labelledby="sale-heading">\n    <div class="wrap">\n      '+banner+'\n      '+copy+'\n      <div class="shop-grid merch-grid" aria-label="Scripture-inspired products from the shop">\n        '+cards+'\n      </div>\n      <div class="shop-footer">\n        <p>'+escape(merch.merchPageFooterNote)+'</p>\n        <a class="shop-cta" href="'+escape(merch.shopUrl)+'" target="_blank" rel="noopener noreferrer">'+escape(merch.shopLinkLabel)+'</a>\n      </div>\n    </div>\n  </section>\n</main>\n<footer class="site-footer">\n  <div class="wrap footer-inner">\n    <div><p class="footer-name">WEB Bible Out Loud</p><p class="footer-copy">The World English Bible, read with clarity. © 2026.</p></div>\n    <nav class="footer-links" aria-label="Footer navigation">\n      <a href="/">Home</a>\n      <a href="/books/">Complete books</a>\n      <a href="/sleep/">For Sleep</a>\n      <a href="/merch/" aria-current="page">Christmas sale</a>\n      <a href="'+escape(merch.shopUrl)+'" target="_blank" rel="noopener noreferrer">Shop</a>\n      <a href="/privacy.html">Privacy</a>\n    </nav>\n  </div>\n</footer>\n</body>\n</html>\n';
+}
+function writeMerchPage(){
+  const dest=path.join(root,"site/merch/index.html");
+  const page=buildMerchPage();
+  if(process.argv.includes("--check")){
+    if(!fs.existsSync(dest) || fs.readFileSync(dest,"utf8")!==page) throw Error("Generated merch page is stale. Run node scripts/render-videos.cjs");
+  }else{
+    fs.mkdirSync(path.dirname(dest),{recursive:true});
+    if(fs.existsSync(dest)===false || fs.readFileSync(dest,"utf8")!==page) fs.writeFileSync(dest,page);
+  }
+}
+
 inject("OG_IMAGE",ogImage);
 inject("HERO_VIDEO",hero);
 inject("VIDEO_STATS",stats);
@@ -184,6 +238,8 @@ inject("HOME_SECTIONS",HOME_LAYOUT.sections.map(renderSection).join("\n\n"));
 inject("FULL_BOOKS_SCHEMA",'<script type="application/ld+json" id="full-books-schema">'+JSON.stringify(bookSchema)+"</script>");
 inject("STORIES_SCHEMA",'<script type="application/ld+json" id="stories-schema">'+JSON.stringify(storiesSchema)+"</script>");
 inject("FOR_SLEEP_SCHEMA",'<script type="application/ld+json" id="for-sleep-schema">'+JSON.stringify(sleepSchema)+"</script>");
+inject("SALE_LINK", saleStrip());
+writeMerchPage();
 if((html.match(/https:\/\/www\.youtube\.com\/@webbibleoutloud\/shorts/g)||[]).length!==1)
   throw Error("Expected exactly one Watch the Shorts on YouTube button URL");
 if((html.match(new RegExp(SUPPORT_URL.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"g"))||[]).length!==1)
@@ -195,7 +251,7 @@ if(html.includes('data-filter="short"') || html.includes('data-type="short"'))
 const original=fs.readFileSync(htmlPath,"utf8");
 if(process.argv.includes("--check")){
   if(original!==html)throw Error("Generated HTML is stale. Run node scripts/render-videos.cjs");
-  console.log("PASS: homepage sections "+sectionIds.join(" → ")+"; "+passages.length+" stories, "+books.length+" complete books, "+sleep.length+" For Sleep, "+merch.products.length+" merch items; "+shorts.length+" Shorts kept in the catalog and not rendered as cards");
+  console.log("PASS: homepage sections "+sectionIds.join(" → ")+"; "+passages.length+" stories, "+books.length+" complete books, "+sleep.length+" For Sleep, "+featuredMerch.length+" featured merch items, "+merch.products.length+" merch-page items; "+shorts.length+" Shorts kept in the catalog and not rendered as cards");
 }else{
   if(html!==original)fs.writeFileSync(htmlPath,html);
   const r=buildBookPages();

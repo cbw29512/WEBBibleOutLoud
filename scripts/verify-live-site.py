@@ -30,6 +30,7 @@ css,_=fetch("/styles.css")
 root=Path(__file__).resolve().parents[1]
 catalog=json.loads((root/"data/videos.json").read_text(encoding="utf-8"))
 merch=json.loads((root/"data/merch.json").read_text(encoding="utf-8"))
+featured=[next(p for p in merch["products"] if p["id"]==i) for i in merch["featuredIds"]]
 layout=json.loads((root/LAYOUT_PATH).read_text(encoding="utf-8"))
 canonical=json.loads((root/BIBLE_ORDER_PATH).read_text(encoding="utf-8"))["books"]
 support=layout["supportUrl"]
@@ -67,10 +68,18 @@ assert 'class="feature"' in home, "Featured full-book area missing"
 assert 'id="video-search"' not in home and 'id="load-more"' not in home, "Old library controls still published"
 assert 'href="styles.css"' in home and 'src="library.js"' not in home, "Unexpected UI assets"
 assert len(css)>8000 and '.hero' in css, "Editorial styles not published"
-assert home.count("web-bible-out-loud.printify.me/product/")==len(merch["products"]), "Product links do not match merch.json"
+assert home.count("web-bible-out-loud.printify.me/product/")==len(featured), "Homepage product links do not match featured merch items"
+assert "/merch/" in home and "Christmas sale" in home, "Homepage missing the merch-page sale link"
+shop, _=fetch("/merch/")
+assert merch["sale"]["headline"] in shop and merch["sale"]["subline"] in shop, "Live merch page missing the sale headline or subline"
+assert merch["sale"]["verse"] in shop and merch["sale"]["verseRef"] in shop, "Live merch page missing the Luke 2:10 line"
+assert shop.count("web-bible-out-loud.printify.me/product/")==len(merch["products"]), "Merch page product links do not match merch.json"
+if merch["sale"].get("pricesLive"):
+    assert all(f'${p["price"]:.2f}' in shop and f'${p["priceWas"]:.2f}' in shop for p in merch["products"]), "Live merch page missing sale or was-prices"
+assert not re.search(r"limited time|ends soon|while supplies|countdown|hurry", shop, re.I), "Live merch page uses scarcity wording"
 assert "instagram.com/webbibleoutloud" in home and "facebook.com/people/WEB-Bible-Out-Loud/61595111923682" in home, "Social profile links missing"
 assert 'rel="canonical" href="https://webbibleoutloud.com/"' in home, "Canonical URL missing"
 assert "GoatCounter" in privacy, "Privacy notice incomplete"
 assert "content-security-policy" in headers and "frame-ancestors 'none'" in headers["content-security-policy"], "Netlify CSP missing"
 assert "x-content-type-options" in headers, "Netlify security header missing"
-print(f"PASS: Live site shows {len(passages)} stories, {len(books)} complete books, {len(merch['products'])} merch items, one Shorts button, one support link and security checks")
+print(f"PASS: Live site shows {len(passages)} stories, {len(books)} complete books, {len(featured)} featured merch items, {len(merch['products'])} merch-page items, one Shorts button, one support link and security checks")

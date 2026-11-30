@@ -8,6 +8,7 @@ const axeScript = require.resolve("axe-core/axe.min.js");
 const root = path.resolve(__dirname, "..");
 const catalog = JSON.parse(fs.readFileSync(path.join(root, "data/videos.json"), "utf8"));
 const merch = JSON.parse(fs.readFileSync(path.join(root, "data/merch.json"), "utf8"));
+const featured = merch.featuredIds.map(id => merch.products.find(p => p.id === id));
 // The test orders cards with the same shared module the renderer uses, then asserts the
 // rendered page matches, so a new video has to land in its Bible-order slot to pass.
 const { HOME_LAYOUT, SUPPORT_URL, BIBLE_BOOKS, collections, slugOf } = require("./bible-order.cjs");
@@ -96,10 +97,10 @@ const SHORTS = "https://www.youtube.com/@webbibleoutloud/shorts";
         "Cards must show the Bible book, never a posting date");
 
       // Merch shows a few real product photos, each card opening that product on the storefront.
-      assert.equal(await page.locator("#shop .product").count(), merch.products.length);
+      assert.equal(await page.locator("#shop .product").count(), featured.length);
       assert.deepEqual(await page.locator("#shop .product").evaluateAll(nodes => nodes.map(n => n.href)),
-        merch.products.map(p => p.url), "Each merch card must link to its own storefront product page");
-      assert.deepEqual(await page.locator("#shop .product-name").allInnerTexts(), merch.products.map(p => p.name),
+        featured.map(p => p.url), "Each merch card must link to its own storefront product page");
+      assert.deepEqual(await page.locator("#shop .product-name").allInnerTexts(), featured.map(p => p.name),
         "Merch cards must show the exact storefront product titles");
       await page.locator("#shop").scrollIntoViewIfNeeded();
       await page.waitForFunction(
@@ -109,19 +110,20 @@ const SHORTS = "https://www.youtube.com/@webbibleoutloud/shorts";
         alt: i.alt, loading: i.loading, width: i.getAttribute("width"), height: i.getAttribute("height"),
         rendered: Math.round(i.getBoundingClientRect().width), chosen: i.currentSrc.split("/").pop()
       })));
-      assert.equal(photos.length, merch.products.length, "Every merch card needs one photo");
-      assert.deepEqual(photos.map(p => p.alt), merch.products.map(p => p.name),
+      assert.equal(photos.length, featured.length, "Every merch card needs one photo");
+      assert.deepEqual(photos.map(p => p.alt), featured.map(p => p.name),
         "Merch photo alt text must be the product title");
       assert.ok(photos.every(p => p.loading === "lazy"), "Merch photos must be lazy-loaded");
       assert.deepEqual(photos.map(p => `${p.width}x${p.height}`),
-        merch.products.map(p => `${p.imageWidth}x${p.imageHeight}`),
+        featured.map(p => `${p.imageWidth}x${p.imageHeight}`),
         "Merch photos need width and height so the grid never shifts");
       assert.ok(photos.every(p => p.rendered > 60), "Merch photos must actually render at " + width + "px wide");
       assert.deepEqual(photos.map(p => decodeURIComponent(p.chosen)),
-        merch.products.map(p => p.image.split("/").pop()), "Chrome should pick the WebP source");
+        featured.map(p => p.image.split("/").pop()), "Chrome should pick the WebP source");
       assert.equal(await page.locator(`#shop .shop-cta[href='${merch.shopUrl}']:visible`).count(), 1,
         "The merch section needs one prominent link to the whole storefront");
       assert.ok(!(await page.locator("#shop").innerText()).includes("$"), "Merch must not show prices");
+      assert.ok((await page.locator("a[href='/merch/']").count()) >= 2, "Homepage needs Christmas sale links to /merch/");
       assert.equal(await page.locator(`#shop a[href='${SUPPORT_URL}']`).count(), 0, "Merch must not contain the Buy Me a Coffee link");
       assert.equal(await page.locator(`a[href='${SUPPORT_URL}']`).count(), 1, "Expected exactly one Buy Me a Coffee link");
       assert.equal(await page.locator(`#support a[href='${SUPPORT_URL}']:visible`).count(), 1, "The support link belongs in the support section");
@@ -135,7 +137,7 @@ const SHORTS = "https://www.youtube.com/@webbibleoutloud/shorts";
     }
     // Book pages, book index and For Sleep page: exact title, player button, axe WCAG at phone and desktop widths.
     const slugs = books.map(v => "books/" + slugOf(v.bibleBook) + "/index.html");
-    for (const rel of ["books/index.html", "sleep/index.html"].concat(slugs)) {
+    for (const rel of ["merch/index.html", "books/index.html", "sleep/index.html"].concat(slugs)) {
       for (const [width, height] of [[390, 844], [1366, 768]]) {
         const page = await browser.newPage({ viewport: { width, height } });
         const failures = [];
@@ -152,6 +154,21 @@ const SHORTS = "https://www.youtube.com/@webbibleoutloud/shorts";
           assert.equal(await page.locator("a[href='https://www.youtube.com/playlist?list=PLF5WA__O4zfE']").count(), 1,
             "/sleep/ needs the For Sleep playlist link");
         }
+        if (rel === "merch/index.html") {
+          assert.equal(await page.locator("#sale .product").count(), merch.products.length,
+            "/merch/ must list every live product");
+          assert.deepEqual(await page.locator("#sale .product").evaluateAll(nodes => nodes.map(n => n.href)),
+            merch.products.map(p => p.url), "/merch/ cards must follow merch.json order");
+          assert.ok((await page.locator("#sale-heading").innerText()).includes(merch.sale.headline),
+            "/merch/ needs the Christmas sale headline");
+          assert.ok((await page.content()).includes(merch.sale.subline) && (await page.content()).includes(merch.sale.verse),
+            "/merch/ needs the approved subline and Luke 2:10 line");
+          if (merch.sale.pricesLive) {
+            const text = await page.locator("#sale").innerText();
+            assert.ok(merch.products.every(p => text.includes("$" + Number(p.price).toFixed(2)) && text.includes("$" + Number(p.priceWas).toFixed(2))),
+              "/merch/ must show sale and was-prices");
+          }
+        }
         if (rel.startsWith("books/") && rel !== "books/index.html") {
           const v = books.find(b => rel === "books/" + slugOf(b.bibleBook) + "/index.html");
           assert.ok((await page.content()).includes(v.url), rel + " must link its YouTube video");
@@ -164,7 +181,7 @@ const SHORTS = "https://www.youtube.com/@webbibleoutloud/shorts";
         await page.close();
       }
     }
-    console.log("PASS: sections " + expectedSections.join(" → ") + "; " + passages.length + " stories, " + books.length + " complete books, " + sleep.length + " For Sleep, " + merch.products.length + " merch items, one Shorts button, one support link, axe WCAG across 4 viewports, plus " + (slugs.length + 2) + " book/sleep pages");
+    console.log("PASS: sections " + expectedSections.join(" → ") + "; " + passages.length + " stories, " + books.length + " complete books, " + sleep.length + " For Sleep, " + featured.length + " featured merch items, " + merch.products.length + " merch-page items, one Shorts button, one support link, axe WCAG across 4 viewports, plus " + (slugs.length + 3) + " merch/book/sleep pages");
   } finally {
     await browser.close();
   }

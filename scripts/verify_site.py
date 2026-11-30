@@ -64,6 +64,9 @@ config = (ROOT / "netlify.toml").read_text(encoding="utf-8")
 css = (SITE / "styles.css").read_text(encoding="utf-8")
 data = json.loads((ROOT / "data/videos.json").read_text(encoding="utf-8"))
 merch = json.loads((ROOT / "data/merch.json").read_text(encoding="utf-8"))
+featured_ids = merch["featuredIds"]
+by_id = {item["id"]: item for item in merch["products"]}
+featured = [by_id[i] for i in featured_ids]
 page = Page()
 page.feed(html)
 errors = []
@@ -140,9 +143,9 @@ for required in [
     "https://web-bible-out-loud.printify.me",
 ]:
     verify(required in page.links or required.rstrip("/") in [x.rstrip("/") for x in page.links], "missing profile or shop link: " + required)
-product_urls = [p["url"] for p in merch["products"]]
+product_urls = [p["url"] for p in featured]
 verify(all(url in page.links for url in product_urls), "published merch product missing from the shop section")
-verify(len([x for x in page.links if "printify.me/product/" in x]) == len(product_urls), "shop product links do not match merch.json")
+verify(len([x for x in page.links if "printify.me/product/" in x]) == len(product_urls), "shop product links do not match featured merch items")
 verify(any(x.rstrip("/") == merch["shopUrl"].rstrip("/") for x in page.links), "full shop link missing")
 verify("buymeacoffee" not in json.dumps(merch).lower(), "Buy Me a Coffee must not be added to merch.json")
 
@@ -176,13 +179,15 @@ verify(SUPPORT not in sections.get("shop", ""), "Buy Me a Coffee must not appear
 
 # The merch section is a short featured selection shown with real storefront photos. Every card
 # carries one product photo and opens that product's own page on the Printify storefront.
+# Prices and the full live catalog belong on /merch/, not in #shop.
 shop = sections.get("shop", "")
 shop_cards = re.findall(r'<a class="product"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', shop, re.S)
-verify(2 <= len(merch["products"]) <= 8, "the homepage shows a few featured products, not the whole catalog")
-verify([href for href, _ in shop_cards] == [p["url"] for p in merch["products"]],
-       "merch cards must link to each product's storefront page, in data/merch.json order")
-verify(shop.count("<img ") == len(merch["products"]), "every merch card needs exactly one product photo")
-for (_, inner), product in zip(shop_cards, merch["products"]):
+verify(2 <= len(featured) <= 8, "the homepage shows a few featured products, not the whole catalog")
+verify(2 <= len(merch["products"]) <= 80, "the merch page lists the live catalog")
+verify([href for href, _ in shop_cards] == [p["url"] for p in featured],
+       "merch cards must link to each featured product's storefront page, in featuredIds order")
+verify(shop.count("<img ") == len(featured), "every merch card needs exactly one product photo")
+for (_, inner), product in zip(shop_cards, featured):
     tag = re.search(r"<img ([^>]*)>", inner)
     img = dict(re.findall(r'([a-z-]+)="([^"]*)"', tag.group(1))) if tag else {}
     verify(img.get("src") == product["imageFallback"], "merch card photo missing: " + product["name"])
@@ -202,6 +207,27 @@ for (_, inner), product in zip(shop_cards, merch["products"]):
 verify('class="shop-cta" href="' + merch["shopUrl"] + '"' in shop and merch["shopLinkLabel"] in shop,
        "the merch section needs a prominent link to the whole storefront")
 verify("$" not in re.sub(r"<[^>]+>", " ", shop), "merch cards must not show prices")
+verify(merch["merchPageUrl"] in shop and merch["merchPageLinkLabel"] in shop, "homepage shop section needs a link to the merch page")
+verify('href="/merch/"' in html and "Christmas sale" in html, "homepage needs a Christmas sale link to the merch page")
+
+merch_page = (SITE / "merch/index.html").read_text(encoding="utf-8")
+sale = merch["sale"]
+verify(merch_page.count('class="product"') == len(merch["products"]), "merch page must list every live product")
+verify([m.group(1) for m in re.finditer(r'<a class="product"[^>]*href="([^"]+)"', merch_page)]
+       == [p["url"] for p in merch["products"]], "merch page cards must follow merch.json order (newest first)")
+verify(sale["headline"] in merch_page and sale["subline"] in merch_page, "merch page missing the approved sale headline or subline")
+verify("“" + sale["verse"] + "”" in merch_page and sale["verseRef"] in merch_page, "merch page missing the approved Luke 2:10 line")
+verify(sale["announcement"] in merch_page, "merch page missing the approved sale announcement")
+if sale.get("pricesLive"):
+    for row in sale["prices"]:
+        verify(row["item"] in merch_page and f'${row["was"]:.2f}' in merch_page and f'${row["now"]:.2f}' in merch_page,
+               "merch page missing a live sale price: " + row["item"])
+    for product in merch["products"]:
+        verify(f'${product["price"]:.2f}' in merch_page and f'${product["priceWas"]:.2f}' in merch_page,
+               "merch page missing sale or was-price for " + product["name"])
+verify(not re.search(r"limited time|ends soon|while supplies|countdown|hurry", merch_page, re.I),
+       "merch page must not use scarcity wording")
+verify(HOME + "merch/" in sitemap, "merch page missing from sitemap")
 verify(sections.get("support", "").count(SUPPORT) == 1, "the support section needs exactly one Buy Me a Coffee link")
 verify(EXPECTED_SECTIONS[-1] == "support" and rendered_order[-1] == "support",
        "the support section belongs at the very bottom, after merch")
@@ -239,7 +265,7 @@ verify(HOME + "privacy.html" in sitemap and "<loc>" + HOME + "</loc>" in sitemap
 verify('publish = "site"' in config and 'command = "node scripts/render-videos.cjs"' in config,
        "Git-based Netlify build or publish settings wrong")
 verify(all("<!-- " + m + "_START -->" in html for m in
-           ["OG_IMAGE", "HERO_VIDEO", "VIDEO_STATS", "HOME_SECTIONS", "FULL_BOOKS_SCHEMA", "STORIES_SCHEMA", "FOR_SLEEP_SCHEMA"]),
+           ["OG_IMAGE", "HERO_VIDEO", "VIDEO_STATS", "HOME_SECTIONS", "FULL_BOOKS_SCHEMA", "STORIES_SCHEMA", "FOR_SLEEP_SCHEMA", "SALE_LINK"]),
        "render markers missing")
 verify('src="library.js"' not in html, "old library filter script should not be loaded")
 for link in page.links:
@@ -248,4 +274,4 @@ for link in page.links:
 if errors:
     print("WEB Bible Out Loud audit failed:\n" + "\n".join(" - " + e for e in errors), file=sys.stderr)
     sys.exit(1)
-print("PASS: " + str(len(passages)) + " stories, " + str(len(books)) + " complete books, " + str(len(sleep)) + " For Sleep, " + str(len(merch["products"])) + " merch items, one Shorts button, one support link, privacy, security and Netlify configuration")
+print("PASS: " + str(len(passages)) + " stories, " + str(len(books)) + " complete books, " + str(len(sleep)) + " For Sleep, " + str(len(featured)) + " featured merch items, " + str(len(merch["products"])) + " merch-page items, one Shorts button, one support link, privacy, security and Netlify configuration")

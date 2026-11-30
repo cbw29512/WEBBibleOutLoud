@@ -238,3 +238,36 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
 .support-inner .section-desc{color:#c5cfce;max-width:640px}
 .support-cta{display:inline-flex;align-items:center;min-height:48px;margin-top:22px;padding:12px 20px;border:1px solid rgba(233,201,132,.6);border-radius:10px;color:var(--gold);text-decoration:none;font-size:14px;font-weight:800}
 .support-cta:hover{background:var(--gold);color:#182127}
+
+/* Christmas sale strip and merch page (2026-11-30) */
+.sale-strip{background:#3a1a1a;border-bottom:1px solid rgba(233,201,132,.35)}
+.sale-strip a{display:flex;align-items:center;min-height:44px;padding:8px 0;color:var(--gold);font-size:14px;font-weight:750;text-decoration:none}
+.sale-strip a:hover{color:var(--gold-strong);text-decoration:underline;text-underline-offset:4px}
+.merch-page{background:linear-gradient(145deg,#1c2d31,#121e22)}
+.sale-hero{margin:0 0 28px;border-radius:16px;overflow:hidden;border:1px solid rgba(233,201,132,.28);background:#1a1210}
+.sale-hero img{width:100%;height:auto;aspect-ratio:16/5;object-fit:cover;object-position:center}
+.sale-copy{margin-bottom:34px;max-width:760px}
+.sale-copy h1{margin:0 0 10px;font:400 clamp(2.4rem,5vw,4rem)/1.05 Georgia,serif;letter-spacing:-.04em}
+.sale-subline{margin:0 0 18px;font-size:1.2rem;color:#f3efe6}
+.sale-verse{margin:0 0 18px;padding:0 0 0 18px;border-left:2px solid var(--gold);color:#e8e2d4}
+.sale-verse p{margin:0 0 6px;font:italic 1.05rem/1.5 Georgia,serif}
+.sale-verse cite{font-style:normal;font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--gold)}
+.sale-announcement{margin:0 0 18px;color:#d7ddd9}
+.sale-prices{width:100%;max-width:520px;border-collapse:collapse;margin:0 0 12px;font-size:15px}
+.sale-prices caption{text-align:left;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 0 10px}
+.sale-prices th,.sale-prices td{padding:8px 10px 8px 0;border-bottom:1px solid var(--line);text-align:left}
+.sale-prices thead th{color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.sale-prices tbody th{font-weight:600}
+.sale-prices s{color:#b9c5c5}
+.sale-prices td:nth-child(2),.sale-prices td:nth-child(3){text-align:right}
+.sale-prices td:last-child{color:var(--gold);font-weight:800}
+.sale-note{margin:0;color:var(--muted);font-size:13px}
+.product-price{display:block;font-size:14px;letter-spacing:.01em}
+.product-price-now{color:var(--gold);font-weight:800}
+.product-price-was{color:#b9c5c5;text-decoration:line-through;margin-left:6px}
+@media(max-width:700px){
+  .sale-hero img{aspect-ratio:1/1;object-fit:contain;background:#1a1210}
+}
+@media(max-width:480px){
+  .sale-strip a{font-size:13px;line-height:1.35}
+}
