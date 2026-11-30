@@ -29,7 +29,7 @@
       "description": "After a short title card the screen stays black: just the voice reading every word, with no music. In Bible order, same as above.",
       "descriptionLink": {
         "href": "/sleep/",
-        "label": "All For Sleep readings →"
+        "label": "All For Sleep readings \u2192"
       },
       "gridLabel": "For Sleep readings"
     },
@@ -38,7 +38,11 @@
       "kind": "shop",
       "kicker": "Beyond the screen",
       "heading": "Wear the words.",
-      "description": "A few Scripture-inspired pieces from our Printify shop, with the full line one click away. Purchases take place on Printify, not on this website."
+      "description": "A few Scripture-inspired pieces from our Printify shop, with the Christmas sale and the rest of the line one click away. Purchases take place on Printify, not on this website.",
+      "descriptionLink": {
+        "href": "/merch/",
+        "label": "Christmas sale and more of the line \u2192"
+      }
     },
     {
       "id": "support",
@@ -47,7 +51,7 @@
       "kicker": "Support our mission",
       "heading": "Keeping the Bible read aloud, free for everyone.",
       "description": "Every reading on this site is free to listen to, and we would like to keep it that way for everyone. If these readings have been good to you, you can help cover the cost of recording more.",
-      "linkLabel": "Buy us a coffee ↗"
+      "linkLabel": "Buy us a coffee \u2197"
     }
   ]
 }
