@@ -1,9 +1,300 @@
 {
   "description": "All currently public uploads with Bible-reference metadata. Complete books, Shorts, longer passages, and curated Greatest Bible Stories are shown in canonical scripture order.",
   "sourceChannel": "https://www.youtube.com/@WEBBibleOutLoud",
-  "lastSynced": "2026-11-27",
+  "lastSynced": "2026-11-30",
   "featuredShorts": 12,
   "videos": [
+    {
+      "title": "Matthew 1–28 — The Book of Matthew, Full Book | Audio Bible With Text, Every Verse (WEB, No Music)",
+      "url": "https://youtu.be/EnHSjYIjNJ0",
+      "type": "long",
+      "publishedAt": "2026-11-30T17:18:10Z",
+      "bibleBook": "Matthew",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Luke 15:11–21 — The Prodigal Son, Part 1 | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/UzapTJGknOg",
+      "type": "short",
+      "publishedAt": "2026-11-30T15:00:05Z",
+      "bibleBook": "Luke",
+      "chapter": 15,
+      "verse": 11
+    },
+    {
+      "title": "Psalm 4:7–8 \"In peace I will both lay myself down and sleep\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/oZ_08LabhmM",
+      "type": "short",
+      "publishedAt": "2026-11-30T01:00:10Z",
+      "bibleBook": "Psalms",
+      "chapter": 4,
+      "verse": 7
+    },
+    {
+      "title": "Psalm 73:23–26 \"God is the strength of my heart\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/8fxkThytZDU",
+      "type": "short",
+      "publishedAt": "2026-11-29T23:00:10Z",
+      "bibleBook": "Psalms",
+      "chapter": 73,
+      "verse": 23
+    },
+    {
+      "title": "Luke 1–2 — The Christmas Story, the Birth of Jesus | Audio Bible With Text (WEB, No Music)",
+      "url": "https://youtu.be/CtvS70TZHc0",
+      "type": "long",
+      "publishedAt": "2026-11-29T20:00:30Z",
+      "scope": "passage",
+      "bibleBook": "Luke",
+      "chapter": 1,
+      "verse": 1
+    },
+    {
+      "title": "John 21:15–25 \"Feed my sheep\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/meBXKz4fkWk",
+      "type": "short",
+      "publishedAt": "2026-11-29T19:00:19Z",
+      "bibleBook": "John",
+      "chapter": 21,
+      "verse": 15
+    },
+    {
+      "title": "Psalm 147:3–5 \"He heals the broken in heart\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/78w3VbpselY",
+      "type": "short",
+      "publishedAt": "2026-11-29T15:00:03Z",
+      "bibleBook": "Psalms",
+      "chapter": 147,
+      "verse": 3
+    },
+    {
+      "title": "Numbers 23:19–20 \"God is not a man, that he should lie\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/rVIc69_w1zc",
+      "type": "short",
+      "publishedAt": "2026-11-29T01:00:15Z",
+      "bibleBook": "Numbers",
+      "chapter": 23,
+      "verse": 19
+    },
+    {
+      "title": "Psalm 30:4–5 \"joy comes in the morning\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/yptxy27TdjA",
+      "type": "short",
+      "publishedAt": "2026-11-28T23:00:27Z",
+      "bibleBook": "Psalms",
+      "chapter": 30,
+      "verse": 4
+    },
+    {
+      "title": "John 21:1–14 \"Come and eat breakfast!\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/FtQl9eGvLbI",
+      "type": "short",
+      "publishedAt": "2026-11-28T19:00:06Z",
+      "bibleBook": "John",
+      "chapter": 21,
+      "verse": 1
+    },
+    {
+      "title": "Psalm 40:1–3 \"I waited patiently for the LORD\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/L9K6st6eeJY",
+      "type": "short",
+      "publishedAt": "2026-11-28T15:00:05Z",
+      "bibleBook": "Psalms",
+      "chapter": 40,
+      "verse": 1
+    },
+    {
+      "title": "Psalm 56:3–4 \"When I am afraid, I will put my trust in you\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/OYRE5Q2T1pU",
+      "type": "short",
+      "publishedAt": "2026-11-28T01:00:11Z",
+      "bibleBook": "Psalms",
+      "chapter": 56,
+      "verse": 3
+    },
+    {
+      "title": "Exodus 33:12–14 \"My presence will go with you\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/_zCuBMbGPO0",
+      "type": "short",
+      "publishedAt": "2026-11-27T23:00:33Z",
+      "bibleBook": "Exodus",
+      "chapter": 33,
+      "verse": 12
+    },
+    {
+      "title": "John 20:1–18 \"Woman, why are you weeping?\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/SXx0UttIdLs",
+      "type": "short",
+      "publishedAt": "2026-11-27T19:00:21Z",
+      "bibleBook": "John",
+      "chapter": 20,
+      "verse": 1
+    },
+    {
+      "title": "Psalm 42:1–3 \"As the deer pants for the water brooks\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/qxBZsKZEusE",
+      "type": "short",
+      "publishedAt": "2026-11-27T15:00:04Z",
+      "bibleBook": "Psalms",
+      "chapter": 42,
+      "verse": 1
+    },
+    {
+      "title": "James 4:7–10 \"Draw near to God, and he will draw near to you\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/iSccDyMZDHA",
+      "type": "short",
+      "publishedAt": "2026-11-27T01:00:22Z",
+      "bibleBook": "James",
+      "chapter": 4,
+      "verse": 7
+    },
+    {
+      "title": "John 13:31–35 \"A new commandment I give to you\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/8NGD_uK9v2k",
+      "type": "short",
+      "publishedAt": "2026-11-26T23:00:28Z",
+      "bibleBook": "John",
+      "chapter": 13,
+      "verse": 31
+    },
+    {
+      "title": "John 19:16–30 \"It is finished!\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/mc0qnJsdbCw",
+      "type": "short",
+      "publishedAt": "2026-11-26T19:00:36Z",
+      "bibleBook": "John",
+      "chapter": 19,
+      "verse": 16
+    },
+    {
+      "title": "Psalm 19:1–6 \"The heavens declare the glory of God\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/vK0khrUmYM0",
+      "type": "short",
+      "publishedAt": "2026-11-26T15:00:25Z",
+      "bibleBook": "Psalms",
+      "chapter": 19,
+      "verse": 1
+    },
+    {
+      "title": "Psalm 62:5–8 \"He alone is my rock and my salvation\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/VrcWlLbnZZw",
+      "type": "short",
+      "publishedAt": "2026-11-26T01:00:07Z",
+      "bibleBook": "Psalms",
+      "chapter": 62,
+      "verse": 5
+    },
+    {
+      "title": "James 1:19–21 \"swift to hear, slow to speak, and slow to anger\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/JoWWmGYJ8kI",
+      "type": "short",
+      "publishedAt": "2026-11-25T23:00:04Z",
+      "bibleBook": "James",
+      "chapter": 1,
+      "verse": 19
+    },
+    {
+      "title": "John 11 — The Raising of Lazarus | Audio Bible With Text (WEB, No Music)",
+      "url": "https://youtu.be/QC6LH241dAo",
+      "type": "long",
+      "publishedAt": "2026-11-25T20:00:36Z",
+      "scope": "passage",
+      "bibleBook": "John",
+      "chapter": 11,
+      "verse": 1
+    },
+    {
+      "title": "John 18:28–40 \"What is truth?\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/Ew11CIMMSBU",
+      "type": "short",
+      "publishedAt": "2026-11-25T19:00:06Z",
+      "bibleBook": "John",
+      "chapter": 18,
+      "verse": 28
+    },
+    {
+      "title": "Psalm 118:22–24 \"This is the day that the LORD has made\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/B8M--iXRGMc",
+      "type": "short",
+      "publishedAt": "2026-11-25T15:00:26Z",
+      "bibleBook": "Psalms",
+      "chapter": 118,
+      "verse": 22
+    },
+    {
+      "title": "Genesis 28:16–17 \"Surely the LORD is in this place\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/XgvfyiYnDGc",
+      "type": "short",
+      "publishedAt": "2026-11-25T01:00:15Z",
+      "bibleBook": "Genesis",
+      "chapter": 28,
+      "verse": 16
+    },
+    {
+      "title": "John 14:25–27 \"Peace I leave with you\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/9Zn6P9raG58",
+      "type": "short",
+      "publishedAt": "2026-11-24T23:00:08Z",
+      "bibleBook": "John",
+      "chapter": 14,
+      "verse": 25
+    },
+    {
+      "title": "John 18:12–27 \"Didn’t I see you in the garden with him?\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/Q1lXzdRe-Hw",
+      "type": "short",
+      "publishedAt": "2026-11-24T19:00:05Z",
+      "bibleBook": "John",
+      "chapter": 18,
+      "verse": 12
+    },
+    {
+      "title": "Psalm 51:10–12 \"Create in me a clean heart, O God\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/M6UwCU-oFrM",
+      "type": "short",
+      "publishedAt": "2026-11-24T15:00:18Z",
+      "bibleBook": "Psalms",
+      "chapter": 51,
+      "verse": 10
+    },
+    {
+      "title": "Psalm 16:8–11 \"In your presence is fullness of joy\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/OQjVqUYJ_GY",
+      "type": "short",
+      "publishedAt": "2026-11-24T01:00:01Z",
+      "bibleBook": "Psalms",
+      "chapter": 16,
+      "verse": 8
+    },
+    {
+      "title": "Psalm 119:105–111 \"Your word is a lamp to my feet\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/bc3dpq287C0",
+      "type": "short",
+      "publishedAt": "2026-11-23T23:00:31Z",
+      "bibleBook": "Psalms",
+      "chapter": 119,
+      "verse": 105
+    },
+    {
+      "title": "John 18:1–11 \"Put the sword into its sheath\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/ut8iqPGLl80",
+      "type": "short",
+      "publishedAt": "2026-11-23T19:00:09Z",
+      "bibleBook": "John",
+      "chapter": 18,
+      "verse": 1
+    },
+    {
+      "title": "John 16:31–33 \"I have overcome the world\" | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/FNaYIz6cfHg",
+      "type": "short",
+      "publishedAt": "2026-11-23T15:00:32Z",
+      "bibleBook": "John",
+      "chapter": 16,
+      "verse": 31
+    },
     {
       "title": "Luke for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
       "url": "https://youtu.be/fgLWKZN5n-s",
