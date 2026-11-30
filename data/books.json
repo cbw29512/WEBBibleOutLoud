@@ -1812,6 +1812,127 @@
      "label": "Deuteronomy Chapter 34"
     }
    ]
+  },
+  {
+   "bibleBook": "Matthew",
+   "slug": "matthew",
+   "videoId": "EnHSjYIjNJ0",
+   "summary": "Matthew begins with the family line of Jesus and his birth in Bethlehem, where wise men from the east come to worship him. It follows Jesus' baptism and teaching, including the Sermon on the Mount and the Lord's Prayer, his parables and miracles, and ends with his death, his resurrection and his command to make disciples of all nations.",
+   "durationSeconds": 9449,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Matthew Chapter 1"
+    },
+    {
+     "t": 267,
+     "label": "Matthew Chapter 2"
+    },
+    {
+     "t": 499,
+     "label": "Matthew Chapter 3"
+    },
+    {
+     "t": 659,
+     "label": "Matthew Chapter 4"
+    },
+    {
+     "t": 878,
+     "label": "Matthew Chapter 5"
+    },
+    {
+     "t": 1293,
+     "label": "Matthew Chapter 6"
+    },
+    {
+     "t": 1616,
+     "label": "Matthew Chapter 7"
+    },
+    {
+     "t": 1852,
+     "label": "Matthew Chapter 8"
+    },
+    {
+     "t": 2156,
+     "label": "Matthew Chapter 9"
+    },
+    {
+     "t": 2497,
+     "label": "Matthew Chapter 10"
+    },
+    {
+     "t": 2849,
+     "label": "Matthew Chapter 11"
+    },
+    {
+     "t": 3115,
+     "label": "Matthew Chapter 12"
+    },
+    {
+     "t": 3562,
+     "label": "Matthew Chapter 13"
+    },
+    {
+     "t": 4095,
+     "label": "Matthew Chapter 14"
+    },
+    {
+     "t": 4385,
+     "label": "Matthew Chapter 15"
+    },
+    {
+     "t": 4706,
+     "label": "Matthew Chapter 16"
+    },
+    {
+     "t": 4964,
+     "label": "Matthew Chapter 17"
+    },
+    {
+     "t": 5223,
+     "label": "Matthew Chapter 18"
+    },
+    {
+     "t": 5547,
+     "label": "Matthew Chapter 19"
+    },
+    {
+     "t": 5830,
+     "label": "Matthew Chapter 20"
+    },
+    {
+     "t": 6130,
+     "label": "Matthew Chapter 21"
+    },
+    {
+     "t": 6570,
+     "label": "Matthew Chapter 22"
+    },
+    {
+     "t": 6919,
+     "label": "Matthew Chapter 23"
+    },
+    {
+     "t": 7277,
+     "label": "Matthew Chapter 24"
+    },
+    {
+     "t": 7682,
+     "label": "Matthew Chapter 25"
+    },
+    {
+     "t": 8078,
+     "label": "Matthew Chapter 26"
+    },
+    {
+     "t": 8724,
+     "label": "Matthew Chapter 27"
+    },
+    {
+     "t": 9278,
+     "label": "Matthew Chapter 28"
+    }
+   ]
   }
  ]
 }
