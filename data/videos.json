@@ -1,9 +1,19 @@
 {
   "description": "All currently public uploads with Bible-reference metadata. Complete books, Shorts, longer passages, and curated Greatest Bible Stories are shown in canonical scripture order.",
   "sourceChannel": "https://www.youtube.com/@WEBBibleOutLoud",
-  "lastSynced": "2026-11-30",
+  "lastSynced": "2026-12-02",
   "featuredShorts": 12,
   "videos": [
+    {
+      "title": "Jude — The Book of Jude, Full Book | Audio Bible With Text, Every Verse (WEB, No Music)",
+      "url": "https://youtu.be/hvVnwpVVeSc",
+      "type": "long",
+      "publishedAt": "2026-12-02T17:00:24Z",
+      "bibleBook": "Jude",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
     {
       "title": "Matthew 1–28 — The Book of Matthew, Full Book | Audio Bible With Text, Every Verse (WEB, No Music)",
       "url": "https://youtu.be/EnHSjYIjNJ0",
