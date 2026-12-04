@@ -1,13 +1,16 @@
-# Bible Learning Web App — MVP v0.2
+# Bible Learning Web App — MVP v0.3
 
 Status: proposed implementation contract. Owner release approval required. Web app only; paperback/KDP work, checkout and paid content are deferred. Scripture remains free.
 
 ## Definition of done
 - A discoverable /learn/ Bible Puzzle Arcade on the existing WEB Bible Out Loud site, with one complete free playable sample of every one of the 32 catalog formats in PUZZLE_CATALOG.md. No placeholders, screenshots masquerading as games, payment gates, or login requirement. Release incrementally by reviewed milestones; full MVP completion requires all 32.
-- First vertical slice: Genesis 1–2, ten source-verified quiz questions and a reusable selection engine. Expand toward 50 distinct questions; true/false, cloze, match, sequence and flashcard samples. Other formats may use other canonical passages when Creation cannot support meaningful, unambiguous activities. Do not fabricate facts to meet quotas.
+- First vertical slice: Genesis 1:1–31, The Creation, ten source-verified quiz questions and a reusable selection engine. Add distinct activities in verse order; expand only where educationally justified. Genesis 2 and 3 follow as separate collections. Other formats may use later passages when Genesis 1 cannot support meaningful, unambiguous activities. Do not fabricate facts to meet quotas or reveal unapproved later collections.
 - Each sample has instructions, a learning objective, actual interaction, deterministic validation, helpful feedback, exact WEB evidence and verse references, retry/reset, keyboard/touch alternatives and anonymous local progress. A sample can be a small set or a complete puzzle appropriate to its format; not every format requires ten questions.
 - Homepage link, accessible catalog, Bible-order collection navigation, link to existing public read-along when available; preserve existing site, video rendering, merchandise, analytics and privacy protections. No deployment or publication without owner approval.
 - Independently verify all educational content before release. Self-review alone is not independent QC. No runtime AI dependency or inference per visitor.
+
+## Editorial scope: Greatest Stories Ever Told
+Launch with story-led learning rather than requiring a full puzzle pack for every chapter. Start at Genesis 1 and advance in canonical Bible order, with granular chapter-level activities inside story collections. Use the existing Greatest Stories Ever Told video catalog as the primary integration point, not as a claim of exhaustive Bible coverage. The existing Genesis 1–3 recording supports the first three chapters; do not claim chapter-specific timestamps without checking the recording. Additional stories and passage boundaries require source verification; clearly distinguish planned collections from available ones. Broader chapter-by-chapter coverage is a later expansion, not a launch blocker.
 
 ## Architecture
 Reuse static site/, netlify.toml, Node build, existing CSS/branding, canonical data/bible-order.json and data/videos.json, existing browser and accessibility checks. Use semantic HTML, CSS, modular JavaScript and deterministic JSON datasets. No new frontend framework, separate domain, database, accounts or live payment in this sprint.
