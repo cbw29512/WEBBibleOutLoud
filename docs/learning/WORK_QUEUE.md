@@ -1,6 +1,6 @@
 # Penny execution queue — story-led web MVP
 
-Owner direction: prioritize web app, Genesis 1 first, greatest stories in canonical order, free playable samples of educationally justified formats. No KDP or live commerce. This queue is a planning document, not permission to bypass local task admission.
+Owner direction: prioritize web app, Genesis 1 first, greatest stories in canonical order, free playable samples of educationally justified formats. No KDP or live commerce. This queue is a planning document, not permission to bypass local task admission. The repository-root AGENTS.md is the mandatory execution contract; read it at every new task admission. A task cannot be admitted unless its dependencies, acceptance criteria, scope, revision and time budget are explicit.
 
 States: queued -> ready (dependencies and workspace validated, approved local admission) -> running -> review -> accepted or blocked. Independent QC and owner release remain gates. Record commit, tests, scope, blocker and next ready task. One bounded task at a time per local worker. Suggested runtime 20–45 minutes per task, split further if necessary; use existing scheduler limits, no unbounded retry. After failure park and select independent approved work. Do not change permissions or scheduler security to force completion.
 
@@ -28,4 +28,4 @@ Parallel planning is allowed; execution is governed by the existing local schedu
 ## Story roadmap
 Genesis 1 (Creation) first, Genesis 2 (Garden), Genesis 3 (Fall), Genesis 4 (Cain and Abel), Genesis 6–9 (Flood), Genesis 11 (Babel), then Abraham, Jacob, Joseph, Exodus and subsequent canonical stories. Proposed boundaries subject to editorial and source checks. Existing data/videos.json Genesis 1–3 video https://youtu.be/P4Pv-9XiHW4 is available; link without inventing timestamps. Use later stories for samples where needed, but no unverified or premature public release.
 
-Initial assignment: P01 only. Next eligible P02 after source pinning. Do not generate questions from model memory.
+Initial assignment: P01 only. Before starting, verify authorized workspace read/write capability with one scoped probe; do not audit unrelated paths. If denied, report once and stop. Next eligible P02 after source pinning. Do not generate questions from model memory.
