@@ -1,9 +1,139 @@
 {
   "description": "All currently public uploads with Bible-reference metadata. Complete books, Shorts, longer passages, and curated Greatest Bible Stories are shown in canonical scripture order.",
   "sourceChannel": "https://www.youtube.com/@WEBBibleOutLoud",
-  "lastSynced": "2026-12-02",
+  "lastSynced": "2026-12-07",
   "featuredShorts": 12,
   "videos": [
+    {
+      "title": "Matthew 6:25–34 — Do Not Worry | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/VVDVxGp9nHc",
+      "type": "short",
+      "publishedAt": "2026-12-07T15:00:18Z",
+      "bibleBook": "Matthew",
+      "chapter": 6,
+      "verse": 25
+    },
+    {
+      "title": "Luke 1:26–38 — The Angel Gabriel Visits Mary | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/B_ArLbvAGbE",
+      "type": "short",
+      "publishedAt": "2026-12-06T15:00:35Z",
+      "bibleBook": "Luke",
+      "chapter": 1,
+      "verse": 26
+    },
+    {
+      "title": "Luke 23:33–46 — The Crucifixion | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/VPf-5dQiJq4",
+      "type": "short",
+      "publishedAt": "2026-12-05T15:00:23Z",
+      "bibleBook": "Luke",
+      "chapter": 23,
+      "verse": 33
+    },
+    {
+      "title": "Mark 1–16 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
+      "url": "https://youtu.be/yxgFly5qA0U",
+      "type": "long",
+      "publishedAt": "2026-12-04T17:00:09Z",
+      "bibleBook": "Mark",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Matthew 5:1–16 — The Beatitudes | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/VAY54FqD6-U",
+      "type": "short",
+      "publishedAt": "2026-12-04T15:00:22Z",
+      "bibleBook": "Matthew",
+      "chapter": 5,
+      "verse": 1
+    },
+    {
+      "title": "Proverbs 1–31 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
+      "url": "https://youtu.be/yPVKXzPBJ4Q",
+      "type": "long",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "bibleBook": "Proverbs",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Luke 2:1–14 — The Birth of Jesus | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/JxhB2xoiNkU",
+      "type": "short",
+      "publishedAt": "2026-12-03T15:00:33Z",
+      "bibleBook": "Luke",
+      "chapter": 2,
+      "verse": 1
+    },
+    {
+      "title": "Exodus for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/16peTH_A60o",
+      "type": "long",
+      "publishedAt": "2026-12-03T13:36:19Z",
+      "bibleBook": "Exodus",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Matthew 1–2 — The Birth of Jesus, the Wise Men | Audio Bible With Text (WEB, No Music)",
+      "url": "https://youtu.be/fp1wCJaPdAo",
+      "type": "long",
+      "publishedAt": "2026-12-02T20:00:13Z",
+      "bibleBook": "Matthew",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "passage"
+    },
+    {
+      "title": "Matthew 2:1–12 — The Wise Men Visit Jesus | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/7ftzu-Ex70Y",
+      "type": "short",
+      "publishedAt": "2026-12-02T15:00:21Z",
+      "bibleBook": "Matthew",
+      "chapter": 2,
+      "verse": 1
+    },
+    {
+      "title": "Luke 10:25–37 — The Good Samaritan | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/2ayhgPAivHw",
+      "type": "short",
+      "publishedAt": "2026-12-01T15:00:39Z",
+      "bibleBook": "Luke",
+      "chapter": 10,
+      "verse": 25
+    },
+    {
+      "title": "Luke 15:22–32 — The Prodigal Son, Part 2 | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/Vc2AUB8nOe0",
+      "type": "short",
+      "publishedAt": "2026-12-01T01:00:28Z",
+      "bibleBook": "Luke",
+      "chapter": 15,
+      "verse": 22
+    },
+    {
+      "title": "Matthew 14:22–33 — Jesus Walks on the Water | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/c6dFts3hgMA",
+      "type": "short",
+      "publishedAt": "2026-11-30T23:00:19Z",
+      "bibleBook": "Matthew",
+      "chapter": 14,
+      "verse": 22
+    },
+    {
+      "title": "Exodus 2:1–10 — Baby Moses in the Basket | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/lQjLrBLRGdM",
+      "type": "short",
+      "publishedAt": "2026-11-30T19:00:36Z",
+      "bibleBook": "Exodus",
+      "chapter": 2,
+      "verse": 1
+    },
     {
       "title": "Jude for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
       "url": "https://youtu.be/T3CP_GwuT4w",
@@ -351,36 +481,6 @@
       "type": "long",
       "publishedAt": "2026-11-25T17:00:23Z",
       "bibleBook": "Luke",
-      "chapter": 1,
-      "verse": 1,
-      "scope": "book"
-    },
-    {
-      "title": "Genesis for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
-      "url": "https://youtu.be/3oyodMxLfs8",
-      "type": "long",
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "bibleBook": "Genesis",
-      "chapter": 1,
-      "verse": 1,
-      "scope": "book"
-    },
-    {
-      "title": "Exodus for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
-      "url": "https://youtu.be/PHHRISEiHxU",
-      "type": "long",
-      "publishedAt": "2026-11-24T15:42:23Z",
-      "bibleBook": "Exodus",
-      "chapter": 1,
-      "verse": 1,
-      "scope": "book"
-    },
-    {
-      "title": "Leviticus for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
-      "url": "https://youtu.be/Rv90DdmUJo0",
-      "type": "long",
-      "publishedAt": "2026-11-24T15:41:42Z",
-      "bibleBook": "Leviticus",
       "chapter": 1,
       "verse": 1,
       "scope": "book"
