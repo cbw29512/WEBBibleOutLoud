@@ -1946,6 +1946,212 @@
      "label": "Jude Chapter 1"
     }
    ]
+  },
+  {
+   "bibleBook": "Mark",
+   "slug": "mark",
+   "videoId": "yxgFly5qA0U",
+   "summary": "The Gospel of Mark opens with John the Baptizer and the baptism of Jesus, then moves quickly through his teaching, healing and miracles in Galilee. It follows him to Jerusalem, the cross and the empty tomb.",
+   "durationSeconds": 5964,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Mark Chapter 1"
+    },
+    {
+     "t": 376,
+     "label": "Mark Chapter 2"
+    },
+    {
+     "t": 642,
+     "label": "Mark Chapter 3"
+    },
+    {
+     "t": 910,
+     "label": "Mark Chapter 4"
+    },
+    {
+     "t": 1257,
+     "label": "Mark Chapter 5"
+    },
+    {
+     "t": 1626,
+     "label": "Mark Chapter 6"
+    },
+    {
+     "t": 2132,
+     "label": "Mark Chapter 7"
+    },
+    {
+     "t": 2456,
+     "label": "Mark Chapter 8"
+    },
+    {
+     "t": 2790,
+     "label": "Mark Chapter 9"
+    },
+    {
+     "t": 3244,
+     "label": "Mark Chapter 10"
+    },
+    {
+     "t": 3718,
+     "label": "Mark Chapter 11"
+    },
+    {
+     "t": 4014,
+     "label": "Mark Chapter 12"
+    },
+    {
+     "t": 4433,
+     "label": "Mark Chapter 13"
+    },
+    {
+     "t": 4759,
+     "label": "Mark Chapter 14"
+    },
+    {
+     "t": 5403,
+     "label": "Mark Chapter 15"
+    },
+    {
+     "t": 5783,
+     "label": "Mark Chapter 16"
+    }
+   ]
+  },
+  {
+   "bibleBook": "Proverbs",
+   "slug": "proverbs",
+   "videoId": "yPVKXzPBJ4Q",
+   "summary": "The Book of Proverbs gathers short sayings and longer instructions on wisdom and folly, beginning with a father urging his son to seek wisdom and the fear of the LORD. It covers speech, work, money, justice, family, friendship and humility, and ends with the words of Agur, the words of King Lemuel, and the portrait of a worthy woman.",
+   "durationSeconds": 6344,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Proverbs Chapter 1"
+    },
+    {
+     "t": 234,
+     "label": "Proverbs Chapter 2"
+    },
+    {
+     "t": 372,
+     "label": "Proverbs Chapter 3"
+    },
+    {
+     "t": 603,
+     "label": "Proverbs Chapter 4"
+    },
+    {
+     "t": 798,
+     "label": "Proverbs Chapter 5"
+    },
+    {
+     "t": 953,
+     "label": "Proverbs Chapter 6"
+    },
+    {
+     "t": 1199,
+     "label": "Proverbs Chapter 7"
+    },
+    {
+     "t": 1383,
+     "label": "Proverbs Chapter 8"
+    },
+    {
+     "t": 1630,
+     "label": "Proverbs Chapter 9"
+    },
+    {
+     "t": 1761,
+     "label": "Proverbs Chapter 10"
+    },
+    {
+     "t": 1979,
+     "label": "Proverbs Chapter 11"
+    },
+    {
+     "t": 2208,
+     "label": "Proverbs Chapter 12"
+    },
+    {
+     "t": 2399,
+     "label": "Proverbs Chapter 13"
+    },
+    {
+     "t": 2570,
+     "label": "Proverbs Chapter 14"
+    },
+    {
+     "t": 2805,
+     "label": "Proverbs Chapter 15"
+    },
+    {
+     "t": 3025,
+     "label": "Proverbs Chapter 16"
+    },
+    {
+     "t": 3251,
+     "label": "Proverbs Chapter 17"
+    },
+    {
+     "t": 3455,
+     "label": "Proverbs Chapter 18"
+    },
+    {
+     "t": 3613,
+     "label": "Proverbs Chapter 19"
+    },
+    {
+     "t": 3821,
+     "label": "Proverbs Chapter 20"
+    },
+    {
+     "t": 4030,
+     "label": "Proverbs Chapter 21"
+    },
+    {
+     "t": 4239,
+     "label": "Proverbs Chapter 22"
+    },
+    {
+     "t": 4430,
+     "label": "Proverbs Chapter 23"
+    },
+    {
+     "t": 4675,
+     "label": "Proverbs Chapter 24"
+    },
+    {
+     "t": 4916,
+     "label": "Proverbs Chapter 25"
+    },
+    {
+     "t": 5116,
+     "label": "Proverbs Chapter 26"
+    },
+    {
+     "t": 5306,
+     "label": "Proverbs Chapter 27"
+    },
+    {
+     "t": 5494,
+     "label": "Proverbs Chapter 28"
+    },
+    {
+     "t": 5698,
+     "label": "Proverbs Chapter 29"
+    },
+    {
+     "t": 5881,
+     "label": "Proverbs Chapter 30"
+    },
+    {
+     "t": 6138,
+     "label": "Proverbs Chapter 31"
+    }
+   ]
   }
  ]
 }
