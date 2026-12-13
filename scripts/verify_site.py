@@ -69,6 +69,8 @@ by_id = {item["id"]: item for item in merch["products"]}
 featured = [by_id[i] for i in featured_ids]
 page = Page()
 page.feed(html)
+# Coming-soon For Sleep cards all link to the channel, so that one href may repeat.
+CHANNEL_SOON = "https://www.youtube.com/@WEBBibleOutLoud?sub_confirmation=1"
 errors = []
 def verify(condition, issue):
     if not condition:
@@ -105,32 +107,24 @@ for x in books:
     verify(bp.exists(), "missing book page " + book_page(x))
     if bp.exists():
         t = bp.read_text(encoding="utf-8")
-        verify(x["title"] in t and x["url"] in t and 'rel="canonical" href="' + HOME + book_page(x).lstrip("/") + '"' in t, "book page title/link/canonical wrong: " + book_page(x))
+        verify(x["title"] in t and (x.get("status") == "coming_soon" or x["url"] in t) and 'rel="canonical" href="' + HOME + book_page(x).lstrip("/") + '"' in t, "book page title/link/canonical wrong: " + book_page(x))
         verify(HOME + book_page(x).lstrip("/") in sitemap, "book page missing from sitemap: " + book_page(x))
-verify((SITE / "sleep/index.html").exists() and all(x["url"] in (SITE / "sleep/index.html").read_text(encoding="utf-8") for x in sleep), "For Sleep page missing a sleep video")
+verify((SITE / "sleep/index.html").exists() and all((CHANNEL_SOON in (SITE / "sleep/index.html").read_text(encoding="utf-8")) if x.get("status") == "coming_soon" else x["url"] in (SITE / "sleep/index.html").read_text(encoding="utf-8") for x in sleep), "For Sleep page missing a sleep video")
 verify("https://www.youtube.com/playlist?list=PLF5WA__O4zfE" in (SITE / "sleep/index.html").read_text(encoding="utf-8"), "For Sleep page missing the For Sleep playlist")
 books_index = (SITE / "books/index.html").read_text(encoding="utf-8")
 sleep_index = (SITE / "sleep/index.html").read_text(encoding="utf-8")
 verify("frame-src https://www.youtube-nocookie.com" in headers, "book-page player needs frame-src youtube-nocookie")
-verify(len(set(page.videos)) == len(page.videos), "duplicate video cards")
+verify(len([u for u in page.videos if u != CHANNEL_SOON]) == len(set(u for u in page.videos if u != CHANNEL_SOON)), "duplicate video cards")
 verify(all("/shorts/" not in url for url in page.videos), "Shorts must not be rendered as cards")
 verify('data-type="short"' not in html and 'data-filter="short"' not in html, "Shorts filter or Shorts cards still present")
 verify('id="video-search"' not in html and 'id="load-more"' not in html, "old library search or load-more controls still present")
-# The hero states whole-Bible progress, computed here the same way the renderer does:
-# distinct Bible books that have a public whole-book recording, against the canon.
-read_aloud = {x["bibleBook"] for x in data["videos"] if x["type"] == "long" and x.get("scope") == "book"}
-canon_total = len(CANONICAL_BOOKS)
-progress_label = str(len(read_aloud)) + " of " + str(canon_total) + " books read aloud, word for word"
+# The hero shows a static promise line instead of the old "N of 66" counter and progress bar (Dec 13, 2026).
+PROMISE_LINE = "All 66 books of the Bible, read aloud word for word. New books added every week."
 stats_block = re.search(r"<!-- VIDEO_STATS_START -->(.*)<!-- VIDEO_STATS_END -->", html, re.S)
 stats_text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", stats_block.group(1))).strip() if stats_block else ""
-verify(stats_text == progress_label, "hero progress must equal the computed whole-Bible count, got: " + stats_text)
+verify(stats_text == PROMISE_LINE, "hero must show the static promise line, got: " + stats_text)
+verify("of 66" not in html and "bible-progress-bar" not in html, "the old N of 66 counter or progress bar is still on the homepage")
 verify('class="metrics"' not in html and "shop picks" not in html, "the old four-count hero strip must be gone")
-bar = re.search(r'role="progressbar" aria-valuenow="(\d+)" aria-valuemin="0" aria-valuemax="(\d+)"', html)
-verify(bar is not None and bar.group(1) == str(len(read_aloud)) and bar.group(2) == str(canon_total),
-       "progress bar values must be the computed count and the canon size")
-fill = re.search(r'class="bible-progress-fill" style="width:([0-9.]+)%"', html)
-verify(fill is not None and abs(float(fill.group(1)) - len(read_aloud) * 100 / canon_total) < 0.051,
-       "progress bar width must be the computed share of the canon")
 verify(html.count('id="shorts-button"') == 1, "expected one Shorts button")
 verify(html.count(SHORTS) == 1, "Shorts button URL missing or duplicated")
 verify("".join(page.text).strip() == "Watch the Shorts on YouTube", "Shorts button text is wrong")
@@ -171,7 +165,7 @@ verify(card_hrefs("stories") == [x["url"] for x in ordered_passages],
        "Greatest Stories Ever Told must appear in canonical Bible order")
 verify(card_hrefs("books") == [book_page(x) for x in ordered_books],
        "Full Books must appear in canonical Bible order")
-verify(card_hrefs("sleep") == [x["url"] for x in ordered_sleep],
+verify(card_hrefs("sleep") == [CHANNEL_SOON if x.get("status") == "coming_soon" else x["url"] for x in ordered_sleep],
        "For Sleep must appear in canonical Bible order")
 
 # Merch stays free of the donation link; the one support link lives in its own last section.
@@ -236,11 +230,11 @@ verify(EXPECTED_SECTIONS[-1] == "support" and rendered_order[-1] == "support",
 verify([m.group(1) for m in re.finditer(r'<a class="vid"[^>]*?href="([^"]+)"', books_index)]
        == [book_page(x) for x in ordered_books], "/books/ must list complete books in canonical Bible order")
 verify([m.group(1) for m in re.finditer(r'<a class="vid"[^>]*?href="([^"]+)"', sleep_index)]
-       == [x["url"] for x in ordered_sleep], "/sleep/ must list For Sleep readings in canonical Bible order")
+       == [CHANNEL_SOON if x.get("status") == "coming_soon" else x["url"] for x in ordered_sleep], "/sleep/ must list For Sleep readings in canonical Bible order")
 for video in ordered_sleep:
     book_html = SITE / "books" / video["bibleBook"].lower().replace(" ", "-") / "index.html"
     if book_html.exists():
-        verify(video["url"] in book_html.read_text(encoding="utf-8"),
+        verify(video["url"] in book_html.read_text(encoding="utf-8") or (video.get("status") == "coming_soon" and "for Sleep is coming soon" in book_html.read_text(encoding="utf-8")),
                "book page missing its For Sleep link: " + video["bibleBook"])
 
 # Cards carry the Bible book, never a posting date.

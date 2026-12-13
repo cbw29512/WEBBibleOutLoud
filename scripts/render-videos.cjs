@@ -76,6 +76,7 @@ const videos=dataset.videos.map(v=>{
   if(!titleMatchesBook)throw Error("Bible book metadata does not match title: "+v.title);
   if(v.story && (v.type!=="short" || typeof v.story!=="string" || !v.story.trim()))
     throw Error("Only known short video story clips may carry a story field");
+  if(v.status!==undefined && v.status!=="coming_soon")throw Error("Unknown status (only \"coming_soon\" is allowed): "+v.title);
   return {...v,id,scriptureOrder:scriptureOrder(v)};
 });
 const shorts=videos.filter(v=>v.type==="short"),long=videos.filter(v=>v.type==="long");
@@ -89,7 +90,11 @@ if(sleep.some(v=>!isSleep(v)))throw Error("For Sleep videos are identified by th
 // Greatest Stories Ever Told sits at the top of the page, so the hero features its first entry.
 const featured=passages[0];
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const thumb=v=>"https://i.ytimg.com/vi/"+v.id+"/hqdefault.jpg";
+const CHANNEL="https://www.youtube.com/@WEBBibleOutLoud?sub_confirmation=1";
+const isComingSoon=v=>v.status==="coming_soon";
+const slugOfBook=b=>b.toLowerCase().replace(/ /g,"-");
+const comingThumb=(v,kind)=>"/assets/coming-soon/"+slugOfBook(v.bibleBook)+"_"+(kind==="sleep"?"fs":"fb")+".jpg";
+const thumb=v=>isComingSoon(v)?comingThumb(v,isSleep(v)?"sleep":"book"):"https://i.ytimg.com/vi/"+v.id+"/hqdefault.jpg";
 const hero='<article class="feature" aria-label="Featured Bible reading">\n'+
 '  <a class="feature-media" href="'+escape(featured.url)+'" target="_blank" rel="noopener noreferrer" aria-label="Watch '+escape(featured.title)+' on YouTube">\n'+
 '    <img src="'+thumb(featured)+'" alt="'+escape(featured.title)+' video thumbnail" width="480" height="360" fetchpriority="high">\n'+
@@ -103,23 +108,15 @@ const hero='<article class="feature" aria-label="Featured Bible reading">\n'+
 const ogImage='<meta property="og:image" content="'+thumb(featured)+'">\n  '+
 '<meta property="og:image:alt" content="'+escape(featured.title)+'">\n  '+
 '<meta name="twitter:card" content="summary_large_image">';
-// One line of whole-Bible progress instead of a tally of what is on the page. A book counts
-// once it has any public whole-book recording — the read-along Full Book or the voice-only
-// For Sleep reading — and a second recording of the same book does not count again. The total
-// is the canon in data/bible-order.json, so neither number is written by hand.
-const booksReadAloud=[...new Set(long.filter(v=>v.scope==="book").map(v=>v.bibleBook))];
-if(booksReadAloud.length<1 || booksReadAloud.length>BIBLE_BOOKS.length) throw Error("Whole-Bible progress is outside the canon");
-const canonSize=BIBLE_BOOKS.length;
-const fillWidth=(booksReadAloud.length*100/canonSize).toFixed(2);
+// Static promise line (Chris, Dec 13 2026): the old "N of 66 books read aloud" counter and bar were
+// inaccurate because they counted Private books, so no count is computed any more.
 const stats='<div class="bible-progress">\n'+
-'  <p class="bible-progress-label" id="bible-progress-label"><strong>'+booksReadAloud.length+'</strong> of <strong>'+canonSize+'</strong> books read aloud, word for word</p>\n'+
-'  <div class="bible-progress-bar" role="progressbar" aria-valuenow="'+booksReadAloud.length+'" aria-valuemin="0" aria-valuemax="'+canonSize+'" aria-labelledby="bible-progress-label">\n'+
-'    <span class="bible-progress-fill" style="width:'+fillWidth+'%"></span>\n'+
-'  </div>\n</div>';
+'  <p class="bible-progress-label" id="bible-progress-label">All <strong>66</strong> books of the Bible, read aloud word for word. New books added every week.</p>\n'+
+'</div>';
 // Cards never show a posting date; the Bible book is the only metadata on a card.
-const card=(v,kind)=>'<a class="vid" data-type="long" data-scope="'+kind+'" data-book="'+escape(v.bibleBook)+'" data-scripture-order="'+v.scriptureOrder+'" href="'+escape(kind==="book"?bookPagePath(v):v.url)+'"'+(kind==="book"?'':' target="_blank" rel="noopener noreferrer"')+'>\n'+
+const card=(v,kind)=>'<a class="vid" data-type="long" data-scope="'+kind+'" data-book="'+escape(v.bibleBook)+'" data-scripture-order="'+v.scriptureOrder+'" href="'+escape(kind==="book"?bookPagePath(v):isComingSoon(v)?CHANNEL:v.url)+'"'+(kind==="book"?'':' target="_blank" rel="noopener noreferrer"')+(isComingSoon(v)?' data-status="coming_soon"':'')+'>\n'+
 '  <span class="thumb"><img src="'+thumb(v)+'" alt="" loading="lazy" decoding="async" width="480" height="360"><span class="type-tag">'+(kind==="book"?"Complete book":kind==="sleep"?"For Sleep":"Story")+'</span></span>\n'+
-'  <span class="vid-content"><span class="vid-title">'+escape(v.title)+'</span><span class="vid-meta"><span>'+escape(v.bibleBook)+'</span><span class="vid-cta">'+(kind==="book"?"Open →":"Watch ↗")+'</span></span></span>\n</a>';
+'  <span class="vid-content"><span class="vid-title">'+escape(v.title)+'</span><span class="vid-meta"><span>'+escape(v.bibleBook)+'</span><span class="vid-cta">'+(isComingSoon(v)?"Coming soon":kind==="book"?"Open →":"Watch ↗")+'</span></span></span>\n</a>';
 let html=fs.readFileSync(htmlPath,"utf8");
 function inject(name,body){
   const a="<!-- "+name+"_START -->",b="<!-- "+name+"_END -->";
@@ -147,7 +144,7 @@ const sleepSchema={
   "@type":"ItemList",
   "name":"For Sleep readings on WEB Bible Out Loud",
   "numberOfItems":sleep.length,
-  "itemListElement":sleep.map((v,i)=>({"@type":"ListItem","position":i+1,"name":v.title,"url":v.url}))
+  "itemListElement":sleep.map((v,i)=>({"@type":"ListItem","position":i+1,"name":v.title,"url":isComingSoon(v)?CHANNEL:v.url}))
 };
 // Each card is the product's own storefront mockup: lazy, sized up front so nothing shifts,
 // WebP first with a JPEG fallback, and alt text that is exactly the product name on the card.

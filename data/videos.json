@@ -32,6 +32,18 @@
       "verse": 33
     },
     {
+      "title": "Mark for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/010byWi6NHw",
+      "type": "long",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "bibleBook": "Mark",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book",
+      "status": "coming_soon",
+      "pending_id": "010byWi6NHw"
+    },
+    {
       "title": "Mark 1–16 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
       "url": "https://youtu.be/yxgFly5qA0U",
       "type": "long",
@@ -39,7 +51,9 @@
       "bibleBook": "Mark",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon",
+      "pending_id": "uvLJ_B-4xgg"
     },
     {
       "title": "Matthew 5:1–16 — The Beatitudes | WEB Bible Read Along #Shorts",
@@ -172,7 +186,8 @@
       "bibleBook": "Matthew",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "Luke 15:11–21 — The Prodigal Son, Part 1 | WEB Bible Read Along #Shorts",
@@ -463,7 +478,8 @@
       "bibleBook": "Luke",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "Deuteronomy 1–34 — The Book of Deuteronomy, Full Book | Audio Bible With Text (WEB, No Music)",
@@ -473,7 +489,8 @@
       "bibleBook": "Deuteronomy",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "Deuteronomy for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
@@ -483,7 +500,8 @@
       "bibleBook": "Deuteronomy",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "Luke 1–24 — The Book of Luke, Full Book | Audio Bible With Text, Every Verse (WEB, No Music)",
@@ -493,7 +511,8 @@
       "bibleBook": "Luke",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "Numbers for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
