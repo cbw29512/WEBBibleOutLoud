@@ -1,0 +1,40 @@
+name: Promote coming-soon cards
+# Every 30 minutes, check the channel's public RSS feed and turn coming-soon site cards into
+# normal cards once their video is public. Commits to main only when something changed, which
+# triggers the normal Netlify build. Commits made with GITHUB_TOKEN do not start other workflows,
+# and this workflow never commits when git shows no change, so it cannot loop.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: promote-coming-soon
+  cancel-in-progress: false
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check for newly public coming-soon videos
+        run: python scripts/promote_coming_soon.py
+      - name: Commit only if something changed
+        run: |
+          if [ -z "$(git status --porcelain -- data site)" ]; then
+            echo "No change; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site
+          git commit -m "Promote coming-soon cards whose videos are now public"
+          git push origin HEAD:main
