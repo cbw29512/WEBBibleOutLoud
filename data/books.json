@@ -2152,6 +2152,27 @@
      "label": "Proverbs Chapter 31"
     }
    ]
+  },
+  {
+   "bibleBook": "Nahum",
+   "slug": "nahum",
+   "videoId": "VwNnFekTRE8",
+   "summary": "Nahum announces the LORD's judgment on Nineveh, the capital of Assyria, for its violence and cruelty. It shows God as slow to anger yet just, a stronghold for those who take refuge in him, and it ends with the news of peace for Judah.",
+   "durationSeconds": 554,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Nahum Chapter 1"
+    },
+    {
+     "t": 165,
+     "label": "Nahum Chapter 2"
+    },
+    {
+     "t": 317,
+     "label": "Nahum Chapter 3"
+    }
+   ]
   }
  ]
 }
