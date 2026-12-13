@@ -1,3 +1,4 @@
+CHANNEL_SOON = "https://www.youtube.com/@WEBBibleOutLoud?sub_confirmation=1"  # coming-soon For Sleep cards link to the channel
 #!/usr/bin/env python3
 """Verify the public website shows stories, Full Books, merch, and one Shorts button."""
 import time
@@ -53,13 +54,13 @@ assert home.count('data-scope="sleep"')==len(sleep), "For Sleep count does not m
 assert home.count('class="vid"')==len(books)+len(passages)+len(sleep), "only stories, Full Books and For Sleep should appear as cards"
 for v in books:
     page,_=fetch("/books/"+v["bibleBook"].lower().replace(" ","-")+"/")
-    assert v["title"] in page and v["url"] in page, "book page wrong for "+v["bibleBook"]
+    assert v["title"] in page and (v.get("status")=="coming_soon" or v["url"] in page), "book page wrong for "+v["bibleBook"]
 sleep_page,_=fetch("/sleep/")
-assert all(v["url"] in sleep_page for v in sleep), "For Sleep page incomplete"
+assert all((CHANNEL_SOON in sleep_page) if v.get("status")=="coming_soon" else v["url"] in sleep_page for v in sleep), "For Sleep page incomplete"
 assert 'id="stories"' in home and 'id="books"' in home and 'id="sleep"' in home and 'id="shop"' in home, "Stories, Full Books, For Sleep, or shop section missing"
 for section_id, expected in (("books", [f"/books/{v['bibleBook'].lower().replace(' ','-')}/" for v in sorted(books,key=key)]),
                              ("stories", [v["url"] for v in sorted(passages,key=key)]),
-                             ("sleep", [v["url"] for v in sorted(sleep,key=key)])):
+                             ("sleep", [CHANNEL_SOON if v.get("status")=="coming_soon" else v["url"] for v in sorted(sleep,key=key)])):
     block=re.search(r'<section id="'+section_id+r'"(.*?)</section>', home, re.S)
     assert block, f"{section_id} section missing from the live homepage"
     assert [m.group(1) for m in re.finditer(r'<a class="vid"[^>]*?href="([^"]+)"', block.group(1))]==expected, \

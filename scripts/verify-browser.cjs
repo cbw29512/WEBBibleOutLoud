@@ -13,9 +13,9 @@ const featured = merch.featuredIds.map(id => merch.products.find(p => p.id === i
 // rendered page matches, so a new video has to land in its Bible-order slot to pass.
 const { HOME_LAYOUT, SUPPORT_URL, BIBLE_BOOKS, collections, slugOf } = require("./bible-order.cjs");
 const { stories: passages, books, sleep } = collections(catalog.videos);
-// Same definition the renderer uses: distinct books with any public whole-book recording.
-const booksReadAloud = new Set(catalog.videos.filter(v => v.type === "long" && v.scope === "book").map(v => v.bibleBook)).size;
-const progressLabel = booksReadAloud + " of " + BIBLE_BOOKS.length + " books read aloud, word for word";
+// Static promise line replaced the computed "N of 66" counter and progress bar (Dec 13, 2026).
+
+const progressLabel = "All 66 books of the Bible, read aloud word for word. New books added every week.";
 const expectedSections = HOME_LAYOUT.sections.map(s => s.id);
 const titlesOf = list => list.map(v => v.title);
 const booksOf = list => list.map(v => v.bibleBook);
@@ -39,19 +39,7 @@ const SHORTS = "https://www.youtube.com/@webbibleoutloud/shorts";
       assert.equal((await page.locator(".bible-progress-label").innerText()).replace(/\s+/g, " ").trim(), progressLabel,
         "Hero progress must state the computed whole-Bible count");
       assert.equal(await page.locator(".metrics").count(), 0, "The old four-count hero strip must be gone");
-      const bar = page.locator(".bible-progress-bar");
-      assert.equal(await bar.getAttribute("role"), "progressbar");
-      assert.equal(await bar.getAttribute("aria-valuenow"), String(booksReadAloud));
-      assert.equal(await bar.getAttribute("aria-valuemin"), "0");
-      assert.equal(await bar.getAttribute("aria-valuemax"), String(BIBLE_BOOKS.length));
-      assert.equal(await bar.getAttribute("aria-labelledby"), "bible-progress-label");
-      const share = await page.locator(".bible-progress-fill").evaluate(el => {
-        const track = el.parentElement.getBoundingClientRect().width;
-        return track ? el.getBoundingClientRect().width / track : 0;
-      });
-      assert.ok(Math.abs(share - booksReadAloud / BIBLE_BOOKS.length) < 0.02,
-        "Progress fill must be " + booksReadAloud + "/" + BIBLE_BOOKS.length + " of the track");
-      assert.equal(await page.locator("#shorts-button").count(), 1, "Expected one Shorts button");
+      assert.equal(await page.locator(".bible-progress-bar").count(), 0, "The old progress bar must be gone");
       assert.equal(await page.locator("#shorts-button").innerText(), "Watch the Shorts on YouTube");
       assert.equal(await page.locator("#shorts-button").getAttribute("href"), SHORTS);
       assert.equal(await page.locator("a[href='https://www.youtube.com/@webbibleoutloud/shorts']").count(), 1);
@@ -171,8 +159,14 @@ const SHORTS = "https://www.youtube.com/@webbibleoutloud/shorts";
         }
         if (rel.startsWith("books/") && rel !== "books/index.html") {
           const v = books.find(b => rel === "books/" + slugOf(b.bibleBook) + "/index.html");
+          if (v.status === "coming_soon") {
+            const c = await page.content();
+            assert.ok(!c.includes(v.url) && c.includes("/assets/coming-soon/"), rel + " coming-soon page must show the coming-soon image and not link its Private video");
+            assert.equal(await page.locator(".lite-play").count(), 0, rel + " coming-soon page must not embed a player");
+          } else {
           assert.ok((await page.content()).includes(v.url), rel + " must link its YouTube video");
           assert.equal(await page.locator(".lite-play").count(), 1, rel + " needs one play button");
+          }
         }
         await page.addScriptTag({path:axeScript});
         const audit = await page.evaluate(async () => window.axe.run(document, {runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa","wcag22aa"]}}));
