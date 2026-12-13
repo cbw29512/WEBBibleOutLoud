@@ -2173,6 +2173,48 @@
      "label": "Nahum Chapter 3"
     }
    ]
+  },
+  {
+   "bibleBook": "Habakkuk",
+   "slug": "habakkuk",
+   "videoId": "TGHKMHekONI",
+   "summary": "The full book of Habakkuk is the prophet's honest questions to God about injustice and God's answers, including that the righteous will live by faith. It ends with a prayer of trust and joy in God even when everything fails.",
+   "durationSeconds": 618,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Habakkuk Chapter 1"
+    },
+    {
+     "t": 177,
+     "label": "Habakkuk Chapter 2"
+    },
+    {
+     "t": 393,
+     "label": "Habakkuk Chapter 3"
+    }
+   ]
+  },
+  {
+   "bibleBook": "Joel",
+   "slug": "joel",
+   "videoId": "QNjrC9XH4Xw",
+   "summary": "The full book of Joel describes a devastating plague of locusts and calls the people to return to the LORD with all their hearts. It promises restoration and that God will pour out his Spirit on all flesh.",
+   "durationSeconds": 845,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Joel Chapter 1"
+    },
+    {
+     "t": 218,
+     "label": "Joel Chapter 2"
+    },
+    {
+     "t": 600,
+     "label": "Joel Chapter 3"
+    }
+   ]
   }
  ]
 }
