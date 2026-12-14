@@ -1,7 +1,7 @@
 {
   "description": "All currently public uploads with Bible-reference metadata. Complete books, Shorts, longer passages, and curated Greatest Bible Stories are shown in canonical scripture order.",
-  "sourceChannel": "https://www.youtube.com/@WEBBibleOutLoud",
-  "lastSynced": "2026-12-07",
+  "sourceChannel": "https://www.youtube.com/@WEBBibleOutLoud?sub_confirmation=1",
+  "lastSynced": "2026-12-14",
   "featuredShorts": 12,
   "videos": [
     {
@@ -35,49 +35,41 @@
       "title": "Mark for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
       "url": "https://youtu.be/010byWi6NHw",
       "type": "long",
-      "publishedAt": "2026-12-14T00:00:00Z",
+      "publishedAt": "2026-12-14T00:00:27Z",
       "bibleBook": "Mark",
       "chapter": 1,
       "verse": 1,
-      "scope": "book",
-      "status": "coming_soon",
-      "pending_id": "010byWi6NHw"
+      "scope": "book"
     },
     {
       "title": "Mark 1–16 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
-      "url": "https://youtu.be/yxgFly5qA0U",
+      "url": "https://youtu.be/uvLJ_B-4xgg",
       "type": "long",
-      "publishedAt": "2026-12-04T17:00:09Z",
+      "publishedAt": "2026-12-14T00:00:23Z",
       "bibleBook": "Mark",
       "chapter": 1,
       "verse": 1,
-      "scope": "book",
-      "status": "coming_soon",
-      "pending_id": "uvLJ_B-4xgg"
+      "scope": "book"
     },
     {
       "title": "Nahum for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
       "url": "https://youtu.be/pOCHqAlsa1U",
       "type": "long",
-      "publishedAt": "2026-12-14T12:00:00Z",
+      "publishedAt": "2026-12-14T12:00:28Z",
       "bibleBook": "Nahum",
       "chapter": 1,
       "verse": 1,
-      "scope": "book",
-      "status": "coming_soon",
-      "pending_id": "pOCHqAlsa1U"
+      "scope": "book"
     },
     {
       "title": "Nahum 1–3 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
       "url": "https://youtu.be/VwNnFekTRE8",
       "type": "long",
-      "publishedAt": "2026-12-14T12:00:00Z",
+      "publishedAt": "2026-12-14T12:00:18Z",
       "bibleBook": "Nahum",
       "chapter": 1,
       "verse": 1,
-      "scope": "book",
-      "status": "coming_soon",
-      "pending_id": "VwNnFekTRE8"
+      "scope": "book"
     },
     {
       "title": "Habakkuk for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
@@ -137,6 +129,16 @@
       "verse": 1
     },
     {
+      "title": "Genesis 6–9 — Noah and the Flood | Audio Bible With Text, Every Verse (WEB, No Music)",
+      "url": "https://youtu.be/Oa5sZo0P2Lo",
+      "type": "long",
+      "publishedAt": "2026-12-13T20:00:03Z",
+      "bibleBook": "Genesis",
+      "chapter": 6,
+      "verse": 1,
+      "scope": "passage"
+    },
+    {
       "title": "Proverbs for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
       "url": "https://youtu.be/3SCbcH_40H0",
       "type": "long",
@@ -164,6 +166,46 @@
       "bibleBook": "Luke",
       "chapter": 2,
       "verse": 1
+    },
+    {
+      "title": "Joshua 1–24 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
+      "url": "https://youtu.be/qauvn23ALzc",
+      "type": "long",
+      "publishedAt": "2026-12-11T18:00:11Z",
+      "bibleBook": "Joshua",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Joshua for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/QE7jmdsLuKE",
+      "type": "long",
+      "publishedAt": "2026-12-11T17:15:19Z",
+      "bibleBook": "Joshua",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Leviticus for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/FAPXVO5Kbh0",
+      "type": "long",
+      "publishedAt": "2026-12-03T13:51:54Z",
+      "bibleBook": "Leviticus",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Genesis for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/ejwxT0S0Xeg",
+      "type": "long",
+      "publishedAt": "2026-12-03T13:44:30Z",
+      "bibleBook": "Genesis",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
     },
     {
       "title": "Exodus for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",

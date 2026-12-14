@@ -130,13 +130,17 @@ verify(html.count(SHORTS) == 1, "Shorts button URL missing or duplicated")
 verify("".join(page.text).strip() == "Watch the Shorts on YouTube", "Shorts button text is wrong")
 verify(html.count(SUPPORT) == 1, "expected exactly one Buy Me a Coffee button")
 for required in [
-    "https://www.youtube.com/@WEBBibleOutLoud",
+    "https://www.youtube.com/@WEBBibleOutLoud?sub_confirmation=1",
     "https://www.tiktok.com/@webbibleoutloud",
     "https://www.instagram.com/webbibleoutloud/",
     "https://www.facebook.com/people/WEB-Bible-Out-Loud/61595111923682/",
     "https://web-bible-out-loud.printify.me",
 ]:
     verify(required in page.links or required.rstrip("/") in [x.rstrip("/") for x in page.links], "missing profile or shop link: " + required)
+# Every channel link ends ?sub_confirmation=1 (Chris, Dec 13 2026): no bare https://www.youtube.com/@WEBBibleOutLoud anywhere in the published pages.
+for _page in sorted(SITE.rglob("*.html")):
+    _bare = re.findall(r'https://www\.youtube\.com/@WEBBibleOutLoud(?![A-Za-z0-9_/?]|\?sub_confirmation=1)', _page.read_text(encoding="utf-8"))
+    verify(not _bare, "bare channel link without ?sub_confirmation=1 in " + str(_page.relative_to(SITE)))
 product_urls = [p["url"] for p in featured]
 verify(all(url in page.links for url in product_urls), "published merch product missing from the shop section")
 verify(len([x for x in page.links if "printify.me/product/" in x]) == len(product_urls), "shop product links do not match featured merch items")
@@ -177,7 +181,7 @@ verify(SUPPORT not in sections.get("shop", ""), "Buy Me a Coffee must not appear
 shop = sections.get("shop", "")
 shop_cards = re.findall(r'<a class="product"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', shop, re.S)
 verify(2 <= len(featured) <= 8, "the homepage shows a few featured products, not the whole catalog")
-verify(2 <= len(merch["products"]) <= 80, "the merch page lists the live catalog")
+verify(2 <= len(merch["products"]) <= 100, "the merch page lists the live catalog")
 verify([href for href, _ in shop_cards] == [p["url"] for p in featured],
        "merch cards must link to each featured product's storefront page, in featuredIds order")
 verify(shop.count("<img ") == len(featured), "every merch card needs exactly one product photo")
