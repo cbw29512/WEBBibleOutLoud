@@ -17,7 +17,7 @@ const merch = JSON.parse(fs.readFileSync(path.join(root, "data/merch.json"),"utf
 const SHOP_HOST="web-bible-out-loud.printify.me";
 if(new URL(merch.shopUrl).hostname!==SHOP_HOST) throw Error("Invalid Printify shop URL: "+merch.shopUrl);
 if(merch.merchPageUrl!=="/merch/") throw Error("Merch page URL must be /merch/");
-if(!Array.isArray(merch.products) || merch.products.length<2 || merch.products.length>80) throw Error("Expected 2-80 merch products");
+if(!Array.isArray(merch.products) || merch.products.length<2 || merch.products.length>100) throw Error("Expected 2-100 merch products");
 if(!Array.isArray(merch.featuredIds) || merch.featuredIds.length<2 || merch.featuredIds.length>8) throw Error("Expected 2-8 featured merch products");
 if(new Set(merch.featuredIds).size!==merch.featuredIds.length) throw Error("Duplicate featured merch id");
 for(const product of merch.products){

@@ -1950,9 +1950,9 @@
   {
    "bibleBook": "Mark",
    "slug": "mark",
-   "videoId": "yxgFly5qA0U",
+   "videoId": "uvLJ_B-4xgg",
    "summary": "The Gospel of Mark opens with John the Baptizer and the baptism of Jesus, then moves quickly through his teaching, healing and miracles in Galilee. It follows him to Jerusalem, the cross and the empty tomb.",
-   "durationSeconds": 5964,
+   "durationSeconds": 5982,
    "chapters": [
     {
      "t": 0,
@@ -2003,7 +2003,7 @@
      "label": "Mark Chapter 12"
     },
     {
-     "t": 4433,
+     "t": 4434,
      "label": "Mark Chapter 13"
     },
     {
@@ -2011,11 +2011,11 @@
      "label": "Mark Chapter 14"
     },
     {
-     "t": 5403,
+     "t": 5404,
      "label": "Mark Chapter 15"
     },
     {
-     "t": 5783,
+     "t": 5784,
      "label": "Mark Chapter 16"
     }
    ]
@@ -2213,6 +2213,111 @@
     {
      "t": 600,
      "label": "Joel Chapter 3"
+    }
+   ]
+  },
+  {
+   "bibleBook": "Joshua",
+   "slug": "joshua",
+   "videoId": "qauvn23ALzc",
+   "summary": "Joshua takes up the leadership of Israel after the death of Moses and leads the people across the Jordan River into the promised land. It tells of the fall of Jericho, the campaigns across the land, the division of the land among the tribes, and Joshua's final charge to serve the LORD.",
+   "durationSeconds": 7335,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Joshua Chapter 1"
+    },
+    {
+     "t": 218,
+     "label": "Joshua Chapter 2"
+    },
+    {
+     "t": 500,
+     "label": "Joshua Chapter 3"
+    },
+    {
+     "t": 698,
+     "label": "Joshua Chapter 4"
+    },
+    {
+     "t": 950,
+     "label": "Joshua Chapter 5"
+    },
+    {
+     "t": 1146,
+     "label": "Joshua Chapter 6"
+    },
+    {
+     "t": 1486,
+     "label": "Joshua Chapter 7"
+    },
+    {
+     "t": 1856,
+     "label": "Joshua Chapter 8"
+    },
+    {
+     "t": 2288,
+     "label": "Joshua Chapter 9"
+    },
+    {
+     "t": 2587,
+     "label": "Joshua Chapter 10"
+    },
+    {
+     "t": 3123,
+     "label": "Joshua Chapter 11"
+    },
+    {
+     "t": 3404,
+     "label": "Joshua Chapter 12"
+    },
+    {
+     "t": 3610,
+     "label": "Joshua Chapter 13"
+    },
+    {
+     "t": 3954,
+     "label": "Joshua Chapter 14"
+    },
+    {
+     "t": 4140,
+     "label": "Joshua Chapter 15"
+    },
+    {
+     "t": 4599,
+     "label": "Joshua Chapter 16"
+    },
+    {
+     "t": 4704,
+     "label": "Joshua Chapter 17"
+    },
+    {
+     "t": 4966,
+     "label": "Joshua Chapter 18"
+    },
+    {
+     "t": 5274,
+     "label": "Joshua Chapter 19"
+    },
+    {
+     "t": 5689,
+     "label": "Joshua Chapter 20"
+    },
+    {
+     "t": 5809,
+     "label": "Joshua Chapter 21"
+    },
+    {
+     "t": 6244,
+     "label": "Joshua Chapter 22"
+    },
+    {
+     "t": 6730,
+     "label": "Joshua Chapter 23"
+    },
+    {
+     "t": 6929,
+     "label": "Joshua Chapter 24"
     }
    ]
   }
