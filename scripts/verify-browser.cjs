@@ -81,7 +81,7 @@ const SHORTS = "https://www.youtube.com/@webbibleoutloud/shorts";
 
       // No card anywhere shows a posting date.
       const cardMeta = await page.locator(".vid-meta > span:first-child").allInnerTexts();
-      assert.ok(cardMeta.length > 0 && cardMeta.every(t => /^[1-3]? ?[A-Za-z ]+$/.test(t.trim()) && !/\d/.test(t)),
+      assert.ok(cardMeta.length > 0 && cardMeta.every(t => /^(?:[1-3] )?[A-Za-z]+(?: [A-Za-z]+)*$/.test(t.trim())),
         "Cards must show the Bible book, never a posting date");
 
       // Merch shows a few real product photos, each card opening that product on the storefront.
