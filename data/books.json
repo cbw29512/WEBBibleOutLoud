@@ -2429,6 +2429,62 @@
      "label": "2 Kings Chapter 25"
     }
    ]
+  },
+  {
+   "bibleBook": "Ecclesiastes",
+   "slug": "ecclesiastes",
+   "videoId": "yWuszCOdduU",
+   "summary": "The full book of Ecclesiastes is the Preacher's search for meaning in work, pleasure, wisdom and wealth, all of which he finds to be vanity under the sun. He concludes that the whole duty of man is to fear God and keep his commandments.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Ecclesiastes Chapter 1"
+    },
+    {
+     "t": 156,
+     "label": "Ecclesiastes Chapter 2"
+    },
+    {
+     "t": 443,
+     "label": "Ecclesiastes Chapter 3"
+    },
+    {
+     "t": 641,
+     "label": "Ecclesiastes Chapter 4"
+    },
+    {
+     "t": 789,
+     "label": "Ecclesiastes Chapter 5"
+    },
+    {
+     "t": 990,
+     "label": "Ecclesiastes Chapter 6"
+    },
+    {
+     "t": 1106,
+     "label": "Ecclesiastes Chapter 7"
+    },
+    {
+     "t": 1352,
+     "label": "Ecclesiastes Chapter 8"
+    },
+    {
+     "t": 1538,
+     "label": "Ecclesiastes Chapter 9"
+    },
+    {
+     "t": 1746,
+     "label": "Ecclesiastes Chapter 10"
+    },
+    {
+     "t": 1906,
+     "label": "Ecclesiastes Chapter 11"
+    },
+    {
+     "t": 2004,
+     "label": "Ecclesiastes Chapter 12"
+    }
+   ]
   }
  ]
 }
