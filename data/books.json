@@ -2661,6 +2661,26 @@
      "label": "Job Chapter 42"
     }
    ]
+  },
+  {
+   "bibleBook": "Zephaniah",
+   "slug": "zephaniah",
+   "videoId": "GOwj9tZWVJk",
+   "summary": "The full book of Zephaniah warns of the coming day of the LORD against Judah and the nations. It ends with a promise that God will rejoice over his people with singing.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Zephaniah Chapter 1"
+    },
+    {
+     "t": 209,
+     "label": "Zephaniah Chapter 2"
+    },
+    {
+     "t": 400,
+     "label": "Zephaniah Chapter 3"
+    }
+   ]
   }
  ]
 }
