@@ -2048,7 +2048,8 @@
       "bibleBook": "Job",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "Job 1–42 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
@@ -2078,7 +2079,8 @@
       "bibleBook": "Zephaniah",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     }
   ],
   "storyCollectionNote": "The curated stories currently have video coverage from the Gospel of John only. This is not a claim that other biblical stories have no available text."
