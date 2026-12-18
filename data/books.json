@@ -2681,6 +2681,22 @@
      "label": "Zephaniah Chapter 3"
     }
    ]
+  },
+  {
+   "bibleBook": "Haggai",
+   "slug": "haggai",
+   "videoId": "wya4y7WSBrs",
+   "summary": "The full book of Haggai is the prophet's call to the people who had returned from exile to stop neglecting the LORD's house and finish rebuilding the temple. It promises that the glory of the latter house will be greater than the former.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Haggai Chapter 1"
+    },
+    {
+     "t": 174,
+     "label": "Haggai Chapter 2"
+    }
+   ]
   }
  ]
 }
