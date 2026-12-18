@@ -2697,6 +2697,30 @@
      "label": "Haggai Chapter 2"
     }
    ]
+  },
+  {
+   "bibleBook": "Malachi",
+   "slug": "malachi",
+   "videoId": "jvWg0wxNzOg",
+   "summary": "The full book of Malachi, the last book of the Old Testament, calls the people back from careless worship and broken faithfulness. It promises a messenger to prepare the way and ends with the promise of Elijah coming before the day of the LORD.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Malachi Chapter 1"
+    },
+    {
+     "t": 192,
+     "label": "Malachi Chapter 2"
+    },
+    {
+     "t": 408,
+     "label": "Malachi Chapter 3"
+    },
+    {
+     "t": 624,
+     "label": "Malachi Chapter 4"
+    }
+   ]
   }
  ]
 }
