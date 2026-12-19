@@ -2109,7 +2109,8 @@
       "bibleBook": "Haggai",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "Malachi 1–4 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
@@ -2129,7 +2130,8 @@
       "bibleBook": "Malachi",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "John 3–4 — Born Again and the Woman at the Well | Audio Bible With Text, Every Verse (WEB, No Music)",
@@ -2149,7 +2151,8 @@
       "bibleBook": "Zechariah",
       "chapter": 1,
       "verse": 1,
-      "scope": "book"
+      "scope": "book",
+      "status": "coming_soon"
     },
     {
       "title": "Zechariah 1–14 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
@@ -2167,6 +2170,16 @@
       "type": "long",
       "publishedAt": "2026-12-19T12:00:02Z",
       "bibleBook": "2 Corinthians",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Ecclesiastes for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/e2AupXZ0EcE",
+      "type": "long",
+      "publishedAt": "2026-12-16T12:00:46Z",
+      "bibleBook": "Ecclesiastes",
       "chapter": 1,
       "verse": 1,
       "scope": "book"
