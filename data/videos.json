@@ -2048,8 +2048,7 @@
       "bibleBook": "Job",
       "chapter": 1,
       "verse": 1,
-      "scope": "book",
-      "status": "coming_soon"
+      "scope": "book"
     },
     {
       "title": "Job 1–42 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
@@ -2158,6 +2157,16 @@
       "type": "long",
       "publishedAt": "2026-12-19T00:00:32Z",
       "bibleBook": "Zechariah",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "2 Corinthians 1–13 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
+      "url": "https://youtu.be/oiNirvIgw3U",
+      "type": "long",
+      "publishedAt": "2026-12-19T12:00:02Z",
+      "bibleBook": "2 Corinthians",
       "chapter": 1,
       "verse": 1,
       "scope": "book"
