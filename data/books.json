@@ -2721,6 +2721,70 @@
      "label": "Malachi Chapter 4"
     }
    ]
+  },
+  {
+   "bibleBook": "Zechariah",
+   "slug": "zechariah",
+   "videoId": "oaN9neWD2oY",
+   "summary": "The full book of Zechariah holds the prophet's night visions encouraging the returned exiles to rebuild, and promises of a coming king, humble and riding on a donkey. It looks ahead to the day when the LORD will be King over all the earth.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Zechariah Chapter 1"
+    },
+    {
+     "t": 233,
+     "label": "Zechariah Chapter 2"
+    },
+    {
+     "t": 355,
+     "label": "Zechariah Chapter 3"
+    },
+    {
+     "t": 472,
+     "label": "Zechariah Chapter 4"
+    },
+    {
+     "t": 609,
+     "label": "Zechariah Chapter 5"
+    },
+    {
+     "t": 732,
+     "label": "Zechariah Chapter 6"
+    },
+    {
+     "t": 890,
+     "label": "Zechariah Chapter 7"
+    },
+    {
+     "t": 1029,
+     "label": "Zechariah Chapter 8"
+    },
+    {
+     "t": 1276,
+     "label": "Zechariah Chapter 9"
+    },
+    {
+     "t": 1483,
+     "label": "Zechariah Chapter 10"
+    },
+    {
+     "t": 1631,
+     "label": "Zechariah Chapter 11"
+    },
+    {
+     "t": 1822,
+     "label": "Zechariah Chapter 12"
+    },
+    {
+     "t": 1992,
+     "label": "Zechariah Chapter 13"
+    },
+    {
+     "t": 2108,
+     "label": "Zechariah Chapter 14"
+    }
+   ]
   }
  ]
 }
