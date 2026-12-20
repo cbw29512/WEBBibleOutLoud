@@ -2852,6 +2852,27 @@
    "videoId": "Rlm70m_ac9E",
    "summary": "The full book of 2 John is a short letter calling believers to walk in truth and love and to beware of deceivers who deny Jesus Christ.",
    "chapters": []
+  },
+  {
+   "bibleBook": "2 Thessalonians",
+   "slug": "2-thessalonians",
+   "videoId": "jWZ8lBRS-2M",
+   "summary": "The full book of 2 Thessalonians is Paul's second letter to the church in Thessalonica, encouraging them in persecution and correcting confusion about the day of the Lord. He urges them to stand firm and not grow weary in doing good.",
+   "durationSeconds": 426,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "2 Thessalonians Chapter 1"
+    },
+    {
+     "t": 111,
+     "label": "2 Thessalonians Chapter 2"
+    },
+    {
+     "t": 262,
+     "label": "2 Thessalonians Chapter 3"
+    }
+   ]
   }
  ]
 }
