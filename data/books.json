@@ -2873,6 +2873,30 @@
      "label": "2 Thessalonians Chapter 3"
     }
    ]
+  },
+  {
+   "bibleBook": "Colossians",
+   "slug": "colossians",
+   "videoId": "ga8uVVniUWs",
+   "summary": "The full book of Colossians is Paul's letter showing that Christ is supreme over all creation and that in him the fullness of God dwells. It calls believers to set their minds on things above and live a new life.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Colossians Chapter 1"
+    },
+    {
+     "t": 259,
+     "label": "Colossians Chapter 2"
+    },
+    {
+     "t": 465,
+     "label": "Colossians Chapter 3"
+    },
+    {
+     "t": 666,
+     "label": "Colossians Chapter 4"
+    }
+   ]
   }
  ]
 }
