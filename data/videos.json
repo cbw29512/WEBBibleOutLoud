@@ -1,9 +1,27 @@
 {
   "description": "All currently public uploads with Bible-reference metadata. Complete books, Shorts, longer passages, and curated Greatest Bible Stories are shown in canonical scripture order.",
   "sourceChannel": "https://www.youtube.com/@WEBBibleOutLoud?sub_confirmation=1",
-  "lastSynced": "2026-12-14",
+  "lastSynced": "2026-12-21",
   "featuredShorts": 12,
   "videos": [
+    {
+      "title": "Philippians 2:1–16 — The Humility of Christ | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/yQBHnjudSd4",
+      "type": "short",
+      "publishedAt": "2026-12-21T17:00:30Z",
+      "bibleBook": "Philippians",
+      "chapter": 2,
+      "verse": 1
+    },
+    {
+      "title": "Mark 1:1–15 — John the Baptist and Jesus' Baptism | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/r8feHm_4pZ4",
+      "type": "short",
+      "publishedAt": "2026-12-21T11:00:02Z",
+      "bibleBook": "Mark",
+      "chapter": 1,
+      "verse": 1
+    },
     {
       "title": "Psalm 145:1–21 — Great Is the LORD | WEB Bible Read Along #Shorts",
       "url": "https://youtube.com/shorts/dMqZnd2w7Q8",
