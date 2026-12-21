@@ -2897,6 +2897,26 @@
      "label": "Colossians Chapter 4"
     }
    ]
+  },
+  {
+   "bibleBook": "2 Peter",
+   "slug": "2-peter",
+   "videoId": "u5oRlkMWgjw",
+   "summary": "The full book of 2 Peter urges believers to grow in faith and knowledge and warns against false teachers. It answers those who scoff at the Lord's return, saying the Lord is patient and the day of the Lord will come.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "2 Peter Chapter 1"
+    },
+    {
+     "t": 196,
+     "label": "2 Peter Chapter 2"
+    },
+    {
+     "t": 434,
+     "label": "2 Peter Chapter 3"
+    }
+   ]
   }
  ]
 }
