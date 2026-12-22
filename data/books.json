@@ -2917,6 +2917,34 @@
      "label": "2 Peter Chapter 3"
     }
    ]
+  },
+  {
+   "bibleBook": "1 Peter",
+   "slug": "1-peter",
+   "videoId": "AUBZeYy4CdM",
+   "summary": "The full book of 1 Peter is Peter's letter of hope to believers scattered and suffering for their faith. It reminds them of their living hope, calls them a chosen people, and urges them to cast all their worries on God.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "1 Peter Chapter 1"
+    },
+    {
+     "t": 252,
+     "label": "1 Peter Chapter 2"
+    },
+    {
+     "t": 485,
+     "label": "1 Peter Chapter 3"
+    },
+    {
+     "t": 701,
+     "label": "1 Peter Chapter 4"
+    },
+    {
+     "t": 889,
+     "label": "1 Peter Chapter 5"
+    }
+   ]
   }
  ]
 }
