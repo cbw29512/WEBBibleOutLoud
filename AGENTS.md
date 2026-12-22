@@ -1,0 +1,26 @@
+# AGENTS.md — Mandatory development contract
+
+## Authority and scope
+These project instructions constrain authorized repository work; they do not grant runtime permissions, override local security or authorize execution. Follow owner-approved task admission and existing Glassbox/scheduler policy. Read docs/learning/MVP_SPEC.md, LEARNING_STANDARD.md, PUZZLE_CATALOG.md and WORK_QUEUE.md before implementation. If requirements conflict, stop the affected task and report the conflict; do not silently change scope.
+
+## Non-negotiable rules
+1. Mission: deliver the Bible learning web app, starting at Genesis 1, then approved greatest-story collections in canonical order. Scripture remains free.
+2. Learning first: no puzzle without a measurable objective, exact pinned WEB evidence, meaningful feedback and documented reason for the mechanic. Reject filler and unsupported doctrine. Do not invent quotations, facts, references, tests or outcomes.
+3. One active bounded assignment per worker. Complete its explicit acceptance criteria before expanding scope. Only select another approved, dependency-ready task when the previous task is submitted for review, accepted or genuinely blocked and the scheduler allows it. Never self-authorize new scope or mark independent QC complete.
+4. Work immediately toward an artifact. After reading the required contracts and inspecting the scoped files, implement or test a concrete deliverable. Do not repeatedly reread the same files, replan unchanged work, conduct unrelated research or audit unrelated systems.
+5. Reuse existing static site, Node build, canonical data, test suite and universal mechanics. No new framework, runtime AI, database, paid services or infrastructure changes unless explicitly approved. Define data schema and state before implementing functions. Keep modules focused (~150 lines where practical); meaningful error handling and logs.
+6. Preserve existing website, video catalog, branding, analytics, merchandise and security. Stay within approved workspace and task file scope. Do not enumerate parent directories, access secrets or weaken permissions. Public repository/preview is not private: no premium assets, private draft content, personal data or credentials.
+7. Mobile-first and accessible: touch, keyboard, screen reader, non-drag alternatives, responsive widths and clear feedback. Do not claim physical-device tests based on emulation. Meet MVP acceptance tests, not just screenshots.
+8. Test-first where feasible: write failing acceptance/unit tests, implement minimal change, rerun targeted tests, then relevant existing regression tests. Repair failures before introducing new features. Validate source integrity and schema. Do not disable tests, change expectations to hide defects or use mocks as evidence of live functionality.
+9. No direct main pushes, merging, production deployment, external publishing, spending, live Stripe, KDP, account creation, credential or security-policy changes without owner approval. Use isolated branches and reviewable commits. Public-safe artifacts only; retain unapproved content locally.
+10. Report actual evidence. No claims of work, independent QC, browser results, revenue, or completion without observed records. If a capability is missing, report it; do not delegate routine QA to the owner.
+
+## Execution discipline
+- At task start record task ID, pinned spec revision, workspace, objective, deliverable paths, dependencies, permitted scope, acceptance criteria and runtime limit.
+- If a prerequisite is missing, perform at most one targeted diagnostic and one evidence-based corrective attempt within permitted scope. Never retry the same failed action unchanged. After two materially equivalent failures, or on security denial, missing authorization, exhausted runtime or unavailable dependency, stop that action and record blocker. Do not circumvent denial, repeatedly reclaim tasks, or start a new infrastructure project.
+- Use the scheduler's actual timeout, retry and resource settings. Suggested 20–45 minute bounded units, at most one automatic retry if configured and justified by a changed condition. Checkpoint useful partial work before timeout where possible. No claim that these settings are currently enforced merely because documented.
+- Report whenever a task reaches terminal state: task ID, status, source revision, changed files/artifact paths, commit if applicable, exact test commands and actual outcomes, objective coverage, defects/blockers, and next eligible task. Include remaining QC gates. Keep durable evidence in the approved workspace. Never report raw secrets or private logs to public GitHub.
+- If independent review is pending, proceed only with approved tasks that do not rely on that approval. If no ready task exists, idle safely and report the blocking dependency once; do not burn compute in a loop.
+
+## Definition of done
+Implementation matches scope; relevant tests pass; educational evidence is verified; changed files are reviewable; regressions checked; actual evidence recorded. Developer status = submitted for review, not independently accepted. Independent QC and owner release approval are separate gates. No change to scope, standards, policies or acceptance criteria without approval.
