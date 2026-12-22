@@ -2945,6 +2945,50 @@
      "label": "1 Peter Chapter 5"
     }
    ]
+  },
+  {
+   "bibleBook": "Amos",
+   "slug": "amos",
+   "videoId": "WyAwlEju4Sc",
+   "summary": "The full book of Amos is the message of a shepherd from Tekoa sent to warn Israel about injustice, oppression of the poor and empty worship. It ends with a promise to rebuild the fallen tent of David.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Amos Chapter 1"
+    },
+    {
+     "t": 177,
+     "label": "Amos Chapter 2"
+    },
+    {
+     "t": 348,
+     "label": "Amos Chapter 3"
+    },
+    {
+     "t": 500,
+     "label": "Amos Chapter 4"
+    },
+    {
+     "t": 663,
+     "label": "Amos Chapter 5"
+    },
+    {
+     "t": 923,
+     "label": "Amos Chapter 6"
+    },
+    {
+     "t": 1081,
+     "label": "Amos Chapter 7"
+    },
+    {
+     "t": 1270,
+     "label": "Amos Chapter 8"
+    },
+    {
+     "t": 1426,
+     "label": "Amos Chapter 9"
+    }
+   ]
   }
  ]
 }
