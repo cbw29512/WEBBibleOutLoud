@@ -62,6 +62,36 @@
   ],
   "products": [
     {
+      "id": "36587417",
+      "name": "I Am the Light of the World Hoodie, Black, John 8:12 Bible Verse",
+      "storefrontTitle": "I Am the Light of the World Hoodie, Black, John 8:12 Bible Verse",
+      "url": "https://web-bible-out-loud.printify.me/product/36587417",
+      "image": "assets/merch/i-am-the-light-of-the-world-hoodie-black-john-8-12-bible-verse.webp",
+      "imageFallback": "assets/merch/i-am-the-light-of-the-world-hoodie-black-john-8-12-bible-verse.jpg",
+      "imageWidth": 640,
+      "imageHeight": 640,
+      "sourceImage": "https://images-api.printify.com/mockup/6b1feda2b1b391f23d02431e/32920/98424/i-am-the-light-of-the-world-hoodie-black-john-812-bible-verse.jpg?camera_label=front",
+      "price": 43.99,
+      "priceWas": 49.99,
+      "kind": "Hoodie",
+      "verse": "John 8:12"
+    },
+    {
+      "id": "36587408",
+      "name": "Come and See Hoodie, Black, John 1:39 Bible Verse",
+      "storefrontTitle": "Come and See Hoodie, Black, John 1:39 Bible Verse",
+      "url": "https://web-bible-out-loud.printify.me/product/36587408",
+      "image": "assets/merch/come-and-see-hoodie-black-john-1-39-bible-verse.webp",
+      "imageFallback": "assets/merch/come-and-see-hoodie-black-john-1-39-bible-verse.jpg",
+      "imageWidth": 640,
+      "imageHeight": 640,
+      "sourceImage": "https://images-api.printify.com/mockup/6b1fed9ce9aaea8b470a7761/32920/98424/come-and-see-hoodie-black-john-139-bible-verse.jpg?camera_label=front",
+      "price": 43.99,
+      "priceWas": 49.99,
+      "kind": "Hoodie",
+      "verse": "John 1:39"
+    },
+    {
       "id": "36502879",
       "name": "The LORD Will Fight for You Hoodie, Sand, Exodus 14:14 Bible Verse",
       "storefrontTitle": "The LORD Will Fight for You Hoodie, Sand, Exodus 14:14 Bible Verse",
@@ -600,36 +630,6 @@
       "priceWas": 49.99,
       "kind": "Hoodie",
       "verse": "John 14:6"
-    },
-    {
-      "id": "35401451",
-      "name": "I Am the Light of the World Hoodie | WEB Bible Out Loud",
-      "storefrontTitle": "I Am the Light of the World Hoodie | WEB Bible Out Loud",
-      "url": "https://web-bible-out-loud.printify.me/product/35401451",
-      "image": "assets/merch/i-am-the-light-of-the-world-hoodie-web-bible-out-loud.webp",
-      "imageFallback": "assets/merch/i-am-the-light-of-the-world-hoodie-web-bible-out-loud.jpg",
-      "imageWidth": 640,
-      "imageHeight": 640,
-      "sourceImage": "https://images-api.printify.com/mockup/6b0e531a214056452002141b/32920/98424/i-am-the-light-of-the-world-hoodie-web-bible-out-loud.jpg?camera_label=front",
-      "price": 43.99,
-      "priceWas": 49.99,
-      "kind": "Hoodie",
-      "verse": "John 8:12"
-    },
-    {
-      "id": "35401443",
-      "name": "Come and See Hoodie | WEB Bible Out Loud",
-      "storefrontTitle": "Come and See Hoodie | WEB Bible Out Loud",
-      "url": "https://web-bible-out-loud.printify.me/product/35401443",
-      "image": "assets/merch/come-and-see-hoodie-web-bible-out-loud.webp",
-      "imageFallback": "assets/merch/come-and-see-hoodie-web-bible-out-loud.jpg",
-      "imageWidth": 640,
-      "imageHeight": 640,
-      "sourceImage": "https://images-api.printify.com/mockup/6b0e53107d7e816e1103a48e/32920/98424/come-and-see-hoodie-web-bible-out-loud.jpg?camera_label=front",
-      "price": 43.99,
-      "priceWas": 49.99,
-      "kind": "Hoodie",
-      "verse": "John 1:39"
     },
     {
       "id": "35290692",
