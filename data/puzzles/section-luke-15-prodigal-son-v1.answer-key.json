@@ -1,0 +1,724 @@
+{
+  "puzzle_id": "section-luke-15-prodigal-son-v1",
+  "kind": "section",
+  "version": "1",
+  "title": "The Prodigal Son: Luke 15:11–32",
+  "scripture_references": "Luke 15:1–32",
+  "generation_seed": "WEB-CW-BATCH02-SECTION-LUKE-15-PRODIGAL-SON-v1|fixed-list|grid=62",
+  "grid_width": 12,
+  "grid_height": 12,
+  "grid_solution": [
+    [
+      "K",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "F",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "I",
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "A",
+      "N",
+      "G",
+      "R",
+      "Y"
+    ],
+    [
+      "S",
+      "",
+      "",
+      "",
+      "B",
+      "",
+      "",
+      "M",
+      "",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "S",
+      "I",
+      "N",
+      "N",
+      "E",
+      "D",
+      "",
+      "I",
+      "",
+      "A",
+      "",
+      ""
+    ],
+    [
+      "E",
+      "",
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "N",
+      "",
+      "T",
+      "",
+      ""
+    ],
+    [
+      "D",
+      "",
+      "",
+      "H",
+      "U",
+      "N",
+      "G",
+      "E",
+      "R",
+      "",
+      "W",
+      ""
+    ],
+    [
+      "",
+      "",
+      "W",
+      "",
+      "",
+      "C",
+      "",
+      "",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "P",
+      "R",
+      "O",
+      "S",
+      "T",
+      "I",
+      "T",
+      "U",
+      "T",
+      "E",
+      "S",
+      ""
+    ],
+    [
+      "I",
+      "",
+      "R",
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "G",
+      "",
+      "T",
+      "",
+      "",
+      "G",
+      "",
+      "",
+      "",
+      "",
+      "E",
+      ""
+    ],
+    [
+      "S",
+      "",
+      "H",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "D",
+      ""
+    ],
+    [
+      "",
+      "",
+      "Y",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 8,
+      "direction": "across",
+      "answer": "HUNGER",
+      "reference": "Luke 15:17",
+      "verse_id": "LUK.15.17",
+      "start_row": 5,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "LUK.15.17",
+        "char_start": 125,
+        "char_end": 131,
+        "text": "hunger"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "across",
+      "answer": "SINNED",
+      "reference": "Luke 15:18",
+      "verse_id": "LUK.15.18",
+      "start_row": 3,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.15.18",
+        "char_start": 70,
+        "char_end": 76,
+        "text": "sinned"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "across",
+      "answer": "ANGRY",
+      "reference": "Luke 15:28",
+      "verse_id": "LUK.15.28",
+      "start_row": 1,
+      "start_column": 7,
+      "highlight": {
+        "verse_id": "LUK.15.28",
+        "char_start": 11,
+        "char_end": 16,
+        "text": "angry"
+      }
+    },
+    {
+      "clue_number": 11,
+      "direction": "across",
+      "answer": "PROSTITUTES",
+      "reference": "Luke 15:30",
+      "verse_id": "LUK.15.30",
+      "start_row": 7,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.15.30",
+        "char_start": 63,
+        "char_end": 74,
+        "text": "prostitutes"
+      }
+    },
+    {
+      "clue_number": 9,
+      "direction": "down",
+      "answer": "WASTED",
+      "reference": "Luke 15:13",
+      "verse_id": "LUK.15.13",
+      "start_row": 5,
+      "start_column": 10,
+      "highlight": {
+        "verse_id": "LUK.15.13",
+        "char_start": 109,
+        "char_end": 115,
+        "text": "wasted"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "down",
+      "answer": "FAMINE",
+      "reference": "Luke 15:14",
+      "verse_id": "LUK.15.14",
+      "start_row": 0,
+      "start_column": 7,
+      "highlight": {
+        "verse_id": "LUK.15.14",
+        "char_start": 50,
+        "char_end": 56,
+        "text": "famine"
+      }
+    },
+    {
+      "clue_number": 11,
+      "direction": "down",
+      "answer": "PIGS",
+      "reference": "Luke 15:15",
+      "verse_id": "LUK.15.15",
+      "start_row": 7,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.15.15",
+        "char_start": 107,
+        "char_end": 111,
+        "text": "pigs"
+      }
+    },
+    {
+      "clue_number": 10,
+      "direction": "down",
+      "answer": "WORTHY",
+      "reference": "Luke 15:19",
+      "verse_id": "LUK.15.19",
+      "start_row": 6,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "LUK.15.19",
+        "char_start": 13,
+        "char_end": 19,
+        "text": "worthy"
+      }
+    },
+    {
+      "clue_number": 1,
+      "direction": "down",
+      "answer": "KISSED",
+      "reference": "Luke 15:20",
+      "verse_id": "LUK.15.20",
+      "start_row": 0,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.15.20",
+        "char_start": 147,
+        "char_end": 153,
+        "text": "kissed"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "ROBE",
+      "reference": "Luke 15:22",
+      "verse_id": "LUK.15.22",
+      "start_row": 0,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "LUK.15.22",
+        "char_start": 58,
+        "char_end": 62,
+        "text": "robe"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "down",
+      "answer": "DANCING",
+      "reference": "Luke 15:25",
+      "verse_id": "LUK.15.25",
+      "start_row": 3,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "LUK.15.25",
+        "char_start": 86,
+        "char_end": 93,
+        "text": "dancing"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "down",
+      "answer": "GOAT",
+      "reference": "Luke 15:29",
+      "verse_id": "LUK.15.29",
+      "start_row": 1,
+      "start_column": 9,
+      "highlight": {
+        "verse_id": "LUK.15.29",
+        "char_start": 143,
+        "char_end": 147,
+        "text": "goat"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "LUK.15.1",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 1,
+        "exact_text": "Now all the tax collectors and sinners were coming close to him to hear him.",
+        "source_reference": "LUK 15:1"
+      },
+      {
+        "verse_id": "LUK.15.2",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 2,
+        "exact_text": "The Pharisees and the scribes murmured, saying, “This man welcomes sinners, and eats with them.”",
+        "source_reference": "LUK 15:2"
+      },
+      {
+        "verse_id": "LUK.15.3",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 3,
+        "exact_text": "He told them this parable:",
+        "source_reference": "LUK 15:3"
+      },
+      {
+        "verse_id": "LUK.15.4",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 4,
+        "exact_text": "“Which of you men, if you had one hundred sheep and lost one of them, wouldn’t leave the ninety-nine in the wilderness and go after the one that was lost, until he found it?",
+        "source_reference": "LUK 15:4"
+      },
+      {
+        "verse_id": "LUK.15.5",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 5,
+        "exact_text": "When he has found it, he carries it on his shoulders, rejoicing.",
+        "source_reference": "LUK 15:5"
+      },
+      {
+        "verse_id": "LUK.15.6",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 6,
+        "exact_text": "When he comes home, he calls together his friends and his neighbors, saying to them, ‘Rejoice with me, for I have found my sheep which was lost!’",
+        "source_reference": "LUK 15:6"
+      },
+      {
+        "verse_id": "LUK.15.7",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 7,
+        "exact_text": "I tell you that even so there will be more joy in heaven over one sinner who repents, than over ninety-nine righteous people who need no repentance.",
+        "source_reference": "LUK 15:7"
+      },
+      {
+        "verse_id": "LUK.15.8",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 8,
+        "exact_text": "“Or what woman, if she had ten drachma coins, if she lost one drachma coin, wouldn’t light a lamp, sweep the house, and seek diligently until she found it?",
+        "source_reference": "LUK 15:8"
+      },
+      {
+        "verse_id": "LUK.15.9",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 9,
+        "exact_text": "When she has found it, she calls together her friends and neighbors, saying, ‘Rejoice with me, for I have found the drachma which I had lost!’",
+        "source_reference": "LUK 15:9"
+      },
+      {
+        "verse_id": "LUK.15.10",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 10,
+        "exact_text": "Even so, I tell you, there is joy in the presence of the angels of God over one sinner repenting.”",
+        "source_reference": "LUK 15:10"
+      },
+      {
+        "verse_id": "LUK.15.11",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 11,
+        "exact_text": "He said, “A certain man had two sons.",
+        "source_reference": "LUK 15:11"
+      },
+      {
+        "verse_id": "LUK.15.12",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 12,
+        "exact_text": "The younger of them said to his father, ‘Father, give me my share of your property.’ So he divided his livelihood between them.",
+        "source_reference": "LUK 15:12"
+      },
+      {
+        "verse_id": "LUK.15.13",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 13,
+        "exact_text": "Not many days after, the younger son gathered all of this together and traveled into a far country. There he wasted his property with riotous living.",
+        "source_reference": "LUK 15:13"
+      },
+      {
+        "verse_id": "LUK.15.14",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 14,
+        "exact_text": "When he had spent all of it, there arose a severe famine in that country, and he began to be in need.",
+        "source_reference": "LUK 15:14"
+      },
+      {
+        "verse_id": "LUK.15.15",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 15,
+        "exact_text": "He went and joined himself to one of the citizens of that country, and he sent him into his fields to feed pigs.",
+        "source_reference": "LUK 15:15"
+      },
+      {
+        "verse_id": "LUK.15.16",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 16,
+        "exact_text": "He wanted to fill his belly with the pods that the pigs ate, but no one gave him any.",
+        "source_reference": "LUK 15:16"
+      },
+      {
+        "verse_id": "LUK.15.17",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 17,
+        "exact_text": "But when he came to himself, he said, ‘How many hired servants of my father’s have bread enough to spare, and I’m dying with hunger!",
+        "source_reference": "LUK 15:17"
+      },
+      {
+        "verse_id": "LUK.15.18",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 18,
+        "exact_text": "I will get up and go to my father, and will tell him, “Father, I have sinned against heaven and in your sight.",
+        "source_reference": "LUK 15:18"
+      },
+      {
+        "verse_id": "LUK.15.19",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 19,
+        "exact_text": "I am no more worthy to be called your son. Make me as one of your hired servants.”’",
+        "source_reference": "LUK 15:19"
+      },
+      {
+        "verse_id": "LUK.15.20",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 20,
+        "exact_text": "“He arose and came to his father. But while he was still far off, his father saw him and was moved with compassion, and ran, fell on his neck, and kissed him.",
+        "source_reference": "LUK 15:20"
+      },
+      {
+        "verse_id": "LUK.15.21",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 21,
+        "exact_text": "The son said to him, ‘Father, I have sinned against heaven and in your sight. I am no longer worthy to be called your son.’",
+        "source_reference": "LUK 15:21"
+      },
+      {
+        "verse_id": "LUK.15.22",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 22,
+        "exact_text": "“But the father said to his servants, ‘Bring out the best robe and put it on him. Put a ring on his hand and sandals on his feet.",
+        "source_reference": "LUK 15:22"
+      },
+      {
+        "verse_id": "LUK.15.23",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 23,
+        "exact_text": "Bring the fattened calf, kill it, and let’s eat and celebrate;",
+        "source_reference": "LUK 15:23"
+      },
+      {
+        "verse_id": "LUK.15.24",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 24,
+        "exact_text": "for this, my son, was dead and is alive again. He was lost and is found.’ Then they began to celebrate.",
+        "source_reference": "LUK 15:24"
+      },
+      {
+        "verse_id": "LUK.15.25",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 25,
+        "exact_text": "“Now his elder son was in the field. As he came near to the house, he heard music and dancing.",
+        "source_reference": "LUK 15:25"
+      },
+      {
+        "verse_id": "LUK.15.26",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 26,
+        "exact_text": "He called one of the servants to him and asked what was going on.",
+        "source_reference": "LUK 15:26"
+      },
+      {
+        "verse_id": "LUK.15.27",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 27,
+        "exact_text": "He said to him, ‘Your brother has come, and your father has killed the fattened calf, because he has received him back safe and healthy.’",
+        "source_reference": "LUK 15:27"
+      },
+      {
+        "verse_id": "LUK.15.28",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 28,
+        "exact_text": "But he was angry and would not go in. Therefore his father came out and begged him.",
+        "source_reference": "LUK 15:28"
+      },
+      {
+        "verse_id": "LUK.15.29",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 29,
+        "exact_text": "But he answered his father, ‘Behold, these many years I have served you, and I never disobeyed a commandment of yours, but you never gave me a goat, that I might celebrate with my friends.",
+        "source_reference": "LUK 15:29"
+      },
+      {
+        "verse_id": "LUK.15.30",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 30,
+        "exact_text": "But when this your son came, who has devoured your living with prostitutes, you killed the fattened calf for him.’",
+        "source_reference": "LUK 15:30"
+      },
+      {
+        "verse_id": "LUK.15.31",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 31,
+        "exact_text": "“He said to him, ‘Son, you are always with me, and all that is mine is yours.",
+        "source_reference": "LUK 15:31"
+      },
+      {
+        "verse_id": "LUK.15.32",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 15,
+        "verse_number": 32,
+        "exact_text": "But it was appropriate to celebrate and be glad, for this, your brother, was dead, and is alive again. He was lost, and is found.’”",
+        "source_reference": "LUK 15:32"
+      }
+    ]
+  },
+  "youtube_video_url": null,
+  "youtube_label": null
+}

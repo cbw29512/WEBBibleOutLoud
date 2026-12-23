@@ -1,0 +1,443 @@
+{
+  "puzzle_id": "starter-luke-10-good-samaritan-v1",
+  "version": "1",
+  "title": "The Good Samaritan: Luke 10:25–37",
+  "scripture_references": "Luke 10:25–37",
+  "generation_seed": "WEB-CW-BATCH02-STARTER-LUKE-10-GOOD-SAMARITAN-v1|fixed-list|grid=13",
+  "grid_width": 10,
+  "grid_height": 12,
+  "grid_solution": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "M",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "E",
+      "",
+      "P",
+      "R",
+      "I",
+      "E",
+      "S",
+      "T",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "",
+      "",
+      "",
+      "M",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "C",
+      "O",
+      "M",
+      "P",
+      "A",
+      "S",
+      "S",
+      "I",
+      "O",
+      "N"
+    ],
+    [
+      "Y",
+      "",
+      "",
+      "",
+      "L",
+      "",
+      "T",
+      "",
+      "",
+      "E"
+    ],
+    [
+      "",
+      "L",
+      "",
+      "L",
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "I"
+    ],
+    [
+      "D",
+      "E",
+      "N",
+      "A",
+      "R",
+      "I",
+      "I",
+      "",
+      "",
+      "G"
+    ],
+    [
+      "",
+      "V",
+      "",
+      "W",
+      "",
+      "",
+      "P",
+      "",
+      "",
+      "H"
+    ],
+    [
+      "",
+      "I",
+      "",
+      "Y",
+      "",
+      "",
+      "P",
+      "",
+      "",
+      "B"
+    ],
+    [
+      "",
+      "T",
+      "",
+      "E",
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "O"
+    ],
+    [
+      "",
+      "E",
+      "",
+      "R",
+      "",
+      "",
+      "D",
+      "",
+      "",
+      "R"
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 3,
+      "direction": "across",
+      "answer": "PRIEST",
+      "reference": "Luke 10:31",
+      "verse_id": "LUK.10.31",
+      "start_row": 2,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "LUK.10.31",
+        "char_start": 20,
+        "char_end": 26,
+        "text": "priest"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "across",
+      "answer": "COMPASSION",
+      "reference": "Luke 10:33",
+      "verse_id": "LUK.10.33",
+      "start_row": 4,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.10.33",
+        "char_start": 95,
+        "char_end": 105,
+        "text": "compassion"
+      }
+    },
+    {
+      "clue_number": 9,
+      "direction": "across",
+      "answer": "DENARII",
+      "reference": "Luke 10:35",
+      "verse_id": "LUK.10.35",
+      "start_row": 7,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.10.35",
+        "char_start": 51,
+        "char_end": 58,
+        "text": "denarii"
+      }
+    },
+    {
+      "clue_number": 8,
+      "direction": "down",
+      "answer": "LAWYER",
+      "reference": "Luke 10:25",
+      "verse_id": "LUK.10.25",
+      "start_row": 6,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "LUK.10.25",
+        "char_start": 18,
+        "char_end": 24,
+        "text": "lawyer"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "down",
+      "answer": "NEIGHBOR",
+      "reference": "Luke 10:27",
+      "verse_id": "LUK.10.27",
+      "start_row": 4,
+      "start_column": 9,
+      "highlight": {
+        "verse_id": "LUK.10.27",
+        "char_start": 145,
+        "char_end": 153,
+        "text": "neighbor"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "down",
+      "answer": "STRIPPED",
+      "reference": "Luke 10:30",
+      "verse_id": "LUK.10.30",
+      "start_row": 4,
+      "start_column": 6,
+      "highlight": {
+        "verse_id": "LUK.10.30",
+        "char_start": 109,
+        "char_end": 117,
+        "text": "stripped"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "down",
+      "answer": "LEVITE",
+      "reference": "Luke 10:32",
+      "verse_id": "LUK.10.32",
+      "start_row": 6,
+      "start_column": 1,
+      "highlight": {
+        "verse_id": "LUK.10.32",
+        "char_start": 18,
+        "char_end": 24,
+        "text": "Levite"
+      }
+    },
+    {
+      "clue_number": 1,
+      "direction": "down",
+      "answer": "ANIMAL",
+      "reference": "Luke 10:34",
+      "verse_id": "LUK.10.34",
+      "start_row": 0,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "LUK.10.34",
+        "char_start": 85,
+        "char_end": 91,
+        "text": "animal"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "MERCY",
+      "reference": "Luke 10:37",
+      "verse_id": "LUK.10.37",
+      "start_row": 1,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.10.37",
+        "char_start": 24,
+        "char_end": 29,
+        "text": "mercy"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "LUK.10.25",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 25,
+        "exact_text": "Behold, a certain lawyer stood up and tested him, saying, “Teacher, what shall I do to inherit eternal life?”",
+        "source_reference": "LUK 10:25"
+      },
+      {
+        "verse_id": "LUK.10.26",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 26,
+        "exact_text": "He said to him, “What is written in the law? How do you read it?”",
+        "source_reference": "LUK 10:26"
+      },
+      {
+        "verse_id": "LUK.10.27",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 27,
+        "exact_text": "He answered, “You shall love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind; and your neighbor as yourself.”",
+        "source_reference": "LUK 10:27"
+      },
+      {
+        "verse_id": "LUK.10.28",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 28,
+        "exact_text": "He said to him, “You have answered correctly. Do this, and you will live.”",
+        "source_reference": "LUK 10:28"
+      },
+      {
+        "verse_id": "LUK.10.29",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 29,
+        "exact_text": "But he, desiring to justify himself, asked Jesus, “Who is my neighbor?”",
+        "source_reference": "LUK 10:29"
+      },
+      {
+        "verse_id": "LUK.10.30",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 30,
+        "exact_text": "Jesus answered, “A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead.",
+        "source_reference": "LUK 10:30"
+      },
+      {
+        "verse_id": "LUK.10.31",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 31,
+        "exact_text": "By chance a certain priest was going down that way. When he saw him, he passed by on the other side.",
+        "source_reference": "LUK 10:31"
+      },
+      {
+        "verse_id": "LUK.10.32",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 32,
+        "exact_text": "In the same way a Levite also, when he came to the place and saw him, passed by on the other side.",
+        "source_reference": "LUK 10:32"
+      },
+      {
+        "verse_id": "LUK.10.33",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 33,
+        "exact_text": "But a certain Samaritan, as he traveled, came where he was. When he saw him, he was moved with compassion,",
+        "source_reference": "LUK 10:33"
+      },
+      {
+        "verse_id": "LUK.10.34",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 34,
+        "exact_text": "came to him, and bound up his wounds, pouring on oil and wine. He set him on his own animal, brought him to an inn, and took care of him.",
+        "source_reference": "LUK 10:34"
+      },
+      {
+        "verse_id": "LUK.10.35",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 35,
+        "exact_text": "On the next day, when he departed, he took out two denarii, gave them to the host, and said to him, ‘Take care of him. Whatever you spend beyond that, I will repay you when I return.’",
+        "source_reference": "LUK 10:35"
+      },
+      {
+        "verse_id": "LUK.10.36",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 36,
+        "exact_text": "Now which of these three do you think seemed to be a neighbor to him who fell among the robbers?”",
+        "source_reference": "LUK 10:36"
+      },
+      {
+        "verse_id": "LUK.10.37",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 10,
+        "verse_number": 37,
+        "exact_text": "He said, “He who showed mercy on him.” Then Jesus said to him, “Go and do likewise.”",
+        "source_reference": "LUK 10:37"
+      }
+    ]
+  }
+}

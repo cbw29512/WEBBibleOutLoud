@@ -1,0 +1,770 @@
+{
+  "puzzle_id": "section-john-20-v1",
+  "kind": "section",
+  "version": "1",
+  "title": "The Resurrection: John 20",
+  "scripture_references": "John 20:1–31",
+  "generation_seed": "WEB-CW-BATCH02-SECTION-JOHN-20-v1|fixed-list|grid=279",
+  "grid_width": 11,
+  "grid_height": 15,
+  "grid_solution": [
+    [
+      "D",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "B",
+      "",
+      ""
+    ],
+    [
+      "O",
+      "U",
+      "T",
+      "R",
+      "A",
+      "N",
+      "",
+      "",
+      "L",
+      "",
+      ""
+    ],
+    [
+      "O",
+      "",
+      "",
+      "A",
+      "",
+      "",
+      "S",
+      "",
+      "E",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "",
+      "",
+      "B",
+      "",
+      "",
+      "C",
+      "",
+      "S",
+      "",
+      ""
+    ],
+    [
+      "S",
+      "",
+      "",
+      "B",
+      "",
+      "",
+      "R",
+      "",
+      "S",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "F",
+      "O",
+      "R",
+      "G",
+      "I",
+      "V",
+      "E",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "P",
+      "",
+      "D",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "I",
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "",
+      "S"
+    ],
+    [
+      "H",
+      "",
+      "A",
+      "",
+      "G",
+      "",
+      "U",
+      "",
+      "W",
+      "",
+      "P"
+    ],
+    [
+      "O",
+      "",
+      "N",
+      "",
+      "L",
+      "",
+      "R",
+      "",
+      "E",
+      "",
+      "I"
+    ],
+    [
+      "M",
+      "A",
+      "G",
+      "D",
+      "A",
+      "L",
+      "E",
+      "N",
+      "E",
+      "",
+      "R"
+    ],
+    [
+      "E",
+      "",
+      "E",
+      "",
+      "D",
+      "",
+      "",
+      "",
+      "P",
+      "",
+      "I"
+    ],
+    [
+      "S",
+      "",
+      "L",
+      "",
+      "",
+      "C",
+      "H",
+      "R",
+      "I",
+      "S",
+      "T"
+    ],
+    [
+      "",
+      "",
+      "S",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "F",
+      "I",
+      "N",
+      "G",
+      "E",
+      "R"
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 12,
+      "direction": "across",
+      "answer": "MAGDALENE",
+      "reference": "John 20:1",
+      "verse_id": "JOH.20.1",
+      "start_row": 10,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "JOH.20.1",
+        "char_start": 39,
+        "char_end": 48,
+        "text": "Magdalene"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "across",
+      "answer": "OUTRAN",
+      "reference": "John 20:4",
+      "verse_id": "JOH.20.4",
+      "start_row": 1,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "JOH.20.4",
+        "char_start": 43,
+        "char_end": 49,
+        "text": "outran"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "across",
+      "answer": "FORGIVEN",
+      "reference": "John 20:23",
+      "verse_id": "JOH.20.23",
+      "start_row": 5,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "JOH.20.23",
+        "char_start": 45,
+        "char_end": 53,
+        "text": "forgiven"
+      }
+    },
+    {
+      "clue_number": 14,
+      "direction": "across",
+      "answer": "FINGER",
+      "reference": "John 20:27",
+      "verse_id": "JOH.20.27",
+      "start_row": 14,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "JOH.20.27",
+        "char_start": 41,
+        "char_end": 47,
+        "text": "finger"
+      }
+    },
+    {
+      "clue_number": 13,
+      "direction": "across",
+      "answer": "CHRIST",
+      "reference": "John 20:31",
+      "verse_id": "JOH.20.31",
+      "start_row": 12,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "JOH.20.31",
+        "char_start": 61,
+        "char_end": 67,
+        "text": "Christ"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "down",
+      "answer": "SCRIPTURE",
+      "reference": "John 20:9",
+      "verse_id": "JOH.20.9",
+      "start_row": 2,
+      "start_column": 6,
+      "highlight": {
+        "verse_id": "JOH.20.9",
+        "char_start": 32,
+        "char_end": 41,
+        "text": "Scripture"
+      }
+    },
+    {
+      "clue_number": 8,
+      "direction": "down",
+      "answer": "HOMES",
+      "reference": "John 20:10",
+      "verse_id": "JOH.20.10",
+      "start_row": 8,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "JOH.20.10",
+        "char_start": 46,
+        "char_end": 51,
+        "text": "homes"
+      }
+    },
+    {
+      "clue_number": 9,
+      "direction": "down",
+      "answer": "ANGELS",
+      "reference": "John 20:12",
+      "verse_id": "JOH.20.12",
+      "start_row": 8,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "JOH.20.12",
+        "char_start": 16,
+        "char_end": 22,
+        "text": "angels"
+      }
+    },
+    {
+      "clue_number": 11,
+      "direction": "down",
+      "answer": "WEEPING",
+      "reference": "John 20:15",
+      "verse_id": "JOH.20.15",
+      "start_row": 8,
+      "start_column": 8,
+      "highlight": {
+        "verse_id": "JOH.20.15",
+        "char_start": 39,
+        "char_end": 46,
+        "text": "weeping"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "down",
+      "answer": "RABBONI",
+      "reference": "John 20:16",
+      "verse_id": "JOH.20.16",
+      "start_row": 1,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "JOH.20.16",
+        "char_start": 56,
+        "char_end": 63,
+        "text": "Rabboni"
+      }
+    },
+    {
+      "clue_number": 1,
+      "direction": "down",
+      "answer": "DOORS",
+      "reference": "John 20:19",
+      "verse_id": "JOH.20.19",
+      "start_row": 0,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "JOH.20.19",
+        "char_start": 83,
+        "char_end": 88,
+        "text": "doors"
+      }
+    },
+    {
+      "clue_number": 10,
+      "direction": "down",
+      "answer": "GLAD",
+      "reference": "John 20:20",
+      "verse_id": "JOH.20.20",
+      "start_row": 8,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "JOH.20.20",
+        "char_start": 91,
+        "char_end": 95,
+        "text": "glad"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "down",
+      "answer": "SPIRIT",
+      "reference": "John 20:22",
+      "verse_id": "JOH.20.22",
+      "start_row": 7,
+      "start_column": 10,
+      "highlight": {
+        "verse_id": "JOH.20.22",
+        "char_start": 80,
+        "char_end": 86,
+        "text": "Spirit"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "BLESSED",
+      "reference": "John 20:29",
+      "verse_id": "JOH.20.29",
+      "start_row": 0,
+      "start_column": 8,
+      "highlight": {
+        "verse_id": "JOH.20.29",
+        "char_start": 65,
+        "char_end": 72,
+        "text": "Blessed"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "JOH.20.1",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 1,
+        "exact_text": "Now on the first day of the week, Mary Magdalene went early, while it was still dark, to the tomb, and saw that the stone had been taken away from the tomb.",
+        "source_reference": "JOH 20:1"
+      },
+      {
+        "verse_id": "JOH.20.2",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 2,
+        "exact_text": "Therefore she ran and came to Simon Peter and to the other disciple whom Jesus loved, and said to them, “They have taken away the Lord out of the tomb, and we don’t know where they have laid him!”",
+        "source_reference": "JOH 20:2"
+      },
+      {
+        "verse_id": "JOH.20.3",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 3,
+        "exact_text": "Therefore Peter and the other disciple went out, and they went toward the tomb.",
+        "source_reference": "JOH 20:3"
+      },
+      {
+        "verse_id": "JOH.20.4",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 4,
+        "exact_text": "They both ran together. The other disciple outran Peter and came to the tomb first.",
+        "source_reference": "JOH 20:4"
+      },
+      {
+        "verse_id": "JOH.20.5",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 5,
+        "exact_text": "Stooping and looking in, he saw the linen cloths lying there; yet he didn’t enter in.",
+        "source_reference": "JOH 20:5"
+      },
+      {
+        "verse_id": "JOH.20.6",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 6,
+        "exact_text": "Then Simon Peter came, following him, and entered into the tomb. He saw the linen cloths lying,",
+        "source_reference": "JOH 20:6"
+      },
+      {
+        "verse_id": "JOH.20.7",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 7,
+        "exact_text": "and the cloth that had been on his head, not lying with the linen cloths, but rolled up in a place by itself.",
+        "source_reference": "JOH 20:7"
+      },
+      {
+        "verse_id": "JOH.20.8",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 8,
+        "exact_text": "So then the other disciple who came first to the tomb also entered in, and he saw and believed.",
+        "source_reference": "JOH 20:8"
+      },
+      {
+        "verse_id": "JOH.20.9",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 9,
+        "exact_text": "For as yet they didn’t know the Scripture, that he must rise from the dead.",
+        "source_reference": "JOH 20:9"
+      },
+      {
+        "verse_id": "JOH.20.10",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 10,
+        "exact_text": "So the disciples went away again to their own homes.",
+        "source_reference": "JOH 20:10"
+      },
+      {
+        "verse_id": "JOH.20.11",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 11,
+        "exact_text": "But Mary was standing outside at the tomb weeping. So as she wept, she stooped and looked into the tomb,",
+        "source_reference": "JOH 20:11"
+      },
+      {
+        "verse_id": "JOH.20.12",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 12,
+        "exact_text": "and she saw two angels in white sitting, one at the head and one at the feet, where the body of Jesus had lain.",
+        "source_reference": "JOH 20:12"
+      },
+      {
+        "verse_id": "JOH.20.13",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 13,
+        "exact_text": "They asked her, “Woman, why are you weeping?” She said to them, “Because they have taken away my Lord, and I don’t know where they have laid him.”",
+        "source_reference": "JOH 20:13"
+      },
+      {
+        "verse_id": "JOH.20.14",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 14,
+        "exact_text": "When she had said this, she turned around and saw Jesus standing, and didn’t know that it was Jesus.",
+        "source_reference": "JOH 20:14"
+      },
+      {
+        "verse_id": "JOH.20.15",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 15,
+        "exact_text": "Jesus said to her, “Woman, why are you weeping? Who are you looking for?” She, supposing him to be the gardener, said to him, “Sir, if you have carried him away, tell me where you have laid him, and I will take him away.”",
+        "source_reference": "JOH 20:15"
+      },
+      {
+        "verse_id": "JOH.20.16",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 16,
+        "exact_text": "Jesus said to her, “Mary.” She turned and said to him, “Rabboni!” which is to say, “Teacher!”",
+        "source_reference": "JOH 20:16"
+      },
+      {
+        "verse_id": "JOH.20.17",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 17,
+        "exact_text": "Jesus said to her, “Don’t hold me, for I haven’t yet ascended to my Father; but go to my brothers and tell them, ‘I am ascending to my Father and your Father, to my God and your God.’”",
+        "source_reference": "JOH 20:17"
+      },
+      {
+        "verse_id": "JOH.20.18",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 18,
+        "exact_text": "Mary Magdalene came and told the disciples that she had seen the Lord, and that he had said these things to her.",
+        "source_reference": "JOH 20:18"
+      },
+      {
+        "verse_id": "JOH.20.19",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 19,
+        "exact_text": "When therefore it was evening on that day, the first day of the week, and when the doors were locked where the disciples were assembled, for fear of the Jews, Jesus came and stood in the middle and said to them, “Peace be to you.”",
+        "source_reference": "JOH 20:19"
+      },
+      {
+        "verse_id": "JOH.20.20",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 20,
+        "exact_text": "When he had said this, he showed them his hands and his side. The disciples therefore were glad when they saw the Lord.",
+        "source_reference": "JOH 20:20"
+      },
+      {
+        "verse_id": "JOH.20.21",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 21,
+        "exact_text": "Jesus therefore said to them again, “Peace be to you. As the Father has sent me, even so I send you.”",
+        "source_reference": "JOH 20:21"
+      },
+      {
+        "verse_id": "JOH.20.22",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 22,
+        "exact_text": "When he had said this, he breathed on them, and said to them, “Receive the Holy Spirit!",
+        "source_reference": "JOH 20:22"
+      },
+      {
+        "verse_id": "JOH.20.23",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 23,
+        "exact_text": "If you forgive anyone’s sins, they have been forgiven them. If you retain anyone’s sins, they have been retained.”",
+        "source_reference": "JOH 20:23"
+      },
+      {
+        "verse_id": "JOH.20.24",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 24,
+        "exact_text": "But Thomas, one of the twelve, called Didymus, wasn’t with them when Jesus came.",
+        "source_reference": "JOH 20:24"
+      },
+      {
+        "verse_id": "JOH.20.25",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 25,
+        "exact_text": "The other disciples therefore said to him, “We have seen the Lord!” But he said to them, “Unless I see in his hands the print of the nails, put my finger into the print of the nails, and put my hand into his side, I will not believe.”",
+        "source_reference": "JOH 20:25"
+      },
+      {
+        "verse_id": "JOH.20.26",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 26,
+        "exact_text": "After eight days, again his disciples were inside and Thomas was with them. Jesus came, the doors being locked, and stood in the middle, and said, “Peace be to you.”",
+        "source_reference": "JOH 20:26"
+      },
+      {
+        "verse_id": "JOH.20.27",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 27,
+        "exact_text": "Then he said to Thomas, “Reach here your finger, and see my hands. Reach here your hand, and put it into my side. Don’t be unbelieving, but believing.”",
+        "source_reference": "JOH 20:27"
+      },
+      {
+        "verse_id": "JOH.20.28",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 28,
+        "exact_text": "Thomas answered him, “My Lord and my God!”",
+        "source_reference": "JOH 20:28"
+      },
+      {
+        "verse_id": "JOH.20.29",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 29,
+        "exact_text": "Jesus said to him, “Because you have seen me, you have believed. Blessed are those who have not seen and have believed.”",
+        "source_reference": "JOH 20:29"
+      },
+      {
+        "verse_id": "JOH.20.30",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 30,
+        "exact_text": "Therefore Jesus did many other signs in the presence of his disciples, which are not written in this book;",
+        "source_reference": "JOH 20:30"
+      },
+      {
+        "verse_id": "JOH.20.31",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 20,
+        "verse_number": 31,
+        "exact_text": "but these are written that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name.",
+        "source_reference": "JOH 20:31"
+      }
+    ]
+  },
+  "youtube_video_url": null,
+  "youtube_label": null
+}

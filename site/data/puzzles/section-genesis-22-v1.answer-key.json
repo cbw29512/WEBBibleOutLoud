@@ -1,0 +1,708 @@
+{
+  "puzzle_id": "section-genesis-22-v1",
+  "kind": "section",
+  "version": "1",
+  "title": "Abraham & Isaac: Genesis 22",
+  "scripture_references": "Genesis 22:1–24",
+  "generation_seed": "WEB-CW-BATCH02-SECTION-GENESIS-22-v1|fixed-list|grid=102",
+  "grid_width": 13,
+  "grid_height": 13,
+  "grid_solution": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "S",
+      "",
+      "N",
+      "",
+      "W",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "T",
+      "",
+      "A",
+      "",
+      "O",
+      "",
+      "F",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "R",
+      "E",
+      "T",
+      "U",
+      "R",
+      "N",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "E",
+      "",
+      "I",
+      "",
+      "S",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "N",
+      "",
+      "H",
+      "",
+      "",
+      "T",
+      "",
+      "O",
+      "",
+      "H",
+      "",
+      "R",
+      ""
+    ],
+    [
+      "A",
+      "",
+      "I",
+      "",
+      "",
+      "C",
+      "",
+      "N",
+      "",
+      "I",
+      "",
+      "",
+      ""
+    ],
+    [
+      "M",
+      "O",
+      "R",
+      "I",
+      "A",
+      "H",
+      "",
+      "S",
+      "",
+      "P",
+      "",
+      "S",
+      ""
+    ],
+    [
+      "E",
+      "",
+      "D",
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "S",
+      "",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "S",
+      "A",
+      "D",
+      "D",
+      "L",
+      "E",
+      "D",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "L",
+      "",
+      "",
+      "W",
+      "",
+      "",
+      "",
+      "",
+      "C",
+      "",
+      "",
+      "R",
+      ""
+    ],
+    [
+      "A",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      "H",
+      "O",
+      "R",
+      "N",
+      "S",
+      ""
+    ],
+    [
+      "M",
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "B",
+      "O",
+      "U",
+      "N",
+      "D",
+      "",
+      "",
+      "",
+      "D",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 8,
+      "direction": "across",
+      "answer": "MORIAH",
+      "reference": "Genesis 22:2",
+      "verse_id": "GEN.22.2",
+      "start_row": 6,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "GEN.22.2",
+        "char_start": 90,
+        "char_end": 96,
+        "text": "Moriah"
+      }
+    },
+    {
+      "clue_number": 11,
+      "direction": "across",
+      "answer": "SADDLED",
+      "reference": "Genesis 22:3",
+      "verse_id": "GEN.22.3",
+      "start_row": 8,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "GEN.22.3",
+        "char_start": 39,
+        "char_end": 46,
+        "text": "saddled"
+      }
+    },
+    {
+      "clue_number": 14,
+      "direction": "across",
+      "answer": "BOUND",
+      "reference": "Genesis 22:9",
+      "verse_id": "GEN.22.9",
+      "start_row": 12,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "GEN.22.9",
+        "char_start": 109,
+        "char_end": 114,
+        "text": "bound"
+      }
+    },
+    {
+      "clue_number": 13,
+      "direction": "across",
+      "answer": "HORNS",
+      "reference": "Genesis 22:13",
+      "verse_id": "GEN.22.13",
+      "start_row": 10,
+      "start_column": 7,
+      "highlight": {
+        "verse_id": "GEN.22.13",
+        "char_start": 103,
+        "char_end": 108,
+        "text": "horns"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "across",
+      "answer": "RETURNED",
+      "reference": "Genesis 22:19",
+      "verse_id": "GEN.22.19",
+      "start_row": 2,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "GEN.22.19",
+        "char_start": 11,
+        "char_end": 19,
+        "text": "returned"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "down",
+      "answer": "THIRD",
+      "reference": "Genesis 22:4",
+      "verse_id": "GEN.22.4",
+      "start_row": 3,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "GEN.22.4",
+        "char_start": 7,
+        "char_end": 12,
+        "text": "third"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "down",
+      "answer": "WORSHIP",
+      "reference": "Genesis 22:5",
+      "verse_id": "GEN.22.5",
+      "start_row": 0,
+      "start_column": 9,
+      "highlight": {
+        "verse_id": "GEN.22.5",
+        "char_start": 101,
+        "char_end": 108,
+        "text": "worship"
+      }
+    },
+    {
+      "clue_number": 12,
+      "direction": "down",
+      "answer": "LAMB",
+      "reference": "Genesis 22:7",
+      "verse_id": "GEN.22.7",
+      "start_row": 9,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "GEN.22.7",
+        "char_start": 146,
+        "char_end": 150,
+        "text": "lamb"
+      }
+    },
+    {
+      "clue_number": 1,
+      "direction": "down",
+      "answer": "STRETCHED",
+      "reference": "Genesis 22:10",
+      "verse_id": "GEN.22.10",
+      "start_row": 0,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "GEN.22.10",
+        "char_start": 8,
+        "char_end": 17,
+        "text": "stretched"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "down",
+      "answer": "FEAR",
+      "reference": "Genesis 22:12",
+      "verse_id": "GEN.22.12",
+      "start_row": 1,
+      "start_column": 11,
+      "highlight": {
+        "verse_id": "GEN.22.12",
+        "char_start": 88,
+        "char_end": 92,
+        "text": "fear"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "down",
+      "answer": "NAME",
+      "reference": "Genesis 22:14",
+      "verse_id": "GEN.22.14",
+      "start_row": 4,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "GEN.22.14",
+        "char_start": 19,
+        "char_end": 23,
+        "text": "name"
+      }
+    },
+    {
+      "clue_number": 10,
+      "direction": "down",
+      "answer": "SECOND",
+      "reference": "Genesis 22:15",
+      "verse_id": "GEN.22.15",
+      "start_row": 7,
+      "start_column": 8,
+      "highlight": {
+        "verse_id": "GEN.22.15",
+        "char_start": 37,
+        "char_end": 43,
+        "text": "second"
+      }
+    },
+    {
+      "clue_number": 11,
+      "direction": "down",
+      "answer": "SWORN",
+      "reference": "Genesis 22:16",
+      "verse_id": "GEN.22.16",
+      "start_row": 8,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "GEN.22.16",
+        "char_start": 19,
+        "char_end": 24,
+        "text": "sworn"
+      }
+    },
+    {
+      "clue_number": 9,
+      "direction": "down",
+      "answer": "STARS",
+      "reference": "Genesis 22:17",
+      "verse_id": "GEN.22.17",
+      "start_row": 6,
+      "start_column": 11,
+      "highlight": {
+        "verse_id": "GEN.22.17",
+        "char_start": 83,
+        "char_end": 88,
+        "text": "stars"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "NATIONS",
+      "reference": "Genesis 22:18",
+      "verse_id": "GEN.22.18",
+      "start_row": 0,
+      "start_column": 7,
+      "highlight": {
+        "verse_id": "GEN.22.18",
+        "char_start": 8,
+        "char_end": 15,
+        "text": "nations"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "GEN.22.1",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 1,
+        "exact_text": "After these things, God tested Abraham, and said to him, “Abraham!” He said, “Here I am.”",
+        "source_reference": "GEN 22:1"
+      },
+      {
+        "verse_id": "GEN.22.2",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 2,
+        "exact_text": "He said, “Now take your son, your only son, Isaac, whom you love, and go into the land of Moriah. Offer him there as a burnt offering on one of the mountains which I will tell you of.”",
+        "source_reference": "GEN 22:2"
+      },
+      {
+        "verse_id": "GEN.22.3",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 3,
+        "exact_text": "Abraham rose early in the morning, and saddled his donkey; and took two of his young men with him, and Isaac his son. He split the wood for the burnt offering, and rose up, and went to the place of which God had told him.",
+        "source_reference": "GEN 22:3"
+      },
+      {
+        "verse_id": "GEN.22.4",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 4,
+        "exact_text": "On the third day Abraham lifted up his eyes, and saw the place far off.",
+        "source_reference": "GEN 22:4"
+      },
+      {
+        "verse_id": "GEN.22.5",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 5,
+        "exact_text": "Abraham said to his young men, “Stay here with the donkey. The boy and I will go over there. We will worship, and come back to you.”",
+        "source_reference": "GEN 22:5"
+      },
+      {
+        "verse_id": "GEN.22.6",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 6,
+        "exact_text": "Abraham took the wood of the burnt offering and laid it on Isaac his son. He took in his hand the fire and the knife. They both went together.",
+        "source_reference": "GEN 22:6"
+      },
+      {
+        "verse_id": "GEN.22.7",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 7,
+        "exact_text": "Isaac spoke to Abraham his father, and said, “My father?” He said, “Here I am, my son.” He said, “Here is the fire and the wood, but where is the lamb for a burnt offering?”",
+        "source_reference": "GEN 22:7"
+      },
+      {
+        "verse_id": "GEN.22.8",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 8,
+        "exact_text": "Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together.",
+        "source_reference": "GEN 22:8"
+      },
+      {
+        "verse_id": "GEN.22.9",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 9,
+        "exact_text": "They came to the place which God had told him of. Abraham built the altar there, and laid the wood in order, bound Isaac his son, and laid him on the altar, on the wood.",
+        "source_reference": "GEN 22:9"
+      },
+      {
+        "verse_id": "GEN.22.10",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 10,
+        "exact_text": "Abraham stretched out his hand, and took the knife to kill his son.",
+        "source_reference": "GEN 22:10"
+      },
+      {
+        "verse_id": "GEN.22.11",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 11,
+        "exact_text": "The LORD’s angel called to him out of the sky, and said, “Abraham, Abraham!” He said, “Here I am.”",
+        "source_reference": "GEN 22:11"
+      },
+      {
+        "verse_id": "GEN.22.12",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 12,
+        "exact_text": "He said, “Don’t lay your hand on the boy or do anything to him. For now I know that you fear God, since you have not withheld your son, your only son, from me.”",
+        "source_reference": "GEN 22:12"
+      },
+      {
+        "verse_id": "GEN.22.13",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 13,
+        "exact_text": "Abraham lifted up his eyes, and looked, and saw that behind him was a ram caught in the thicket by his horns. Abraham went and took the ram, and offered him up for a burnt offering instead of his son.",
+        "source_reference": "GEN 22:13"
+      },
+      {
+        "verse_id": "GEN.22.14",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 14,
+        "exact_text": "Abraham called the name of that place “The LORD Will Provide”. As it is said to this day, “On the LORD’s mountain, it will be provided.”",
+        "source_reference": "GEN 22:14"
+      },
+      {
+        "verse_id": "GEN.22.15",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 15,
+        "exact_text": "The LORD’s angel called to Abraham a second time out of the sky,",
+        "source_reference": "GEN 22:15"
+      },
+      {
+        "verse_id": "GEN.22.16",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 16,
+        "exact_text": "and said, “‘I have sworn by myself,’ says the LORD, ‘because you have done this thing, and have not withheld your son, your only son,",
+        "source_reference": "GEN 22:16"
+      },
+      {
+        "verse_id": "GEN.22.17",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 17,
+        "exact_text": "that I will bless you greatly, and I will multiply your offspring greatly like the stars of the heavens, and like the sand which is on the seashore. Your offspring will possess the gate of his enemies.",
+        "source_reference": "GEN 22:17"
+      },
+      {
+        "verse_id": "GEN.22.18",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 18,
+        "exact_text": "All the nations of the earth will be blessed by your offspring, because you have obeyed my voice.’”",
+        "source_reference": "GEN 22:18"
+      },
+      {
+        "verse_id": "GEN.22.19",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 19,
+        "exact_text": "So Abraham returned to his young men, and they rose up and went together to Beersheba. Abraham lived at Beersheba.",
+        "source_reference": "GEN 22:19"
+      },
+      {
+        "verse_id": "GEN.22.20",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 20,
+        "exact_text": "After these things, Abraham was told, “Behold, Milcah, she also has borne children to your brother Nahor:",
+        "source_reference": "GEN 22:20"
+      },
+      {
+        "verse_id": "GEN.22.21",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 21,
+        "exact_text": "Uz his firstborn, Buz his brother, Kemuel the father of Aram,",
+        "source_reference": "GEN 22:21"
+      },
+      {
+        "verse_id": "GEN.22.22",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 22,
+        "exact_text": "Chesed, Hazo, Pildash, Jidlaph, and Bethuel.”",
+        "source_reference": "GEN 22:22"
+      },
+      {
+        "verse_id": "GEN.22.23",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 23,
+        "exact_text": "Bethuel became the father of Rebekah. These eight Milcah bore to Nahor, Abraham’s brother.",
+        "source_reference": "GEN 22:23"
+      },
+      {
+        "verse_id": "GEN.22.24",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Genesis",
+        "book_code": "GEN",
+        "chapter": 22,
+        "verse_number": 24,
+        "exact_text": "His concubine, whose name was Reumah, also bore Tebah, Gaham, Tahash, and Maacah.",
+        "source_reference": "GEN 22:24"
+      }
+    ]
+  },
+  "youtube_video_url": null,
+  "youtube_label": null
+}
