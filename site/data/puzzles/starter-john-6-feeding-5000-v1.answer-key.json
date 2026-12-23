@@ -1,0 +1,451 @@
+{
+  "puzzle_id": "starter-john-6-feeding-5000-v1",
+  "version": "1",
+  "title": "Feeding the 5,000: John 6:1–15",
+  "scripture_references": "John 6:1–15",
+  "generation_seed": "WEB-CW-BATCH02-STARTER-JOHN-6-FEEDING-5000-v1|fixed-list|grid=388",
+  "grid_width": 11,
+  "grid_height": 10,
+  "grid_solution": [
+    [
+      "A",
+      "",
+      "P",
+      "R",
+      "O",
+      "P",
+      "H",
+      "E",
+      "T",
+      "",
+      ""
+    ],
+    [
+      "N",
+      "",
+      "A",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "D",
+      "I",
+      "S",
+      "T",
+      "R",
+      "I",
+      "B",
+      "U",
+      "T",
+      "E",
+      "D"
+    ],
+    [
+      "R",
+      "",
+      "S",
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "I",
+      "",
+      "E"
+    ],
+    [
+      "E",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      "B",
+      "",
+      "N"
+    ],
+    [
+      "W",
+      "",
+      "V",
+      "",
+      "",
+      "",
+      "L",
+      "",
+      "E",
+      "",
+      "A"
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "K",
+      "",
+      "E",
+      "",
+      "R",
+      "",
+      "R"
+    ],
+    [
+      "",
+      "",
+      "R",
+      "",
+      "I",
+      "",
+      "Y",
+      "",
+      "I",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "G",
+      "R",
+      "A",
+      "S",
+      "S",
+      "",
+      ""
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 8,
+      "direction": "across",
+      "answer": "GRASS",
+      "reference": "John 6:10",
+      "verse_id": "JOH.6.10",
+      "start_row": 9,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "JOH.6.10",
+        "char_start": 59,
+        "char_end": 64,
+        "text": "grass"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "across",
+      "answer": "DISTRIBUTED",
+      "reference": "John 6:11",
+      "verse_id": "JOH.6.11",
+      "start_row": 2,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "JOH.6.11",
+        "char_start": 51,
+        "char_end": 62,
+        "text": "distributed"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "across",
+      "answer": "PROPHET",
+      "reference": "John 6:14",
+      "verse_id": "JOH.6.14",
+      "start_row": 0,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "JOH.6.14",
+        "char_start": 86,
+        "char_end": 93,
+        "text": "prophet"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "down",
+      "answer": "TIBERIAS",
+      "reference": "John 6:1",
+      "verse_id": "JOH.6.1",
+      "start_row": 2,
+      "start_column": 8,
+      "highlight": {
+        "verse_id": "JOH.6.1",
+        "char_start": 109,
+        "char_end": 117,
+        "text": "Tiberias"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "PASSOVER",
+      "reference": "John 6:4",
+      "verse_id": "JOH.6.4",
+      "start_row": 0,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "JOH.6.4",
+        "char_start": 8,
+        "char_end": 16,
+        "text": "Passover"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "down",
+      "answer": "DENARII",
+      "reference": "John 6:7",
+      "verse_id": "JOH.6.7",
+      "start_row": 2,
+      "start_column": 10,
+      "highlight": {
+        "verse_id": "JOH.6.7",
+        "char_start": 34,
+        "char_end": 41,
+        "text": "denarii"
+      }
+    },
+    {
+      "clue_number": 1,
+      "direction": "down",
+      "answer": "ANDREW",
+      "reference": "John 6:8",
+      "verse_id": "JOH.6.8",
+      "start_row": 0,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "JOH.6.8",
+        "char_start": 22,
+        "char_end": 28,
+        "text": "Andrew"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "down",
+      "answer": "BARLEY",
+      "reference": "John 6:13",
+      "verse_id": "JOH.6.13",
+      "start_row": 2,
+      "start_column": 6,
+      "highlight": {
+        "verse_id": "JOH.6.13",
+        "char_start": 85,
+        "char_end": 91,
+        "text": "barley"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "down",
+      "answer": "KING",
+      "reference": "John 6:15",
+      "verse_id": "JOH.6.15",
+      "start_row": 6,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "JOH.6.15",
+        "char_start": 91,
+        "char_end": 95,
+        "text": "king"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "JOH.6.1",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 1,
+        "exact_text": "After these things, Jesus went away to the other side of the sea of Galilee, which is also called the Sea of Tiberias.",
+        "source_reference": "JOH 6:1"
+      },
+      {
+        "verse_id": "JOH.6.2",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 2,
+        "exact_text": "A great multitude followed him, because they saw his signs which he did on those who were sick.",
+        "source_reference": "JOH 6:2"
+      },
+      {
+        "verse_id": "JOH.6.3",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 3,
+        "exact_text": "Jesus went up into the mountain, and he sat there with his disciples.",
+        "source_reference": "JOH 6:3"
+      },
+      {
+        "verse_id": "JOH.6.4",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 4,
+        "exact_text": "Now the Passover, the feast of the Jews, was at hand.",
+        "source_reference": "JOH 6:4"
+      },
+      {
+        "verse_id": "JOH.6.5",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 5,
+        "exact_text": "Jesus therefore, lifting up his eyes and seeing that a great multitude was coming to him, said to Philip, “Where are we to buy bread, that these may eat?”",
+        "source_reference": "JOH 6:5"
+      },
+      {
+        "verse_id": "JOH.6.6",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 6,
+        "exact_text": "He said this to test him, for he himself knew what he would do.",
+        "source_reference": "JOH 6:6"
+      },
+      {
+        "verse_id": "JOH.6.7",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 7,
+        "exact_text": "Philip answered him, “Two hundred denarii worth of bread is not sufficient for them, that every one of them may receive a little.”",
+        "source_reference": "JOH 6:7"
+      },
+      {
+        "verse_id": "JOH.6.8",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 8,
+        "exact_text": "One of his disciples, Andrew, Simon Peter’s brother, said to him,",
+        "source_reference": "JOH 6:8"
+      },
+      {
+        "verse_id": "JOH.6.9",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 9,
+        "exact_text": "“There is a boy here who has five barley loaves and two fish, but what are these among so many?”",
+        "source_reference": "JOH 6:9"
+      },
+      {
+        "verse_id": "JOH.6.10",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 10,
+        "exact_text": "Jesus said, “Have the people sit down.” Now there was much grass in that place. So the men sat down, in number about five thousand.",
+        "source_reference": "JOH 6:10"
+      },
+      {
+        "verse_id": "JOH.6.11",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 11,
+        "exact_text": "Jesus took the loaves, and having given thanks, he distributed to the disciples, and the disciples to those who were sitting down, likewise also of the fish as much as they desired.",
+        "source_reference": "JOH 6:11"
+      },
+      {
+        "verse_id": "JOH.6.12",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 12,
+        "exact_text": "When they were filled, he said to his disciples, “Gather up the broken pieces which are left over, that nothing be lost.”",
+        "source_reference": "JOH 6:12"
+      },
+      {
+        "verse_id": "JOH.6.13",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 13,
+        "exact_text": "So they gathered them up, and filled twelve baskets with broken pieces from the five barley loaves, which were left over by those who had eaten.",
+        "source_reference": "JOH 6:13"
+      },
+      {
+        "verse_id": "JOH.6.14",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 14,
+        "exact_text": "When therefore the people saw the sign which Jesus did, they said, “This is truly the prophet who comes into the world.”",
+        "source_reference": "JOH 6:14"
+      },
+      {
+        "verse_id": "JOH.6.15",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "John",
+        "book_code": "JOH",
+        "chapter": 6,
+        "verse_number": 15,
+        "exact_text": "Jesus therefore, perceiving that they were about to come and take him by force to make him king, withdrew again to the mountain by himself.",
+        "source_reference": "JOH 6:15"
+      }
+    ]
+  }
+}

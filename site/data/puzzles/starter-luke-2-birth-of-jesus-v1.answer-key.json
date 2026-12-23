@@ -1,0 +1,588 @@
+{
+  "puzzle_id": "starter-luke-2-birth-of-jesus-v1",
+  "version": "1",
+  "title": "The Birth of Jesus: Luke 2:1–20",
+  "scripture_references": "Luke 2:1–20",
+  "generation_seed": "WEB-CW-BATCH02-STARTER-LUKE-2-BIRTH-OF-JESUS-v1|fixed-list|grid=35",
+  "grid_width": 12,
+  "grid_height": 13,
+  "grid_solution": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "D",
+      "E",
+      "C",
+      "R",
+      "E",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "H",
+      "",
+      "",
+      "",
+      "P"
+    ],
+    [
+      "",
+      "A",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "",
+      "R"
+    ],
+    [
+      "",
+      "S",
+      "H",
+      "O",
+      "N",
+      "E",
+      "",
+      "I",
+      "",
+      "G",
+      "",
+      "E"
+    ],
+    [
+      "",
+      "T",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      "S",
+      "",
+      "L",
+      "",
+      "G"
+    ],
+    [
+      "",
+      "E",
+      "",
+      "F",
+      "I",
+      "R",
+      "S",
+      "T",
+      "B",
+      "O",
+      "R",
+      "N"
+    ],
+    [
+      "S",
+      "",
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      "A"
+    ],
+    [
+      "A",
+      "",
+      "",
+      "A",
+      "",
+      "L",
+      "",
+      "",
+      "",
+      "I",
+      "",
+      "N"
+    ],
+    [
+      "Y",
+      "",
+      "",
+      "F",
+      "",
+      "L",
+      "",
+      "",
+      "",
+      "F",
+      "",
+      "T"
+    ],
+    [
+      "I",
+      "",
+      "",
+      "R",
+      "",
+      "M",
+      "",
+      "",
+      "",
+      "Y",
+      "",
+      ""
+    ],
+    [
+      "N",
+      "A",
+      "Z",
+      "A",
+      "R",
+      "E",
+      "T",
+      "H",
+      "",
+      "I",
+      "",
+      ""
+    ],
+    [
+      "G",
+      "",
+      "",
+      "I",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      ""
+    ],
+    [
+      "S",
+      "",
+      "",
+      "D",
+      "",
+      "T",
+      "",
+      "",
+      "",
+      "G",
+      "",
+      ""
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 1,
+      "direction": "across",
+      "answer": "DECREE",
+      "reference": "Luke 2:1",
+      "verse_id": "LUK.2.1",
+      "start_row": 0,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "LUK.2.1",
+        "char_start": 21,
+        "char_end": 27,
+        "text": "decree"
+      }
+    },
+    {
+      "clue_number": 11,
+      "direction": "across",
+      "answer": "NAZARETH",
+      "reference": "Luke 2:4",
+      "verse_id": "LUK.2.4",
+      "start_row": 10,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.2.4",
+        "char_start": 53,
+        "char_end": 61,
+        "text": "Nazareth"
+      }
+    },
+    {
+      "clue_number": 8,
+      "direction": "across",
+      "answer": "FIRSTBORN",
+      "reference": "Luke 2:7",
+      "verse_id": "LUK.2.7",
+      "start_row": 5,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "LUK.2.7",
+        "char_start": 22,
+        "char_end": 31,
+        "text": "firstborn"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "across",
+      "answer": "SHONE",
+      "reference": "Luke 2:9",
+      "verse_id": "LUK.2.9",
+      "start_row": 3,
+      "start_column": 1,
+      "highlight": {
+        "verse_id": "LUK.2.9",
+        "char_start": 70,
+        "char_end": 75,
+        "text": "shone"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "down",
+      "answer": "ENROLLMENT",
+      "reference": "Luke 2:2",
+      "verse_id": "LUK.2.2",
+      "start_row": 3,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "LUK.2.2",
+        "char_start": 19,
+        "char_end": 29,
+        "text": "enrollment"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "down",
+      "answer": "PREGNANT",
+      "reference": "Luke 2:5",
+      "verse_id": "LUK.2.5",
+      "start_row": 1,
+      "start_column": 11,
+      "highlight": {
+        "verse_id": "LUK.2.5",
+        "char_start": 81,
+        "char_end": 89,
+        "text": "pregnant"
+      }
+    },
+    {
+      "clue_number": 10,
+      "direction": "down",
+      "answer": "AFRAID",
+      "reference": "Luke 2:10",
+      "verse_id": "LUK.2.10",
+      "start_row": 7,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "LUK.2.10",
+        "char_start": 34,
+        "char_end": 40,
+        "text": "afraid"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "CHRIST",
+      "reference": "Luke 2:11",
+      "verse_id": "LUK.2.11",
+      "start_row": 0,
+      "start_column": 7,
+      "highlight": {
+        "verse_id": "LUK.2.11",
+        "char_start": 66,
+        "char_end": 72,
+        "text": "Christ"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "down",
+      "answer": "HASTE",
+      "reference": "Luke 2:16",
+      "verse_id": "LUK.2.16",
+      "start_row": 1,
+      "start_column": 1,
+      "highlight": {
+        "verse_id": "LUK.2.16",
+        "char_start": 15,
+        "char_end": 20,
+        "text": "haste"
+      }
+    },
+    {
+      "clue_number": 9,
+      "direction": "down",
+      "answer": "SAYINGS",
+      "reference": "Luke 2:19",
+      "verse_id": "LUK.2.19",
+      "start_row": 6,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "LUK.2.19",
+        "char_start": 24,
+        "char_end": 31,
+        "text": "sayings"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "down",
+      "answer": "GLORIFYING",
+      "reference": "Luke 2:20",
+      "verse_id": "LUK.2.20",
+      "start_row": 3,
+      "start_column": 9,
+      "highlight": {
+        "verse_id": "LUK.2.20",
+        "char_start": 24,
+        "char_end": 34,
+        "text": "glorifying"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "LUK.2.1",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 1,
+        "exact_text": "Now in those days, a decree went out from Caesar Augustus that all the world should be enrolled.",
+        "source_reference": "LUK 2:1"
+      },
+      {
+        "verse_id": "LUK.2.2",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 2,
+        "exact_text": "This was the first enrollment made when Quirinius was governor of Syria.",
+        "source_reference": "LUK 2:2"
+      },
+      {
+        "verse_id": "LUK.2.3",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 3,
+        "exact_text": "All went to enroll themselves, everyone to his own city.",
+        "source_reference": "LUK 2:3"
+      },
+      {
+        "verse_id": "LUK.2.4",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 4,
+        "exact_text": "Joseph also went up from Galilee, out of the city of Nazareth, into Judea, to David’s city, which is called Bethlehem, because he was of the house and family of David,",
+        "source_reference": "LUK 2:4"
+      },
+      {
+        "verse_id": "LUK.2.5",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 5,
+        "exact_text": "to enroll himself with Mary, who was pledged to be married to him as wife, being pregnant.",
+        "source_reference": "LUK 2:5"
+      },
+      {
+        "verse_id": "LUK.2.6",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 6,
+        "exact_text": "While they were there, the day had come for her to give birth.",
+        "source_reference": "LUK 2:6"
+      },
+      {
+        "verse_id": "LUK.2.7",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 7,
+        "exact_text": "She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.",
+        "source_reference": "LUK 2:7"
+      },
+      {
+        "verse_id": "LUK.2.8",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 8,
+        "exact_text": "There were shepherds in the same country staying in the field, and keeping watch by night over their flock.",
+        "source_reference": "LUK 2:8"
+      },
+      {
+        "verse_id": "LUK.2.9",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 9,
+        "exact_text": "Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified.",
+        "source_reference": "LUK 2:9"
+      },
+      {
+        "verse_id": "LUK.2.10",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 10,
+        "exact_text": "The angel said to them, “Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.",
+        "source_reference": "LUK 2:10"
+      },
+      {
+        "verse_id": "LUK.2.11",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 11,
+        "exact_text": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+        "source_reference": "LUK 2:11"
+      },
+      {
+        "verse_id": "LUK.2.12",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 12,
+        "exact_text": "This is the sign to you: you will find a baby wrapped in strips of cloth, lying in a feeding trough.”",
+        "source_reference": "LUK 2:12"
+      },
+      {
+        "verse_id": "LUK.2.13",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 13,
+        "exact_text": "Suddenly, there was with the angel a multitude of the heavenly army praising God and saying,",
+        "source_reference": "LUK 2:13"
+      },
+      {
+        "verse_id": "LUK.2.14",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 14,
+        "exact_text": "“Glory to God in the highest, on earth peace, good will toward men.”",
+        "source_reference": "LUK 2:14"
+      },
+      {
+        "verse_id": "LUK.2.15",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 15,
+        "exact_text": "When the angels went away from them into the sky, the shepherds said to one another, “Let’s go to Bethlehem, now, and see this thing that has happened, which the Lord has made known to us.”",
+        "source_reference": "LUK 2:15"
+      },
+      {
+        "verse_id": "LUK.2.16",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 16,
+        "exact_text": "They came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough.",
+        "source_reference": "LUK 2:16"
+      },
+      {
+        "verse_id": "LUK.2.17",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 17,
+        "exact_text": "When they saw it, they publicized widely the saying which was spoken to them about this child.",
+        "source_reference": "LUK 2:17"
+      },
+      {
+        "verse_id": "LUK.2.18",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 18,
+        "exact_text": "All who heard it wondered at the things which were spoken to them by the shepherds.",
+        "source_reference": "LUK 2:18"
+      },
+      {
+        "verse_id": "LUK.2.19",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 19,
+        "exact_text": "But Mary kept all these sayings, pondering them in her heart.",
+        "source_reference": "LUK 2:19"
+      },
+      {
+        "verse_id": "LUK.2.20",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Luke",
+        "book_code": "LUK",
+        "chapter": 2,
+        "verse_number": 20,
+        "exact_text": "The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them.",
+        "source_reference": "LUK 2:20"
+      }
+    ]
+  }
+}

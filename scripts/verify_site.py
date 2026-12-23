@@ -283,12 +283,18 @@ if puzzles_page.exists():
     verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.puzzle.json").exists(), "published 1 Corinthians 13 puzzle missing")
     verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.answer-key.json").exists(), "published 1 Corinthians 13 answer key missing")
     puzzle_catalog = json.loads((SITE / "data/puzzles/catalog.json").read_text(encoding="utf-8"))
-    verify(len(puzzle_catalog.get("puzzles", [])) == 16, "published puzzle catalog should list 16 playable puzzles")
+    verify(len(puzzle_catalog.get("puzzles", [])) == 30, "published puzzle catalog should list 30 playable puzzles")
     for puzzle_id in [
         "starter-psalm-1-v1", "starter-psalm-91-v1", "starter-psalm-100-v1", "starter-psalm-121-v1",
         "starter-proverbs-3-1-12-v1", "starter-matthew-6-lords-prayer-v1", "starter-romans-8-v1",
-        "starter-philippians-4-4-13-v1", "section-genesis-3-v1", "section-genesis-6-8-v1",
+        "starter-philippians-4-4-13-v1", "starter-luke-2-birth-of-jesus-v1",
+        "starter-luke-10-good-samaritan-v1", "starter-john-6-feeding-5000-v1",
+        "section-genesis-3-v1", "section-genesis-6-8-v1",
         "section-exodus-20-v1", "section-matthew-5-v1", "section-john-3-v1",
+        "section-genesis-22-v1", "section-genesis-37-v1", "section-exodus-3-v1",
+        "section-exodus-14-v1", "section-joshua-6-v1", "section-1-samuel-17-v1",
+        "section-daniel-6-v1", "section-jonah-1-4-v1", "section-luke-15-prodigal-son-v1",
+        "section-john-11-lazarus-v1", "section-john-20-v1",
     ]:
         verify((SITE / "data/puzzles" / (puzzle_id + ".puzzle.json")).exists(), "published puzzle missing: " + puzzle_id)
         verify((SITE / "data/puzzles" / (puzzle_id + ".answer-key.json")).exists(), "published answer key missing: " + puzzle_id)
