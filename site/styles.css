@@ -271,3 +271,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
 @media(max-width:480px){
   .sale-strip a{font-size:13px;line-height:1.35}
 }
+
+/* Mission support banner (2026-12-23, Chris approved): homepage #support and puzzles page #mission-support */
+.mission-banner{max-width:860px;padding:26px 28px;border:1px solid rgba(233,201,132,.38);border-left:5px solid var(--gold);border-radius:16px;background:linear-gradient(145deg,#18262a,#121e22)}
+.mission-banner .section-desc{font-size:1.08rem;line-height:1.6;color:#f3efe4;max-width:680px}
+.mission-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
+.mission-subscribe{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;background:var(--gold);color:#182127;font-size:16px;font-weight:800;text-decoration:none;border:1px solid var(--gold)}
+.mission-subscribe:hover{background:var(--gold-strong);border-color:var(--gold-strong)}
+.mission-banner .mission-link,.mission-banner .support-cta.mission-link{display:inline-flex;align-items:center;min-height:44px;margin-top:0;padding:8px 2px;border:0;border-radius:6px;background:transparent;color:var(--gold);font-size:15px;font-weight:750;text-decoration:underline;text-underline-offset:4px}
+.mission-banner .mission-link:hover,.mission-banner .support-cta.mission-link:hover{background:transparent;color:var(--gold-strong)}
+.mission-support-band{padding-top:8px}
+@media(max-width:560px){
+  .mission-banner{padding:20px 18px}
+  .mission-actions{flex-direction:column;align-items:stretch;gap:10px}
+  .mission-subscribe{width:100%}
+  .mission-banner .mission-link{justify-content:center}
+}

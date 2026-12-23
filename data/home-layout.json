@@ -47,11 +47,10 @@
     {
       "id": "support",
       "kind": "support",
-      "proposed": "Proposed addition, pending Chris's approval. Delete this section from the list and re-run the renderer to remove it.",
       "kicker": "Support our mission",
-      "heading": "Keeping the Bible read aloud, free for everyone.",
-      "description": "Every reading on this site is free to listen to, and we would like to keep it that way for everyone. If these readings have been good to you, you can help cover the cost of recording more.",
-      "linkLabel": "Buy us a coffee \u2197"
+      "heading": "Help the Word reach more people.",
+      "description": "Want to support our mission? Every video and Bible crossword here is free and ad-free. Even a free like, share, or subscribe on YouTube helps the Word reach more people.",
+      "linkLabel": "Support on Buy Me a Coffee \u2197"
     }
   ]
 }

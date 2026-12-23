@@ -188,8 +188,12 @@ function renderSection(s){
       '      <div class="shop-footer">\n        '+shopFooter+'\n      </div>\n'+close;
   }
   if(s.kind==="support"){
-    return open+'      <div class="support-inner">\n        <p class="section-kicker">'+escape(s.kicker)+'</p>\n        <h2 id="support-title">'+escape(s.heading)+'</h2>\n        <p class="section-desc">'+escape(s.description)+'</p>\n'+
-      '        <a class="support-cta" href="'+escape(SUPPORT_URL)+'" target="_blank" rel="noopener noreferrer">'+escape(s.linkLabel)+'</a>\n      </div>\n'+close;
+    return open+'      <div class="support-inner mission-banner">\n        <p class="section-kicker">'+escape(s.kicker)+'</p>\n        <h2 id="support-title">'+escape(s.heading)+'</h2>\n        <p class="section-desc">'+escape(s.description)+'</p>\n'+
+      '        <div class="mission-actions">\n'+
+      '          <a class="mission-subscribe" href="https://www.youtube.com/channel/UCrttQ_ODXcMAGSezTekhzzA?sub_confirmation=1" target="_blank" rel="noopener noreferrer">Subscribe Free on YouTube</a>\n'+
+      '          <a class="mission-link" href="https://web-bible-out-loud.printify.me/" target="_blank" rel="noopener noreferrer">Shop Scripture Merch \u2197</a>\n'+
+      '          <a class="support-cta mission-link" href="'+escape(SUPPORT_URL)+'" target="_blank" rel="noopener noreferrer">'+escape(s.linkLabel)+'</a>\n'+
+      '        </div>\n      </div>\n'+close;
   }
   throw Error("Unknown homepage section kind: "+s.kind);
 }
