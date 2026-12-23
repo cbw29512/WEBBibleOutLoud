@@ -2989,6 +2989,38 @@
      "label": "Amos Chapter 9"
     }
    ]
+  },
+  {
+   "bibleBook": "Galatians",
+   "slug": "galatians",
+   "videoId": "tG-5HHEress",
+   "summary": "The full book of Galatians is Paul's letter defending the Good News that people are made right with God by faith in Christ, not by works of the law. It calls believers to stand firm in freedom and walk by the Spirit, bearing the fruit of the Spirit.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Galatians Chapter 1"
+    },
+    {
+     "t": 194,
+     "label": "Galatians Chapter 2"
+    },
+    {
+     "t": 420,
+     "label": "Galatians Chapter 3"
+    },
+    {
+     "t": 680,
+     "label": "Galatians Chapter 4"
+    },
+    {
+     "t": 934,
+     "label": "Galatians Chapter 5"
+    },
+    {
+     "t": 1139,
+     "label": "Galatians Chapter 6"
+    }
+   ]
   }
  ]
 }
