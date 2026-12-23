@@ -1,0 +1,102 @@
+{
+  "translation": "World English Bible",
+  "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+  "book": "Psalms",
+  "book_code": "PSA",
+  "chapter": 121,
+  "verse_start": 1,
+  "verse_end": 8,
+  "scripture_references": "Psalm 121:1–8",
+  "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+  "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+  "verses": [
+    {
+      "verse_id": "PSA.121.1",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 121,
+      "verse_number": 1,
+      "exact_text": "A Song of Ascents. I will lift up my eyes to the hills. Where does my help come from?",
+      "source_reference": "PSA 121:1"
+    },
+    {
+      "verse_id": "PSA.121.2",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 121,
+      "verse_number": 2,
+      "exact_text": "My help comes from the LORD, who made heaven and earth.",
+      "source_reference": "PSA 121:2"
+    },
+    {
+      "verse_id": "PSA.121.3",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 121,
+      "verse_number": 3,
+      "exact_text": "He will not allow your foot to be moved. He who keeps you will not slumber.",
+      "source_reference": "PSA 121:3"
+    },
+    {
+      "verse_id": "PSA.121.4",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 121,
+      "verse_number": 4,
+      "exact_text": "Behold, he who keeps Israel will neither slumber nor sleep.",
+      "source_reference": "PSA 121:4"
+    },
+    {
+      "verse_id": "PSA.121.5",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 121,
+      "verse_number": 5,
+      "exact_text": "The LORD is your keeper. The LORD is your shade on your right hand.",
+      "source_reference": "PSA 121:5"
+    },
+    {
+      "verse_id": "PSA.121.6",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 121,
+      "verse_number": 6,
+      "exact_text": "The sun will not harm you by day, nor the moon by night.",
+      "source_reference": "PSA 121:6"
+    },
+    {
+      "verse_id": "PSA.121.7",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 121,
+      "verse_number": 7,
+      "exact_text": "The LORD will keep you from all evil. He will keep your soul.",
+      "source_reference": "PSA 121:7"
+    },
+    {
+      "verse_id": "PSA.121.8",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 121,
+      "verse_number": 8,
+      "exact_text": "The LORD will keep your going out and your coming in, from this time forward, and forever more.",
+      "source_reference": "PSA 121:8"
+    }
+  ]
+}

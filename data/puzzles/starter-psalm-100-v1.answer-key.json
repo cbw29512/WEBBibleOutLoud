@@ -1,0 +1,223 @@
+{
+  "puzzle_id": "starter-psalm-100-v1",
+  "version": "1",
+  "title": "Psalm 100",
+  "scripture_references": "Psalm 100:1–5",
+  "generation_seed": "WEB-CW-BATCH01-STARTER-PSA-100-v1|sel=18|grid=44",
+  "grid_width": 8,
+  "grid_height": 7,
+  "grid_solution": [
+    [
+      "",
+      "S",
+      "",
+      "",
+      "",
+      "P",
+      "",
+      "E"
+    ],
+    [
+      "",
+      "H",
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "N"
+    ],
+    [
+      "C",
+      "O",
+      "U",
+      "R",
+      "T",
+      "S",
+      "",
+      "D"
+    ],
+    [
+      "",
+      "U",
+      "",
+      "",
+      "",
+      "T",
+      "",
+      "U"
+    ],
+    [
+      "",
+      "T",
+      "",
+      "",
+      "",
+      "U",
+      "",
+      "R"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      "E"
+    ],
+    [
+      "G",
+      "L",
+      "A",
+      "D",
+      "N",
+      "E",
+      "S",
+      "S"
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 1,
+      "direction": "down",
+      "answer": "SHOUT",
+      "reference": "Psalm 100:1",
+      "verse_id": "PSA.100.1",
+      "start_row": 0,
+      "start_column": 1,
+      "highlight": {
+        "verse_id": "PSA.100.1",
+        "char_start": 25,
+        "char_end": 30,
+        "text": "Shout"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "PASTURE",
+      "reference": "Psalm 100:3",
+      "verse_id": "PSA.100.3",
+      "start_row": 0,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "PSA.100.3",
+        "char_start": 113,
+        "char_end": 120,
+        "text": "pasture"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "down",
+      "answer": "ENDURES",
+      "reference": "Psalm 100:5",
+      "verse_id": "PSA.100.5",
+      "start_row": 0,
+      "start_column": 7,
+      "highlight": {
+        "verse_id": "PSA.100.5",
+        "char_start": 42,
+        "char_end": 49,
+        "text": "endures"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "across",
+      "answer": "COURTS",
+      "reference": "Psalm 100:4",
+      "verse_id": "PSA.100.4",
+      "start_row": 2,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "PSA.100.4",
+        "char_start": 53,
+        "char_end": 59,
+        "text": "courts"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "across",
+      "answer": "GLADNESS",
+      "reference": "Psalm 100:2",
+      "verse_id": "PSA.100.2",
+      "start_row": 6,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "PSA.100.2",
+        "char_start": 20,
+        "char_end": 28,
+        "text": "gladness"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "PSA.100.1",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Psalms",
+        "book_code": "PSA",
+        "chapter": 100,
+        "verse_number": 1,
+        "exact_text": "A Psalm of thanksgiving. Shout for joy to the LORD, all you lands!",
+        "source_reference": "PSA 100:1"
+      },
+      {
+        "verse_id": "PSA.100.2",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Psalms",
+        "book_code": "PSA",
+        "chapter": 100,
+        "verse_number": 2,
+        "exact_text": "Serve the LORD with gladness. Come before his presence with singing.",
+        "source_reference": "PSA 100:2"
+      },
+      {
+        "verse_id": "PSA.100.3",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Psalms",
+        "book_code": "PSA",
+        "chapter": 100,
+        "verse_number": 3,
+        "exact_text": "Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture.",
+        "source_reference": "PSA 100:3"
+      },
+      {
+        "verse_id": "PSA.100.4",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Psalms",
+        "book_code": "PSA",
+        "chapter": 100,
+        "verse_number": 4,
+        "exact_text": "Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name.",
+        "source_reference": "PSA 100:4"
+      },
+      {
+        "verse_id": "PSA.100.5",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Psalms",
+        "book_code": "PSA",
+        "chapter": 100,
+        "verse_number": 5,
+        "exact_text": "For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.",
+        "source_reference": "PSA 100:5"
+      }
+    ]
+  },
+  "youtube_video_url": "https://youtube.com/shorts/u5G8-XS3uKg",
+  "youtube_label": "Psalm 100:1–5, WEB Bible Out Loud"
+}

@@ -1,0 +1,503 @@
+{
+  "puzzle_id": "starter-proverbs-3-1-12-v1",
+  "version": "1",
+  "title": "Proverbs 3:1–12",
+  "scripture_references": "Proverbs 3:1–12",
+  "generation_seed": "WEB-CW-BATCH01-STARTER-PRO-3-v1|sel=48|grid=153|qcfix1:CORRECTS->DELIGHTS|FIX-PRO-DELIGHTS|att=697",
+  "grid_width": 12,
+  "grid_height": 12,
+  "grid_solution": [
+    [
+      "S",
+      "U",
+      "B",
+      "S",
+      "T",
+      "A",
+      "N",
+      "C",
+      "E",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "B",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "O",
+      "V",
+      "E",
+      "R",
+      "F",
+      "L",
+      "O",
+      "W"
+    ],
+    [
+      "T",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "N",
+      ""
+    ],
+    [
+      "A",
+      "C",
+      "K",
+      "N",
+      "O",
+      "W",
+      "L",
+      "E",
+      "D",
+      "G",
+      "E",
+      ""
+    ],
+    [
+      "B",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "C",
+      "",
+      "",
+      "S",
+      ""
+    ],
+    [
+      "L",
+      "E",
+      "A",
+      "N",
+      "",
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "E",
+      "",
+      "",
+      "",
+      "D",
+      "E",
+      "L",
+      "I",
+      "G",
+      "H",
+      "T",
+      "S"
+    ],
+    [
+      "T",
+      "",
+      "",
+      "",
+      "",
+      "Y",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "E",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      "G"
+    ],
+    [
+      "",
+      "",
+      "D",
+      "A",
+      "Y",
+      "S",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "H"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "F",
+      "O",
+      "R",
+      "G",
+      "E",
+      "T"
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 1,
+      "direction": "across",
+      "answer": "SUBSTANCE",
+      "reference": "Proverbs 3:9",
+      "verse_id": "PRO.3.9",
+      "start_row": 0,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "PRO.3.9",
+        "char_start": 25,
+        "char_end": 34,
+        "text": "substance"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "CORRECTION",
+      "reference": "Proverbs 3:11",
+      "verse_id": "PRO.3.11",
+      "start_row": 0,
+      "start_column": 7,
+      "highlight": {
+        "verse_id": "PRO.3.11",
+        "char_start": 69,
+        "char_end": 79,
+        "text": "correction"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "down",
+      "answer": "BONES",
+      "reference": "Proverbs 3:8",
+      "verse_id": "PRO.3.8",
+      "start_row": 1,
+      "start_column": 10,
+      "highlight": {
+        "verse_id": "PRO.3.8",
+        "char_start": 56,
+        "char_end": 61,
+        "text": "bones"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "across",
+      "answer": "OVERFLOW",
+      "reference": "Proverbs 3:10",
+      "verse_id": "PRO.3.10",
+      "start_row": 2,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "PRO.3.10",
+        "char_start": 61,
+        "char_end": 69,
+        "text": "overflow"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "down",
+      "answer": "TABLET",
+      "reference": "Proverbs 3:3",
+      "verse_id": "PRO.3.3",
+      "start_row": 3,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "PRO.3.3",
+        "char_start": 88,
+        "char_end": 94,
+        "text": "tablet"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "across",
+      "answer": "ACKNOWLEDGE",
+      "reference": "Proverbs 3:6",
+      "verse_id": "PRO.3.6",
+      "start_row": 4,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "PRO.3.6",
+        "char_start": 17,
+        "char_end": 28,
+        "text": "acknowledge"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "across",
+      "answer": "LEAN",
+      "reference": "Proverbs 3:5",
+      "verse_id": "PRO.3.5",
+      "start_row": 6,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "PRO.3.5",
+        "char_start": 49,
+        "char_end": 53,
+        "text": "lean"
+      }
+    },
+    {
+      "clue_number": 8,
+      "direction": "across",
+      "answer": "DELIGHTS",
+      "reference": "Proverbs 3:12",
+      "verse_id": "PRO.3.12",
+      "start_row": 7,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "PRO.3.12",
+        "char_start": 83,
+        "char_end": 91,
+        "text": "delights"
+      }
+    },
+    {
+      "clue_number": 9,
+      "direction": "down",
+      "answer": "EYES",
+      "reference": "Proverbs 3:7",
+      "verse_id": "PRO.3.7",
+      "start_row": 7,
+      "start_column": 5,
+      "highlight": {
+        "verse_id": "PRO.3.7",
+        "char_start": 26,
+        "char_end": 30,
+        "text": "eyes"
+      }
+    },
+    {
+      "clue_number": 10,
+      "direction": "down",
+      "answer": "SIGHT",
+      "reference": "Proverbs 3:4",
+      "verse_id": "PRO.3.4",
+      "start_row": 7,
+      "start_column": 11,
+      "highlight": {
+        "verse_id": "PRO.3.4",
+        "char_start": 54,
+        "char_end": 59,
+        "text": "sight"
+      }
+    },
+    {
+      "clue_number": 11,
+      "direction": "across",
+      "answer": "DAYS",
+      "reference": "Proverbs 3:2",
+      "verse_id": "PRO.3.2",
+      "start_row": 10,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "PRO.3.2",
+        "char_start": 35,
+        "char_end": 39,
+        "text": "days"
+      }
+    },
+    {
+      "clue_number": 12,
+      "direction": "across",
+      "answer": "FORGET",
+      "reference": "Proverbs 3:1",
+      "verse_id": "PRO.3.1",
+      "start_row": 11,
+      "start_column": 6,
+      "highlight": {
+        "verse_id": "PRO.3.1",
+        "char_start": 14,
+        "char_end": 20,
+        "text": "forget"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "PRO.3.1",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 1,
+        "exact_text": "My son, don’t forget my teaching, but let your heart keep my commandments,",
+        "source_reference": "PRO 3:1"
+      },
+      {
+        "verse_id": "PRO.3.2",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 2,
+        "exact_text": "for they will add to you length of days, years of life, and peace.",
+        "source_reference": "PRO 3:2"
+      },
+      {
+        "verse_id": "PRO.3.3",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 3,
+        "exact_text": "Don’t let kindness and truth forsake you. Bind them around your neck. Write them on the tablet of your heart.",
+        "source_reference": "PRO 3:3"
+      },
+      {
+        "verse_id": "PRO.3.4",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 4,
+        "exact_text": "So you will find favor, and good understanding in the sight of God and man.",
+        "source_reference": "PRO 3:4"
+      },
+      {
+        "verse_id": "PRO.3.5",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 5,
+        "exact_text": "Trust in the LORD with all your heart, and don’t lean on your own understanding.",
+        "source_reference": "PRO 3:5"
+      },
+      {
+        "verse_id": "PRO.3.6",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 6,
+        "exact_text": "In all your ways acknowledge him, and he will make your paths straight.",
+        "source_reference": "PRO 3:6"
+      },
+      {
+        "verse_id": "PRO.3.7",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 7,
+        "exact_text": "Don’t be wise in your own eyes. Fear the LORD, and depart from evil.",
+        "source_reference": "PRO 3:7"
+      },
+      {
+        "verse_id": "PRO.3.8",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 8,
+        "exact_text": "It will be health to your body, and nourishment to your bones.",
+        "source_reference": "PRO 3:8"
+      },
+      {
+        "verse_id": "PRO.3.9",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 9,
+        "exact_text": "Honor the LORD with your substance, with the first fruits of all your increase;",
+        "source_reference": "PRO 3:9"
+      },
+      {
+        "verse_id": "PRO.3.10",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 10,
+        "exact_text": "so your barns will be filled with plenty, and your vats will overflow with new wine.",
+        "source_reference": "PRO 3:10"
+      },
+      {
+        "verse_id": "PRO.3.11",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 11,
+        "exact_text": "My son, don’t despise the LORD’s discipline, neither be weary of his correction;",
+        "source_reference": "PRO 3:11"
+      },
+      {
+        "verse_id": "PRO.3.12",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Proverbs",
+        "book_code": "PRO",
+        "chapter": 3,
+        "verse_number": 12,
+        "exact_text": "for whom the LORD loves, he corrects, even as a father reproves the son in whom he delights.",
+        "source_reference": "PRO 3:12"
+      }
+    ]
+  },
+  "youtube_video_url": "https://youtube.com/shorts/q9WtN7gsQN4",
+  "youtube_label": "Proverbs 3:1–18, WEB Bible Out Loud (covers Proverbs 3:1–12)"
+}
