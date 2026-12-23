@@ -1,0 +1,20 @@
+{
+  "sectionTitle": "Learn the Bible Through Puzzles",
+  "featuredPuzzleId": "genesis-1-2-v3r2",
+  "note": "Drop a QC-passed puzzle JSON and matching answer key into data/puzzles/, then add one catalog entry. scripts/render-puzzles.cjs copies these files into site/data/puzzles/ at build time. Browse order follows this list.",
+  "puzzles": [
+    {
+      "puzzle_id": "genesis-1-2-v3r2",
+      "title": "Creation: Genesis 1–2",
+      "book": "Genesis",
+      "section": "Genesis 1–2",
+      "scripture_references": "Genesis 1:1–2:25",
+      "difficulty": "Section puzzle",
+      "kind": "section",
+      "puzzleFile": "genesis-1-2-v3r2.puzzle.json",
+      "answerKeyFile": "genesis-1-2-v3r2.answer-key.json",
+      "youtube_video_url": "https://youtu.be/P4Pv-9XiHW4",
+      "youtube_label": "Genesis 1–3, WEB Bible Out Loud (covers Genesis 1–2)"
+    }
+  ]
+}

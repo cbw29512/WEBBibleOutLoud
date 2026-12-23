@@ -1,0 +1,82 @@
+/* Learn the Bible Through Puzzles — dark, high-contrast crossword layout */
+.puzzles-body{background:var(--ink);color:#f8f5ec}
+.puzzles-page{padding:36px 0 78px;overflow-x:clip}
+.puzzles-page .wrap{max-width:100%}
+.puzzles-page h1{margin:6px 0 12px;font:400 clamp(2.1rem,4.6vw,3.4rem)/1.12 Georgia,serif;letter-spacing:-.035em;color:#f8f5ec}
+.puzzles-page h2{margin:0;font:400 clamp(1.7rem,3.4vw,2.5rem)/1.14 Georgia,serif;letter-spacing:-.03em;color:#f8f5ec}
+.puzzles-page h3{margin:0 0 10px;font:400 1.35rem/1.25 Georgia,serif;color:#f3efe4}
+.puzzles-lead,.puzzles-page .section-desc,.puzzle-clues-note,.puzzle-meta,.complete-more,.puzzle-crosslinks{font-size:16px;line-height:1.65;color:#d5dedc}
+.puzzles-lead{max-width:760px;margin:0 0 34px}
+.puzzles-crumbs{color:#c5cfce}
+.puzzles-crumbs a{color:var(--gold)}
+.puzzle-catalog,.puzzle-play,.puzzle-complete,.puzzle-support{margin:0 0 48px}
+.featured-puzzle,.puzzle-card,.pack-card,.complete-stats,.complete-passage,.puzzle-board-wrap,.puzzle-clues{
+  background:#18262a;border:1px solid #405256;border-radius:16px
+}
+.featured-puzzle{padding:22px;margin:0 0 22px}
+.featured-puzzle p,.puzzle-card p,.pack-card p{margin:8px 0 0;font-size:16px;line-height:1.6;color:#d5dedc}
+.featured-kicker,.puzzle-card-kicker{margin:0;color:var(--gold);font-size:16px;font-weight:800;letter-spacing:.04em}
+.puzzle-browse{display:grid;gap:22px}
+.puzzle-book h3{margin-bottom:12px}
+.puzzle-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.puzzle-card{display:block;padding:18px;text-decoration:none;color:inherit}
+.puzzle-card:hover,.puzzle-card[aria-current="true"]{border-color:var(--gold)}
+.puzzle-card strong{display:block;font:400 1.2rem/1.3 Georgia,serif;color:#f8f5ec}
+.puzzle-progress-tag{display:inline-block;margin-top:10px;color:var(--gold);font-size:16px;font-weight:750}
+.puzzle-play-head{margin-bottom:18px}
+.puzzle-meta{margin:10px 0 0}
+.puzzle-status{margin:0 0 16px;padding:12px 14px;border-left:3px solid var(--gold);background:#1c2b2f;font-size:16px;color:#f3efe4}
+.puzzle-layout{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);gap:22px;align-items:start}
+.puzzle-layout > *{min-width:0}
+.puzzle-board-wrap{padding:16px;scroll-margin-top:96px;max-width:100%;overflow-x:auto}
+.puzzle-grid{display:grid;gap:1px;background:#0a1114;border:2px solid #d7c48a;width:max-content;max-width:none;overflow:visible;touch-action:manipulation}
+.puzzle-grid [role="row"]{display:contents}
+.puzzle-cell{position:relative;width:28px;height:28px;border:0;padding:0;background:#f7f4ec;color:#142024;font:700 16px/1 system-ui,sans-serif;cursor:pointer}
+@media(min-width:901px){
+  .puzzle-grid{width:100%;max-width:612px}
+  .puzzle-cell{width:auto;height:auto;min-width:24px;min-height:24px;aspect-ratio:1}
+}
+.puzzle-cell.is-block{background:#0a1114;cursor:default}
+.puzzle-cell.is-word{background:#f3e2b0}
+.puzzle-cell.is-active{background:#e9c984;outline:2px solid #fffdfa;outline-offset:-2px;z-index:1}
+.puzzle-cell.is-wrong{background:#f3c1b8}
+.puzzle-cell.is-revealed{color:#5a4316}
+.puzzle-num{position:absolute;top:1px;left:2px;font:700 9px/1 system-ui,sans-serif;color:#3a2c0f}
+.puzzle-type-label{display:block;margin:14px 0 6px;font-size:16px;color:#d5dedc}
+.puzzle-input{width:100%;max-width:220px;min-height:48px;padding:10px 12px;border:1px solid #607074;border-radius:10px;background:#10191d;color:#f8f5ec;font-size:18px}
+.puzzle-controls{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.puzzle-controls button{min-height:48px;padding:10px 14px;border:1px solid rgba(233,201,132,.6);border-radius:10px;background:transparent;color:var(--gold);font-size:16px;font-weight:800;cursor:pointer}
+.puzzle-controls button:hover{background:var(--gold);color:#182127}
+.puzzle-clues{padding:18px;max-height:min(80vh,920px);overflow:auto}
+.clue-chapter{margin:18px 0 10px;color:var(--gold);font:400 1.25rem/1.2 Georgia,serif}
+.clue-item{display:block;width:100%;margin:0 0 10px;padding:12px 12px 12px 14px;border:1px solid #405256;border-radius:12px;background:#152125;color:#f8f5ec;text-align:left;cursor:pointer}
+.clue-item.is-active{border-color:var(--gold);background:#243539}
+.clue-item.is-solved{border-color:#7d9a72}
+.clue-label{display:block;font-size:16px;font-weight:800;color:var(--gold)}
+.clue-ref{display:block;margin-top:4px;font-size:16px;color:#f3efe4}
+.clue-question,.clue-verse{display:block;margin-top:8px;font-size:16px;line-height:1.55;color:#e8e4da}
+.complete-stats{padding:16px 18px;margin:0 0 22px}
+.complete-stats p{margin:0 0 8px;font-size:16px}
+.complete-passage{padding:18px;margin:0 0 24px}
+.complete-passage h3{margin:18px 0 10px}
+.complete-verse{margin:0 0 12px;font-size:18px;line-height:1.7;color:#f3efe4}
+.complete-verse sup{color:var(--gold);font-size:16px;margin-right:6px}
+.complete-passage mark{background:#e9c984;color:#182127;padding:0 2px;border-radius:3px}
+.complete-video{margin:0 0 22px}
+.complete-video .lite-yt{max-width:720px}
+.puzzles-body .lite-note{color:#d5dedc;font-size:16px}
+.pack-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0}
+.pack-card{padding:18px}
+.puzzle-crosslinks a,.complete-more a,.complete-video a{color:var(--gold)}
+.puzzles-body .support-cta{font-size:16px;background:transparent}
+.featured-puzzle .support-cta{background:#18262a;color:#f3efe4;border-color:var(--gold)}
+.featured-puzzle .support-cta:hover{background:var(--gold);color:#182127}
+.puzzles-body .site-nav a,.puzzles-body .footer-links a{font-size:16px}
+@media(max-width:900px){
+  .puzzle-layout,.pack-grid{grid-template-columns:1fr}
+  .puzzle-clues{max-height:none}
+}
+@media(max-width:480px){
+  .puzzles-page{padding:24px 0 56px}
+  .site-nav{flex-wrap:wrap;justify-content:flex-end;row-gap:0}
+}

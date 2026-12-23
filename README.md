@@ -67,6 +67,10 @@ node scripts/render-videos.cjs
 
 The images are committed to the repository so the Netlify build stays offline and dependency-free. Cards serve WebP with a JPEG fallback, lazy-loaded and with explicit width and height so the grid never shifts.
 
+## Learn the Bible Through Puzzles
+
+The free crossword section lives at `/puzzles/`. Source files are in `data/puzzles/`: `catalog.json` plus each QC-passed puzzle JSON and matching answer key. To add another puzzle, drop those two JSON files into `data/puzzles/`, add one catalog entry, then run `node scripts/render-videos.cjs`. The renderer copies the JSON into `site/data/puzzles/` for the published page. Clues and the completion passage must stay word for word with the World English Bible files.
+
 ## Quality and security
 
 - `scripts/verify_site.py`: confirms videos, links, one optional donation button, the merch photo grid, responsive styles, privacy, security headers and Netlify config
