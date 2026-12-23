@@ -2,6 +2,7 @@
   "use strict";
 
   var DATA_ROOT = "/data/puzzles/";
+  var PREFS_KEY = "web-bible-puzzle-prefs:v1";
   var catalogEl = document.getElementById("puzzle-browse");
   var featuredEl = document.getElementById("featured-puzzle");
   var playEl = document.getElementById("puzzle-play");
@@ -10,12 +11,27 @@
   var clueListEl = document.getElementById("clue-list");
   var statusEl = document.getElementById("puzzle-status");
   var inputEl = document.getElementById("puzzle-input");
+  var answerEl = document.getElementById("answer-input");
+  var phoneBannerEl = document.getElementById("phone-banner");
   var state = null;
+  var prefs = loadPrefs();
 
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, function (ch) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
     });
+  }
+
+  function loadPrefs() {
+    try {
+      return JSON.parse(localStorage.getItem(PREFS_KEY) || "{}") || {};
+    } catch (err) {
+      return {};
+    }
+  }
+
+  function savePrefs() {
+    localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
   }
 
   function storageKey(puzzle) {
@@ -81,6 +97,10 @@
     return a.clue_number - b.clue_number;
   }
 
+  function orderedEntries() {
+    return state.puzzle.entries.slice().sort(verseSort);
+  }
+
   function cellKey(row, col) {
     return row + "," + col;
   }
@@ -132,15 +152,36 @@
     statusEl.textContent = message;
   }
 
-  function firstPlayable() {
-    var height = state.puzzle.grid_height;
-    var width = state.puzzle.grid_width;
-    for (var row = 0; row < height; row += 1) {
-      for (var col = 0; col < width; col += 1) {
-        if (!isBlock(row, col)) return { row: row, col: col };
+  function wordText(entry) {
+    return entryCells(entry).map(function (cell) {
+      return letterAt(cell.row, cell.col) || "";
+    }).join("");
+  }
+
+  function applyAutoCheck() {
+    if (!prefs.autoCheck || !state) {
+      if (state) state.wrong = {};
+      return;
+    }
+    state.wrong = {};
+    for (var row = 0; row < state.puzzle.grid_height; row += 1) {
+      for (var col = 0; col < state.puzzle.grid_width; col += 1) {
+        if (isBlock(row, col)) continue;
+        if (letterAt(row, col) && letterAt(row, col) !== solutionAt(row, col)) {
+          state.wrong[cellKey(row, col)] = true;
+        }
       }
     }
-    return { row: 0, col: 0 };
+  }
+
+  function selectEntry(entry, focusAnswer) {
+    if (!entry) return;
+    state.direction = entry.direction;
+    var cells = entryCells(entry);
+    var target = cells.find(function (cell) { return !letterAt(cell.row, cell.col); }) || cells[0];
+    state.selected = { row: target.row, col: target.col };
+    renderAll();
+    if (focusAnswer !== false) answerEl.focus();
   }
 
   function selectCell(row, col, toggle) {
@@ -153,9 +194,8 @@
       state.direction = matches[0] ? matches[0].direction : "across";
     }
     state.selected = { row: row, col: col };
-    renderGrid();
-    renderClues();
-    inputEl.focus();
+    renderAll();
+    answerEl.focus();
   }
 
   function moveSelection(dRow, dCol) {
@@ -181,11 +221,15 @@
     });
     for (var i = index + 1; i < cells.length; i += 1) {
       if (!letterAt(cells[i].row, cells[i].col)) {
-        selectCell(cells[i].row, cells[i].col, false);
+        state.selected = { row: cells[i].row, col: cells[i].col };
+        renderAll();
         return;
       }
     }
-    if (index + 1 < cells.length) selectCell(cells[index + 1].row, cells[index + 1].col, false);
+    if (index + 1 < cells.length) {
+      state.selected = { row: cells[index + 1].row, col: cells[index + 1].col };
+      renderAll();
+    }
   }
 
   function retreatInWord() {
@@ -193,7 +237,8 @@
     if (!entry || !state.selected) return;
     if (letterAt(state.selected.row, state.selected.col)) {
       setLetter(state.selected.row, state.selected.col, "");
-      renderGrid();
+      applyAutoCheck();
+      renderAll();
       saveProgress();
       return;
     }
@@ -203,9 +248,18 @@
     });
     if (index > 0) {
       setLetter(cells[index - 1].row, cells[index - 1].col, "");
-      selectCell(cells[index - 1].row, cells[index - 1].col, false);
+      state.selected = { row: cells[index - 1].row, col: cells[index - 1].col };
+      applyAutoCheck();
+      renderAll();
       saveProgress();
     }
+  }
+
+  function afterFill() {
+    applyAutoCheck();
+    renderAll();
+    saveProgress();
+    if (isPuzzleSolved()) finishPuzzle();
   }
 
   function typeLetter(letter) {
@@ -213,11 +267,25 @@
     var clean = String(letter || "").toUpperCase().replace(/[^A-Z]/g, "");
     if (!clean) return;
     setLetter(state.selected.row, state.selected.col, clean.charAt(0));
-    state.wrong = {};
-    renderGrid();
-    saveProgress();
-    if (isPuzzleSolved()) finishPuzzle();
-    else advanceInWord();
+    afterFill();
+    if (!state.completed) advanceInWord();
+  }
+
+  function typeAnswer(value) {
+    var entry = currentEntry();
+    if (!entry || state.completed) return;
+    var clean = String(value || "").toUpperCase().replace(/[^A-Z]/g, "").slice(0, entry.answer.length);
+    var cells = entryCells(entry);
+    cells.forEach(function (cell, index) {
+      setLetter(cell.row, cell.col, clean.charAt(index) || "");
+    });
+    var nextEmpty = cells.find(function (cell) { return !letterAt(cell.row, cell.col); }) || cells[cells.length - 1];
+    state.selected = { row: nextEmpty.row, col: nextEmpty.col };
+    afterFill();
+    if (!state.completed && clean.length === entry.answer.length && wordCorrect(entry)) {
+      setStatus(clueHeading(entry) + " matches the verse. The next clue is ready.");
+      goToClue(1);
+    }
   }
 
   function wordFilled(entry) {
@@ -244,52 +312,6 @@
       }
     });
     renderGrid();
-  }
-
-  function checkLetter() {
-    if (!state.selected) return;
-    state.checksUsed += 1;
-    var row = state.selected.row;
-    var col = state.selected.col;
-    if (!letterAt(row, col)) {
-      var entry = currentEntry();
-      var cells = entry ? entryCells(entry) : [];
-      var index = cells.findIndex(function (cell) {
-        return cell.row === row && cell.col === col;
-      });
-      if (index > 0 && letterAt(cells[index - 1].row, cells[index - 1].col)) {
-        row = cells[index - 1].row;
-        col = cells[index - 1].col;
-      }
-    }
-    if (!letterAt(row, col)) {
-      setStatus("That square is still empty.");
-    } else if (letterAt(row, col) === solutionAt(row, col)) {
-      state.wrong = {};
-      setStatus("That letter matches the World English Bible word.");
-    } else {
-      markWrong([{ row: row, col: col }]);
-      setStatus("That letter does not match. Keep going, or use Reveal Letter.");
-    }
-    saveProgress();
-  }
-
-  function checkWord() {
-    var entry = currentEntry();
-    if (!entry) return;
-    state.checksUsed += 1;
-    if (!wordFilled(entry)) {
-      setStatus("Fill every square in " + clueHeading(entry) + " before checking the word.");
-    } else if (wordCorrect(entry)) {
-      state.wrong = {};
-      setStatus(clueHeading(entry) + " matches the verse.");
-    } else {
-      markWrong(entryCells(entry));
-      setStatus(clueHeading(entry) + " does not match yet.");
-    }
-    renderClues();
-    saveProgress();
-    if (isPuzzleSolved()) finishPuzzle();
   }
 
   function checkPuzzle() {
@@ -320,13 +342,9 @@
     setLetter(state.selected.row, state.selected.col, solutionAt(state.selected.row, state.selected.col));
     state.revealed[cellKey(state.selected.row, state.selected.col)] = true;
     state.hintsUsed += 1;
-    state.wrong = {};
-    renderGrid();
-    renderClues();
-    saveProgress();
-    setStatus("Letter revealed.");
-    if (isPuzzleSolved()) finishPuzzle();
-    else advanceInWord();
+    afterFill();
+    setStatus("One letter is filled in.");
+    if (!state.completed) advanceInWord();
   }
 
   function revealWord() {
@@ -337,17 +355,13 @@
       state.revealed[cellKey(cell.row, cell.col)] = true;
     });
     state.hintsUsed += 1;
-    state.wrong = {};
-    renderGrid();
-    renderClues();
-    saveProgress();
-    setStatus(clueHeading(entry) + " revealed.");
-    if (isPuzzleSolved()) finishPuzzle();
+    afterFill();
+    setStatus(clueHeading(entry) + " is filled in.");
   }
 
   function restartPuzzle() {
     if (!state) return;
-    if (!window.confirm("Restart this puzzle and clear the letters on this device?")) return;
+    if (!window.confirm("Reset this puzzle and clear the letters on this device?")) return;
     state.letters = {};
     state.revealed = {};
     state.wrong = {};
@@ -359,8 +373,65 @@
     state.runningSince = Date.now();
     completeEl.hidden = true;
     saveProgress();
-    selectCell(firstPlayable().row, firstPlayable().col, false);
-    setStatus("Puzzle restarted. Select a square, then type the missing word.");
+    selectEntry(orderedEntries()[0], true);
+    setStatus("Puzzle reset. The first clue is ready. Type the missing word.");
+  }
+
+  function goToClue(step) {
+    var list = orderedEntries();
+    var current = currentEntry();
+    var index = list.findIndex(function (entry) { return current && entry.entry_id === current.entry_id; });
+    if (index < 0) index = 0;
+    var next = list[(index + step + list.length) % list.length];
+    selectEntry(next, true);
+  }
+
+  function videoIdFromUrl(url) {
+    if (!url) return "";
+    var match = String(url).match(/(?:youtu\.be\/|shorts\/|embed\/|v=)([A-Za-z0-9_-]{11})/);
+    return match ? match[1] : String(url).split("/").pop();
+  }
+
+  function bookPageHref(book) {
+    var slug = String(book || "").toLowerCase().replace(/ /g, "-");
+    if (slug === "psalm") slug = "psalms";
+    return "/books/" + slug + "/";
+  }
+
+  function renderActiveClue() {
+    var entry = currentEntry();
+    if (!entry) return;
+    document.getElementById("active-clue-label").textContent = clueHeading(entry);
+    document.getElementById("active-clue-ref").textContent = entry.reference;
+    document.getElementById("active-clue-text").textContent = entry.clue_text;
+    var nextValue = wordText(entry);
+    if (answerEl.value !== nextValue) {
+      var keepFocus = document.activeElement === answerEl;
+      var caret = answerEl.selectionStart;
+      answerEl.value = nextValue;
+      if (keepFocus && typeof caret === "number") {
+        var pos = Math.min(caret, nextValue.length);
+        answerEl.setSelectionRange(pos, pos);
+      }
+    }
+    answerEl.maxLength = entry.answer.length;
+  }
+
+  function renderPhoneBanner() {
+    var large = state.puzzle.grid_width >= 18 || state.puzzle.grid_height >= 18;
+    var phone = window.matchMedia("(max-width: 700px)").matches;
+    phoneBannerEl.hidden = !(large && phone);
+  }
+
+  function renderPrefs() {
+    playEl.classList.toggle("is-large-grid", !!prefs.largeGrid);
+    playEl.classList.toggle("is-focus-mode", !!prefs.largeGrid);
+    var largeBtn = document.getElementById("large-grid-toggle");
+    var autoBtn = document.getElementById("auto-check-toggle");
+    largeBtn.setAttribute("aria-pressed", prefs.largeGrid ? "true" : "false");
+    largeBtn.textContent = prefs.largeGrid ? "Large Grid On" : "Large Grid";
+    autoBtn.setAttribute("aria-pressed", prefs.autoCheck ? "true" : "false");
+    autoBtn.textContent = prefs.autoCheck ? "Auto-Check On" : "Auto-Check";
   }
 
   function renderGrid() {
@@ -373,10 +444,12 @@
         wordKeys[cellKey(cell.row, cell.col)] = true;
       });
     }
-    var fitDesktop = window.matchMedia("(min-width: 901px)").matches;
+    var large = !!prefs.largeGrid;
+    var fitDesktop = window.matchMedia("(min-width: 901px)").matches && !large;
+    var cellSize = large ? 40 : 28;
     gridEl.style.gridTemplateColumns = fitDesktop
       ? "repeat(" + width + ", minmax(0, 1fr))"
-      : "repeat(" + width + ", 28px)";
+      : "repeat(" + width + ", " + cellSize + "px)";
     gridEl.style.width = fitDesktop ? "100%" : "";
     gridEl.innerHTML = "";
     for (var row = 0; row < height; row += 1) {
@@ -421,7 +494,7 @@
 
   function renderClues() {
     var groups = {};
-    state.puzzle.entries.slice().sort(verseSort).forEach(function (entry) {
+    orderedEntries().forEach(function (entry) {
       var parsed = parseReference(entry.reference);
       var chapter = parsed.book + " " + parsed.chapter;
       (groups[chapter] || (groups[chapter] = [])).push(entry);
@@ -439,6 +512,14 @@
       }).join("");
       return '<h4 class="clue-chapter">' + escapeHtml(chapter) + "</h4>" + items;
     }).join("");
+  }
+
+  function renderAll() {
+    renderPrefs();
+    renderPhoneBanner();
+    renderGrid();
+    renderClues();
+    renderActiveClue();
   }
 
   function highlightVerse(verse, highlights) {
@@ -490,16 +571,30 @@
       }).join("");
     }).join("");
 
-    var videoUrl = state.puzzle.youtube_video_url || "https://youtu.be/P4Pv-9XiHW4";
-    var videoId = videoUrl.split("/").pop();
-    document.getElementById("complete-video-label").textContent = state.puzzle.youtube_label || "WEB Bible Out Loud reading";
-    document.getElementById("complete-video-link").href = videoUrl;
-    document.getElementById("complete-player").innerHTML =
-      '<div class="lite-yt" data-id="' + escapeHtml(videoId) + '" data-title="' + escapeHtml(state.puzzle.youtube_label || "WEB Bible Out Loud") + '">' +
-      '<img src="https://i.ytimg.com/vi/' + escapeHtml(videoId) + '/hqdefault.jpg" alt="" width="480" height="360">' +
-      '<button type="button" class="lite-play" aria-label="Play the matching reading here (loads YouTube)"><span aria-hidden="true">▶</span></button>' +
-      "</div>" +
-      '<p class="lite-note">Press play to load the video from YouTube (privacy-enhanced mode).</p>';
+    var videoUrl = state.puzzle.youtube_video_url || (state.catalogItem && state.catalogItem.youtube_video_url) || "";
+    var videoBox = document.getElementById("complete-video");
+    if (videoUrl) {
+      var videoId = videoIdFromUrl(videoUrl);
+      document.getElementById("complete-video-label").textContent = state.puzzle.youtube_label || (state.catalogItem && state.catalogItem.youtube_label) || "WEB Bible Out Loud reading";
+      document.getElementById("complete-video-link").href = videoUrl;
+      document.getElementById("complete-player").innerHTML =
+        '<div class="lite-yt" data-id="' + escapeHtml(videoId) + '" data-title="' + escapeHtml(state.puzzle.youtube_label || "WEB Bible Out Loud") + '">' +
+        '<img src="https://i.ytimg.com/vi/' + escapeHtml(videoId) + '/hqdefault.jpg" alt="" width="480" height="360">' +
+        '<button type="button" class="lite-play" aria-label="Play the matching reading here (loads YouTube)"><span aria-hidden="true">▶</span></button>' +
+        "</div>" +
+        '<p class="lite-note">Press play to load the video from YouTube (privacy-enhanced mode).</p>';
+      videoBox.hidden = false;
+    } else {
+      videoBox.hidden = true;
+    }
+
+    var book = state.puzzle.book || (state.catalogItem && state.catalogItem.book) || "";
+    var bookHref = bookPageHref(book);
+    var knownBook = bookHref === "/books/genesis/" || bookHref === "/books/psalms/";
+    var more = document.getElementById("complete-more");
+    more.innerHTML = 'Continue with more World English Bible readings on <a href="/">WEB Bible Out Loud</a>' +
+      (knownBook ? ', including <a href="' + escapeHtml(bookHref) + '">this book</a>' : "") +
+      ' and the rest of the <a href="/books/">complete books</a>.';
     completeEl.hidden = false;
   }
 
@@ -536,26 +631,26 @@
       revealed: {},
       wrong: {}
     };
-    document.getElementById("play-title").textContent = puzzle.title;
+    document.getElementById("play-kicker").textContent = catalogItem.label || catalogItem.title;
+    document.getElementById("play-title").textContent = catalogItem.label || puzzle.title;
     document.getElementById("play-teaches").textContent = puzzle.teaches || puzzle.description || "";
     document.getElementById("play-meta").textContent =
-      puzzle.scripture_references + " · " + puzzle.difficulty + " · " + puzzle.answer_count + " words";
+      puzzle.scripture_references + " · " + (catalogItem.difficulty || puzzle.difficulty) + " · " + puzzle.answer_count + " words";
     document.getElementById("clues-note").textContent =
       "Clues follow " + puzzle.scripture_references + ", in verse order. Direction names are written in full.";
     document.getElementById("complete-passage-title").textContent =
       puzzle.scripture_references + ", World English Bible";
     playEl.hidden = false;
     completeEl.hidden = !state.completed;
-    renderGrid();
-    renderClues();
-    selectCell(firstPlayable().row, firstPlayable().col, false);
+    applyAutoCheck();
+    selectEntry(orderedEntries()[0], false);
     if (state.completed) {
       renderCompletion();
-      setStatus("You already completed this puzzle on this device. Restart to play again.");
+      setStatus("You already completed this puzzle on this device. Reset to play again.");
     } else if (Object.keys(state.letters).length) {
       setStatus("Your saved progress is restored.");
     } else {
-      setStatus("Select a square, then type the missing word.");
+      setStatus("The first clue is ready. Type the missing word.");
     }
     playEl.scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -571,36 +666,27 @@
     }
   }
 
+  function displayLabel(item) {
+    return item.label || item.title;
+  }
+
   function renderCatalog(catalog) {
     var featured = catalog.puzzles.find(function (item) { return item.puzzle_id === catalog.featuredPuzzleId; }) || catalog.puzzles[0];
     featuredEl.hidden = false;
     featuredEl.innerHTML =
       '<p class="featured-kicker">Featured puzzle</p>' +
-      "<h3>" + escapeHtml(featured.title) + "</h3>" +
+      "<h3>" + escapeHtml(displayLabel(featured)) + "</h3>" +
       "<p>" + escapeHtml(featured.scripture_references) + " · " + escapeHtml(featured.book) + "</p>" +
-      '<p><button type="button" class="support-cta" data-open-puzzle="' + escapeHtml(featured.puzzle_id) + '">Play ' + escapeHtml(featured.title) + "</button></p>";
+      '<p><button type="button" class="support-cta" data-open-puzzle="' + escapeHtml(featured.puzzle_id) + '">Play ' + escapeHtml(displayLabel(featured)) + "</button></p>";
 
-    var books = [];
-    var byBook = {};
-    catalog.puzzles.forEach(function (item) {
-      if (!byBook[item.book]) {
-        byBook[item.book] = [];
-        books.push(item.book);
-      }
-      byBook[item.book].push(item);
-    });
-    catalogEl.innerHTML = books.map(function (book) {
-      return '<section class="puzzle-book"><h3>' + escapeHtml(book) + "</h3><div class=\"puzzle-card-grid\">" +
-        byBook[book].map(function (item) {
-          return '<button type="button" class="puzzle-card" data-open-puzzle="' + escapeHtml(item.puzzle_id) + '">' +
-            '<span class="puzzle-card-kicker">' + escapeHtml(item.section) + "</span>" +
-            "<strong>" + escapeHtml(item.title) + "</strong>" +
-            "<p>" + escapeHtml(item.scripture_references) + "</p>" +
-            '<span class="puzzle-progress-tag">' + escapeHtml(progressLabel(item.puzzle_id)) + "</span>" +
-            "</button>";
-        }).join("") +
-        "</div></section>";
-    }).join("");
+    catalogEl.innerHTML = '<div class="puzzle-card-grid">' + catalog.puzzles.map(function (item) {
+      return '<button type="button" class="puzzle-card" data-open-puzzle="' + escapeHtml(item.puzzle_id) + '">' +
+        '<span class="puzzle-card-kicker">' + escapeHtml(item.difficulty || item.section) + "</span>" +
+        "<strong>" + escapeHtml(displayLabel(item)) + "</strong>" +
+        "<p>" + escapeHtml(item.scripture_references) + " · " + escapeHtml(item.book) + "</p>" +
+        '<span class="puzzle-progress-tag">' + escapeHtml(progressLabel(item.puzzle_id)) + "</span>" +
+        "</button>";
+    }).join("") + "</div>";
   }
 
   function openPuzzle(catalog, puzzleId) {
@@ -625,6 +711,10 @@
 
   function onKey(event) {
     if (!state || playEl.hidden) return;
+    if (event.target === answerEl) {
+      if (event.key === "ArrowRight" || event.key === "ArrowLeft" || event.key === "ArrowDown" || event.key === "ArrowUp") return;
+      return;
+    }
     if (event.key === "ArrowRight") { event.preventDefault(); state.direction = "across"; moveSelection(0, 1); }
     else if (event.key === "ArrowLeft") { event.preventDefault(); state.direction = "across"; moveSelection(0, -1); }
     else if (event.key === "ArrowDown") { event.preventDefault(); state.direction = "down"; moveSelection(1, 0); }
@@ -647,20 +737,29 @@
     var clue = event.target.closest("[data-entry]");
     if (clue && state) {
       var entry = state.puzzle.entries.find(function (item) { return item.entry_id === clue.getAttribute("data-entry"); });
-      if (entry) {
-        state.direction = entry.direction;
-        selectCell(entry.start_row, entry.start_column, false);
-      }
+      if (entry) selectEntry(entry, true);
     }
     var action = event.target.closest("[data-action]");
     if (!action || !state) return;
     var name = action.getAttribute("data-action");
-    if (name === "check-letter") checkLetter();
-    if (name === "check-word") checkWord();
     if (name === "check-puzzle") checkPuzzle();
     if (name === "reveal-letter") revealLetter();
     if (name === "reveal-word") revealWord();
     if (name === "restart") restartPuzzle();
+    if (name === "prev-clue") goToClue(-1);
+    if (name === "next-clue") goToClue(1);
+    if (name === "toggle-auto-check") {
+      prefs.autoCheck = !prefs.autoCheck;
+      savePrefs();
+      applyAutoCheck();
+      renderAll();
+      setStatus(prefs.autoCheck ? "Auto-Check is on. Wrong letters are highlighted as you type." : "Auto-Check is off.");
+    }
+    if (name === "toggle-large-grid") {
+      prefs.largeGrid = !prefs.largeGrid;
+      savePrefs();
+      renderAll();
+    }
   });
 
   gridEl.addEventListener("click", onGridClick);
@@ -669,9 +768,12 @@
     typeLetter(inputEl.value);
     inputEl.value = "";
   });
+  answerEl.addEventListener("input", function () {
+    typeAnswer(answerEl.value);
+  });
 
   window.addEventListener("resize", function () {
-    if (state) renderGrid();
+    if (state) renderAll();
   });
 
   fetch(DATA_ROOT + "catalog.json")

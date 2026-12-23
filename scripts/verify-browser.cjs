@@ -216,7 +216,7 @@ function startStaticServer(dir) {
         await page.close();
       }
     }
-    for (const [width, height] of [[390, 844], [1366, 768]]) {
+    for (const [width, height] of [[390, 844], [768, 1024], [1366, 768]]) {
       const page = await browser.newPage({ viewport: { width, height } });
       const failures = [];
       page.on("pageerror", error => failures.push(error.message));
@@ -229,26 +229,43 @@ function startStaticServer(dir) {
       assert.ok(!(await page.title()).includes("Eden"), "Puzzles title must not use an Eden theme tag");
       await page.waitForSelector("#puzzle-grid .puzzle-cell");
       assert.equal(await page.locator("#puzzle-play").isVisible(), true, "Featured puzzle should open");
+      assert.ok((await page.locator("#how-to-play").innerText()).includes("Pick a clue or square"), "How to Play cue missing");
+      assert.equal(await page.locator(".puzzle-card").count(), 3, "Catalog should list the starter puzzles and Creation");
+      assert.ok((await page.locator(".puzzle-card").allInnerTexts()).join(" ").includes("Starter: Psalm 23"));
+      assert.ok((await page.locator(".puzzle-card").allInnerTexts()).join(" ").includes("Starter: 1 Corinthians 13"));
+      assert.ok((await page.locator("#active-clue-label").innerText()).match(/^\d+ (Across|Down)$/), "Active clue needs a full direction name");
+      assert.ok((await page.locator("#active-clue-ref").innerText()).startsWith("Genesis "), "Active clue needs the full book name");
       assert.equal(await page.locator(".clue-chapter").allInnerTexts().then(t => t.join("|")), "Genesis 1|Genesis 2");
       const firstClue = await page.locator(".clue-item").first().innerText();
       assert.ok(/^\d+ (Across|Down)/.test(firstClue), "Clues must use full direction names");
       assert.ok(firstClue.includes("Genesis "), "Clues must use the full book name");
       assert.ok(!/\bGen\b/.test(firstClue) && !/\b\d+[AD]\b/.test(firstClue), "Clues must not use abbreviations");
       assert.equal(await page.locator(".clue-item").count(), 34);
-      const firstOpen = page.locator("#puzzle-grid .puzzle-cell:not(.is-block)").first();
-      await firstOpen.click();
-      await page.keyboard.type("A");
-      await page.locator("[data-action='check-letter']").click();
-      assert.ok((await page.locator("#puzzle-status").innerText()).length > 0);
+      if (width <= 700) {
+        assert.equal(await page.locator("#phone-banner").isVisible(), true, "Large Creation grid should show the phone banner");
+      }
+      await page.locator("#answer-input").fill("BEGINNING");
+      await page.locator("[data-action='reveal-letter']").click();
+      await page.locator("[data-action='toggle-auto-check']").click();
+      assert.equal(await page.locator("#auto-check-toggle").getAttribute("aria-pressed"), "true");
       page.once("dialog", dialog => dialog.accept());
       await page.locator("[data-action='restart']").click();
-      assert.ok((await page.locator("#puzzle-status").innerText()).includes("restarted"));
+      assert.ok((await page.locator("#puzzle-status").innerText()).toLowerCase().includes("reset"));
+      await page.locator("[data-open-puzzle='poc-psalm-23-v1']").first().click();
+      await page.waitForFunction(() => document.querySelectorAll(".clue-item").length === 6);
+      assert.equal(await page.locator(".clue-chapter").innerText(), "Psalm 23");
+      assert.ok((await page.locator("#active-clue-ref").innerText()).startsWith("Psalm 23:"));
+      await page.locator("[data-open-puzzle='poc-1-corinthians-13-v1']").first().click();
+      await page.waitForFunction(() => document.querySelectorAll(".clue-item").length === 12);
+      assert.equal(await page.locator(".clue-chapter").innerText(), "1 Corinthians 13");
+      await page.locator("[data-open-puzzle='genesis-1-2-v3r2']").first().click();
+      await page.waitForFunction(() => document.querySelectorAll(".clue-item").length === 34);
       assert.ok((await page.locator("a[href='" + SUPPORT_URL + "']").count()) >= 1, "Puzzles page needs Buy Me a Coffee");
       assert.ok((await page.locator("a[href='/merch/']").count()) >= 1, "Puzzles page needs the Merch link");
       assert.ok((await page.locator("a[href='https://www.youtube.com/@WEBBibleOutLoud?sub_confirmation=1']").count()) >= 1);
       assert.equal(await page.locator("a[href='https://youtu.be/P4Pv-9XiHW4']").count(), 1);
       assert.ok(!(await page.content()).includes("cc_load_policy=1"));
-      await page.locator("#puzzle-grid").scrollIntoViewIfNeeded();
+      await page.locator("#active-clue-box").scrollIntoViewIfNeeded();
       await page.addScriptTag({path:axeScript});
       const audit = await page.evaluate(async () => window.axe.run(document, {runOnly:{type:"tag",values:["wcag2a","wcag2aa","wcag21a","wcag21aa","wcag22aa"]}}));
       assert.deepEqual(audit.violations.map(v=>v.id), [], "Accessibility violations on puzzles " + width + "x" + height);

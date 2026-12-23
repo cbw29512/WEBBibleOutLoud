@@ -69,7 +69,7 @@ The images are committed to the repository so the Netlify build stays offline an
 
 ## Learn the Bible Through Puzzles
 
-The free crossword section lives at `/puzzles/`. Source files are in `data/puzzles/`: `catalog.json` plus each QC-passed puzzle JSON and matching answer key. To add another puzzle, drop those two JSON files into `data/puzzles/`, add one catalog entry, then run `node scripts/render-videos.cjs`. The renderer copies the JSON into `site/data/puzzles/` for the published page. Clues and the completion passage must stay word for word with the World English Bible files.
+The free crossword section lives at `/puzzles/`. Source files are in `data/puzzles/`: `catalog.json` plus each QC-passed puzzle JSON and matching answer key. The catalog currently lists Starter: Psalm 23, Starter: 1 Corinthians 13, and Full Section: Creation — Genesis 1–2. To add another puzzle, drop the puzzle JSON and answer key into `data/puzzles/` (include the full passage on the answer key), add one catalog entry, then run `node scripts/render-videos.cjs`. The renderer copies the JSON into `site/data/puzzles/` for the published page. Clues stay in verse order, with full book names and full direction names, and must stay word for word with the World English Bible files.
 
 ## Quality and security
 

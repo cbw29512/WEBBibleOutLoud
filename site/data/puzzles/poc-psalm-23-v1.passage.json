@@ -1,0 +1,80 @@
+{
+  "translation": "World English Bible",
+  "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+  "book": "Psalms",
+  "book_code": "PSA",
+  "chapter": 23,
+  "verse_start": 1,
+  "verse_end": 6,
+  "scripture_references": "Psalm 23:1–6",
+  "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+  "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+  "verses": [
+    {
+      "verse_id": "PSA.23.1",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 23,
+      "verse_number": 1,
+      "exact_text": "A Psalm by David. The LORD is my shepherd; I shall lack nothing.",
+      "source_reference": "PSA 23:1"
+    },
+    {
+      "verse_id": "PSA.23.2",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 23,
+      "verse_number": 2,
+      "exact_text": "He makes me lie down in green pastures. He leads me beside still waters.",
+      "source_reference": "PSA 23:2"
+    },
+    {
+      "verse_id": "PSA.23.3",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 23,
+      "verse_number": 3,
+      "exact_text": "He restores my soul. He guides me in the paths of righteousness for his name’s sake.",
+      "source_reference": "PSA 23:3"
+    },
+    {
+      "verse_id": "PSA.23.4",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 23,
+      "verse_number": 4,
+      "exact_text": "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me. Your rod and your staff, they comfort me.",
+      "source_reference": "PSA 23:4"
+    },
+    {
+      "verse_id": "PSA.23.5",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 23,
+      "verse_number": 5,
+      "exact_text": "You prepare a table before me in the presence of my enemies. You anoint my head with oil. My cup runs over.",
+      "source_reference": "PSA 23:5"
+    },
+    {
+      "verse_id": "PSA.23.6",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 23,
+      "verse_number": 6,
+      "exact_text": "Surely goodness and loving kindness shall follow me all the days of my life, and I will dwell in the LORD’s house forever.",
+      "source_reference": "PSA 23:6"
+    }
+  ]
+}

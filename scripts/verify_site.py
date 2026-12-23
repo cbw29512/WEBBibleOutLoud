@@ -278,6 +278,13 @@ if puzzles_page.exists():
     verify((SITE / "data/puzzles/catalog.json").exists(), "published puzzle catalog missing")
     verify((SITE / "data/puzzles/genesis-1-2-v3r2.puzzle.json").exists(), "published Genesis puzzle missing")
     verify((SITE / "data/puzzles/genesis-1-2-v3r2.answer-key.json").exists(), "published Genesis answer key missing")
+    verify((SITE / "data/puzzles/poc-psalm-23-v1.puzzle.json").exists(), "published Psalm 23 puzzle missing")
+    verify((SITE / "data/puzzles/poc-psalm-23-v1.answer-key.json").exists(), "published Psalm 23 answer key missing")
+    verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.puzzle.json").exists(), "published 1 Corinthians 13 puzzle missing")
+    verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.answer-key.json").exists(), "published 1 Corinthians 13 answer key missing")
+    verify("How to Play" in puzzles_html or "how-to-play" in puzzles_html, "puzzles page needs the How to Play cue")
+    verify("Type the Answer" in puzzles_html, "puzzles page needs the Type the Answer box")
+    verify("Hint (1 Letter)" in puzzles_html and "Auto-Check" in puzzles_html, "puzzles page needs plain-English hint and Auto-Check controls")
     puzzle_page = Page()
     puzzle_page.feed(puzzles_html)
     for link in puzzle_page.links:

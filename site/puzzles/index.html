@@ -8,14 +8,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10191d">
   <title>Learn the Bible Through Puzzles | WEB Bible Out Loud</title>
-  <meta name="description" content="Learn the Bible through free World English Bible crossword puzzles. Start with Creation: Genesis 1–2. Every clue is the scripture, word for word.">
+  <meta name="description" content="Learn the Bible through free World English Bible crossword puzzles. Start with Psalm 23, 1 Corinthians 13, or Creation: Genesis 1–2. Every clue is the scripture, word for word.">
   <link rel="canonical" href="https://webbibleoutloud.com/puzzles/">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../puzzles.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Learn the Bible Through Puzzles | WEB Bible Out Loud">
-  <meta property="og:description" content="Learn the Bible through free World English Bible crossword puzzles. Start with Creation: Genesis 1–2. Every clue is the scripture, word for word.">
+  <meta property="og:description" content="Learn the Bible through free World English Bible crossword puzzles. Start with Psalm 23, 1 Corinthians 13, or Creation: Genesis 1–2. Every clue is the scripture, word for word.">
   <meta property="og:url" content="https://webbibleoutloud.com/puzzles/">
   <meta property="og:site_name" content="WEB Bible Out Loud">
   <meta property="og:image" content="https://i.ytimg.com/vi/P4Pv-9XiHW4/hqdefault.jpg">
@@ -60,7 +60,7 @@
         <div>
           <p class="section-kicker">Browse by book and section</p>
           <h2 id="catalog-title">Choose a puzzle</h2>
-          <p class="section-desc">New quality-checked puzzles can join this list as they are ready. Start with the featured Creation puzzle.</p>
+          <p class="section-desc">Start with a smaller starter puzzle, or open the full Creation section. New quality-checked puzzles can join this list as they are ready.</p>
         </div>
       </div>
       <div id="featured-puzzle" class="featured-puzzle" hidden></div>
@@ -75,20 +75,41 @@
         <p class="puzzle-meta" id="play-meta"></p>
       </div>
 
-      <div class="puzzle-status" id="puzzle-status" role="status" aria-live="polite">Select a square, then type the missing word.</div>
+      <p class="how-to-play" id="how-to-play">1. Pick a clue or square. 2. Type the missing word. 3. Stuck? Tap Hint.</p>
+      <div class="phone-banner" id="phone-banner" hidden>
+        <p>This large crossword is easier on a tablet or computer. Try a smaller starter puzzle, play on a bigger screen, or print the free sample when it is ready.</p>
+        <p><button type="button" class="support-cta" data-open-puzzle="poc-psalm-23-v1">Play Starter: Psalm 23</button></p>
+      </div>
+      <div class="puzzle-status" id="puzzle-status" role="status" aria-live="polite">The first clue is ready. Type the missing word.</div>
+
+      <div class="active-clue-box" id="active-clue-box">
+        <div class="active-clue-nav">
+          <button type="button" data-action="prev-clue">Previous Clue</button>
+          <button type="button" data-action="next-clue">Next Clue</button>
+        </div>
+        <p class="active-clue-label" id="active-clue-label">1 Across</p>
+        <p class="active-clue-ref" id="active-clue-ref">Genesis 1:1</p>
+        <p class="active-clue-text" id="active-clue-text"></p>
+        <label class="answer-label" for="answer-input">Type the Answer</label>
+        <input id="answer-input" class="answer-input" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Type the missing word for the active clue">
+      </div>
 
       <div class="puzzle-layout">
         <div class="puzzle-board-wrap">
+          <div class="grid-toolbar">
+            <button type="button" data-action="toggle-large-grid" id="large-grid-toggle" aria-pressed="false">Large Grid</button>
+          </div>
           <div id="puzzle-grid" class="puzzle-grid" role="grid" aria-label="Crossword grid" tabindex="0"></div>
-          <label class="puzzle-type-label" for="puzzle-input">Type letters for the selected square</label>
-          <input id="puzzle-input" class="puzzle-input" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="1" aria-label="Type a letter for the selected crossword square">
+          <label class="puzzle-type-label visually-hidden" for="puzzle-input">Type letters for the selected square</label>
+          <input id="puzzle-input" class="puzzle-input visually-hidden" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="1" aria-label="Type a letter for the selected crossword square">
           <div class="puzzle-controls" role="toolbar" aria-label="Puzzle controls">
-            <button type="button" data-action="check-letter">Check Letter</button>
-            <button type="button" data-action="check-word">Check Word</button>
-            <button type="button" data-action="check-puzzle">Check Puzzle</button>
-            <button type="button" data-action="reveal-letter">Reveal Letter</button>
+            <button type="button" data-action="reveal-letter">Hint (1 Letter)</button>
             <button type="button" data-action="reveal-word">Reveal Word</button>
-            <button type="button" data-action="restart">Restart</button>
+            <button type="button" data-action="toggle-auto-check" id="auto-check-toggle" aria-pressed="false">Auto-Check</button>
+          </div>
+          <div class="puzzle-controls puzzle-controls-secondary" role="toolbar" aria-label="More puzzle controls">
+            <button type="button" data-action="check-puzzle">Check Puzzle</button>
+            <button type="button" data-action="restart">Reset</button>
           </div>
         </div>
 
@@ -107,13 +128,13 @@
       <h3 id="complete-passage-title">Genesis 1:1–2:25, World English Bible</h3>
       <p class="section-desc">The full passage is shown word for word. Words used in the puzzle are highlighted.</p>
       <div id="complete-passage" class="complete-passage"></div>
-      <div class="complete-video">
+      <div class="complete-video" id="complete-video">
         <h3>Hear this reading</h3>
         <p id="complete-video-label"></p>
         <div id="complete-player"></div>
         <p><a id="complete-video-link" href="https://youtu.be/P4Pv-9XiHW4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
       </div>
-      <p class="complete-more">Continue with more World English Bible readings on <a href="/">WEB Bible Out Loud</a>, including <a href="/books/genesis/">the Book of Genesis</a> and the rest of the <a href="/books/">complete books</a>.</p>
+      <p class="complete-more" id="complete-more">Continue with more World English Bible readings on <a href="/">WEB Bible Out Loud</a> and the <a href="/books/">complete books</a>.</p>
     </section>
 
     <section class="puzzle-support" aria-labelledby="packs-title">
