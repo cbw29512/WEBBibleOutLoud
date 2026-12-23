@@ -228,8 +228,17 @@ function startStaticServer(dir) {
       assert.equal(await page.locator("h1").innerText(), "Learn the Bible Through Puzzles");
       assert.ok(!(await page.title()).includes("Eden"), "Puzzles title must not use an Eden theme tag");
       await page.waitForSelector("#puzzle-grid .puzzle-cell");
+      assert.equal(await page.evaluate(() => window.scrollY), 0, "Puzzles page should stay at the top on first load");
       assert.equal(await page.locator("#puzzle-play").isVisible(), true, "Featured puzzle should open");
+      const gridBox = await page.locator("#puzzle-grid").boundingBox();
+      assert.ok(gridBox && gridBox.y < height && gridBox.y + Math.min(gridBox.height, 80) > 0, "Crossword grid should be visible at the top of " + width + "x" + height);
+      const howToBox = await page.locator("#how-to-play").boundingBox();
+      assert.ok(howToBox && gridBox && howToBox.y > gridBox.y, "How to Play should sit below the crossword");
       assert.ok((await page.locator("#how-to-play").innerText()).includes("Pick a clue or square"), "How to Play cue missing");
+      assert.equal(await page.locator("#puzzle-switcher [data-open-puzzle]").count(), 3, "Switcher should list Creation and the two starter puzzles");
+      assert.ok((await page.locator("#puzzle-switcher").innerText()).includes("Creation"));
+      assert.ok((await page.locator("#puzzle-switcher").innerText()).includes("Psalm 23"));
+      assert.ok((await page.locator("#puzzle-switcher").innerText()).includes("1 Corinthians 13"));
       assert.equal(await page.locator(".puzzle-card").count(), 3, "Catalog should list the starter puzzles and Creation");
       assert.ok((await page.locator(".puzzle-card").allInnerTexts()).join(" ").includes("Starter: Psalm 23"));
       assert.ok((await page.locator(".puzzle-card").allInnerTexts()).join(" ").includes("Starter: 1 Corinthians 13"));
