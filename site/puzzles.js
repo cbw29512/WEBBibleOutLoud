@@ -31,7 +31,9 @@
   }
 
   function savePrefs() {
-    localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
+    try {
+      localStorage.setItem(PREFS_KEY, JSON.stringify(prefs));
+    } catch (_) {}
   }
 
   function storageKey(puzzle) {
@@ -59,7 +61,9 @@
       completed_at: state.completedAt || null,
       checks_used: state.checksUsed
     };
-    localStorage.setItem(storageKey(state.puzzle), JSON.stringify(payload));
+    try {
+      localStorage.setItem(storageKey(state.puzzle), JSON.stringify(payload));
+    } catch (_) {}
   }
 
   function elapsedSeconds() {
@@ -629,7 +633,7 @@
     completeEl.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
-  function startPuzzle(puzzle, key, catalogItem) {
+  function startPuzzle(puzzle, key, catalogItem, scrollToPlay) {
     var saved = loadProgress(puzzle) || {};
     state = {
       puzzle: puzzle,
@@ -668,7 +672,7 @@
     } else {
       setStatus("The first clue is ready. Type the missing word.");
     }
-    playEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (scrollToPlay) playEl.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   function progressLabel(puzzleId) {
@@ -705,14 +709,14 @@
     }).join("") + "</div>";
   }
 
-  function openPuzzle(catalog, puzzleId) {
+  function openPuzzle(catalog, puzzleId, scrollToPlay) {
     var item = catalog.puzzles.find(function (entry) { return entry.puzzle_id === puzzleId; });
     if (!item) return;
     Promise.all([
       fetch(DATA_ROOT + item.puzzleFile).then(function (res) { if (!res.ok) throw new Error("puzzle"); return res.json(); }),
       fetch(DATA_ROOT + item.answerKeyFile).then(function (res) { if (!res.ok) throw new Error("key"); return res.json(); })
     ]).then(function (pair) {
-      startPuzzle(pair[0], pair[1], item);
+      startPuzzle(pair[0], pair[1], item, !!scrollToPlay);
     }).catch(function () {
       setStatus("This puzzle could not be loaded.");
       playEl.hidden = false;
@@ -749,7 +753,7 @@
 
   document.addEventListener("click", function (event) {
     var open = event.target.closest("[data-open-puzzle]");
-    if (open && window.__puzzleCatalog) openPuzzle(window.__puzzleCatalog, open.getAttribute("data-open-puzzle"));
+    if (open && window.__puzzleCatalog) openPuzzle(window.__puzzleCatalog, open.getAttribute("data-open-puzzle"), true);
     var clue = event.target.closest("[data-entry]");
     if (clue && state) {
       var entry = state.puzzle.entries.find(function (item) { return item.entry_id === clue.getAttribute("data-entry"); });
