@@ -1,0 +1,124 @@
+{
+  "translation": "World English Bible",
+  "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+  "book": "Philippians",
+  "book_code": "PHI",
+  "chapter": 4,
+  "verse_start": 4,
+  "verse_end": 13,
+  "scripture_references": "Philippians 4:4–13",
+  "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+  "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+  "verses": [
+    {
+      "verse_id": "PHI.4.4",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 4,
+      "exact_text": "Rejoice in the Lord always! Again I will say, “Rejoice!”",
+      "source_reference": "PHI 4:4"
+    },
+    {
+      "verse_id": "PHI.4.5",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 5,
+      "exact_text": "Let your gentleness be known to all men. The Lord is at hand.",
+      "source_reference": "PHI 4:5"
+    },
+    {
+      "verse_id": "PHI.4.6",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 6,
+      "exact_text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+      "source_reference": "PHI 4:6"
+    },
+    {
+      "verse_id": "PHI.4.7",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 7,
+      "exact_text": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+      "source_reference": "PHI 4:7"
+    },
+    {
+      "verse_id": "PHI.4.8",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 8,
+      "exact_text": "Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report: if there is any virtue and if there is anything worthy of praise, think about these things.",
+      "source_reference": "PHI 4:8"
+    },
+    {
+      "verse_id": "PHI.4.9",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 9,
+      "exact_text": "Do the things which you learned, received, heard, and saw in me, and the God of peace will be with you.",
+      "source_reference": "PHI 4:9"
+    },
+    {
+      "verse_id": "PHI.4.10",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 10,
+      "exact_text": "But I rejoice in the Lord greatly that now at length you have revived your thought for me; in which you did indeed take thought, but you lacked opportunity.",
+      "source_reference": "PHI 4:10"
+    },
+    {
+      "verse_id": "PHI.4.11",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 11,
+      "exact_text": "Not that I speak because of lack, for I have learned in whatever state I am, to be content in it.",
+      "source_reference": "PHI 4:11"
+    },
+    {
+      "verse_id": "PHI.4.12",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 12,
+      "exact_text": "I know how to be humbled, and I also know how to abound. In any and all circumstances I have learned the secret both to be filled and to be hungry, both to abound and to be in need.",
+      "source_reference": "PHI 4:12"
+    },
+    {
+      "verse_id": "PHI.4.13",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Philippians",
+      "book_code": "PHI",
+      "chapter": 4,
+      "verse_number": 13,
+      "exact_text": "I can do all things through Christ who strengthens me.",
+      "source_reference": "PHI 4:13"
+    }
+  ]
+}

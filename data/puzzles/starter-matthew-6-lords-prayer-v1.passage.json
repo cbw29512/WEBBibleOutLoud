@@ -1,0 +1,135 @@
+{
+  "translation": "World English Bible",
+  "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+  "book": "Matthew",
+  "book_code": "MAT",
+  "chapter": 6,
+  "verse_start": 5,
+  "verse_end": 15,
+  "scripture_references": "Matthew 6:5–15",
+  "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+  "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+  "verses": [
+    {
+      "verse_id": "MAT.6.5",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 5,
+      "exact_text": "“When you pray, you shall not be as the hypocrites, for they love to stand and pray in the synagogues and in the corners of the streets, that they may be seen by men. Most certainly, I tell you, they have received their reward.",
+      "source_reference": "MAT 6:5"
+    },
+    {
+      "verse_id": "MAT.6.6",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 6,
+      "exact_text": "But you, when you pray, enter into your inner room, and having shut your door, pray to your Father who is in secret; and your Father who sees in secret will reward you openly.",
+      "source_reference": "MAT 6:6"
+    },
+    {
+      "verse_id": "MAT.6.7",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 7,
+      "exact_text": "In praying, don’t use vain repetitions as the Gentiles do; for they think that they will be heard for their much speaking.",
+      "source_reference": "MAT 6:7"
+    },
+    {
+      "verse_id": "MAT.6.8",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 8,
+      "exact_text": "Therefore don’t be like them, for your Father knows what things you need before you ask him.",
+      "source_reference": "MAT 6:8"
+    },
+    {
+      "verse_id": "MAT.6.9",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 9,
+      "exact_text": "Pray like this: “‘Our Father in heaven, may your name be kept holy.",
+      "source_reference": "MAT 6:9"
+    },
+    {
+      "verse_id": "MAT.6.10",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 10,
+      "exact_text": "Let your Kingdom come. Let your will be done on earth as it is in heaven.",
+      "source_reference": "MAT 6:10"
+    },
+    {
+      "verse_id": "MAT.6.11",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 11,
+      "exact_text": "Give us today our daily bread.",
+      "source_reference": "MAT 6:11"
+    },
+    {
+      "verse_id": "MAT.6.12",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 12,
+      "exact_text": "Forgive us our debts, as we also forgive our debtors.",
+      "source_reference": "MAT 6:12"
+    },
+    {
+      "verse_id": "MAT.6.13",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 13,
+      "exact_text": "Bring us not into temptation, but deliver us from the evil one. For yours is the Kingdom, the power, and the glory forever. Amen.’",
+      "source_reference": "MAT 6:13"
+    },
+    {
+      "verse_id": "MAT.6.14",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 14,
+      "exact_text": "“For if you forgive men their trespasses, your heavenly Father will also forgive you.",
+      "source_reference": "MAT 6:14"
+    },
+    {
+      "verse_id": "MAT.6.15",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Matthew",
+      "book_code": "MAT",
+      "chapter": 6,
+      "verse_number": 15,
+      "exact_text": "But if you don’t forgive men their trespasses, neither will your Father forgive your trespasses.",
+      "source_reference": "MAT 6:15"
+    }
+  ]
+}

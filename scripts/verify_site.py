@@ -282,6 +282,17 @@ if puzzles_page.exists():
     verify((SITE / "data/puzzles/poc-psalm-23-v1.answer-key.json").exists(), "published Psalm 23 answer key missing")
     verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.puzzle.json").exists(), "published 1 Corinthians 13 puzzle missing")
     verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.answer-key.json").exists(), "published 1 Corinthians 13 answer key missing")
+    puzzle_catalog = json.loads((SITE / "data/puzzles/catalog.json").read_text(encoding="utf-8"))
+    verify(len(puzzle_catalog.get("puzzles", [])) == 16, "published puzzle catalog should list 16 playable puzzles")
+    for puzzle_id in [
+        "starter-psalm-1-v1", "starter-psalm-91-v1", "starter-psalm-100-v1", "starter-psalm-121-v1",
+        "starter-proverbs-3-1-12-v1", "starter-matthew-6-lords-prayer-v1", "starter-romans-8-v1",
+        "starter-philippians-4-4-13-v1", "section-genesis-3-v1", "section-genesis-6-8-v1",
+        "section-exodus-20-v1", "section-matthew-5-v1", "section-john-3-v1",
+    ]:
+        verify((SITE / "data/puzzles" / (puzzle_id + ".puzzle.json")).exists(), "published puzzle missing: " + puzzle_id)
+        verify((SITE / "data/puzzles" / (puzzle_id + ".answer-key.json")).exists(), "published answer key missing: " + puzzle_id)
+    verify('id="puzzle-select"' in puzzles_html, "puzzles page needs the compact puzzle dropdown")
     verify("How to Play" in puzzles_html or "how-to-play" in puzzles_html, "puzzles page needs the How to Play cue")
     verify('id="puzzle-switcher"' in puzzles_html, "puzzles page needs the compact puzzle switcher")
     verify(puzzles_html.find('id="puzzle-switcher"') < puzzles_html.find('id="active-clue-box"') < puzzles_html.find('id="puzzle-grid"') < puzzles_html.find('id="how-to-play"'),

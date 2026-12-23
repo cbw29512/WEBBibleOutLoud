@@ -1,0 +1,80 @@
+{
+  "translation": "World English Bible",
+  "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+  "book": "Psalms",
+  "book_code": "PSA",
+  "chapter": 1,
+  "verse_start": 1,
+  "verse_end": 6,
+  "scripture_references": "Psalm 1:1–6",
+  "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+  "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+  "verses": [
+    {
+      "verse_id": "PSA.1.1",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 1,
+      "verse_number": 1,
+      "exact_text": "Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers;",
+      "source_reference": "PSA 1:1"
+    },
+    {
+      "verse_id": "PSA.1.2",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 1,
+      "verse_number": 2,
+      "exact_text": "but his delight is in the LORD’s law. On his law he meditates day and night.",
+      "source_reference": "PSA 1:2"
+    },
+    {
+      "verse_id": "PSA.1.3",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 1,
+      "verse_number": 3,
+      "exact_text": "He will be like a tree planted by the streams of water, that produces its fruit in its season, whose leaf also does not wither. Whatever he does shall prosper.",
+      "source_reference": "PSA 1:3"
+    },
+    {
+      "verse_id": "PSA.1.4",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 1,
+      "verse_number": 4,
+      "exact_text": "The wicked are not so, but are like the chaff which the wind drives away.",
+      "source_reference": "PSA 1:4"
+    },
+    {
+      "verse_id": "PSA.1.5",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 1,
+      "verse_number": 5,
+      "exact_text": "Therefore the wicked shall not stand in the judgment, nor sinners in the congregation of the righteous.",
+      "source_reference": "PSA 1:5"
+    },
+    {
+      "verse_id": "PSA.1.6",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Psalms",
+      "book_code": "PSA",
+      "chapter": 1,
+      "verse_number": 6,
+      "exact_text": "For the LORD knows the way of the righteous, but the way of the wicked shall perish.",
+      "source_reference": "PSA 1:6"
+    }
+  ]
+}

@@ -8,14 +8,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10191d">
   <title>Learn the Bible Through Puzzles | WEB Bible Out Loud</title>
-  <meta name="description" content="Learn the Bible through free World English Bible crossword puzzles. Start with Psalm 23, 1 Corinthians 13, or Creation: Genesis 1–2. Every clue is the scripture, word for word.">
+  <meta name="description" content="Learn the Bible through 16 free World English Bible crossword puzzles. Start with a phone-friendly starter, or open a full Bible section. Every clue is the scripture, word for word.">
   <link rel="canonical" href="https://webbibleoutloud.com/puzzles/">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../puzzles.css">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Learn the Bible Through Puzzles | WEB Bible Out Loud">
-  <meta property="og:description" content="Learn the Bible through free World English Bible crossword puzzles. Start with Psalm 23, 1 Corinthians 13, or Creation: Genesis 1–2. Every clue is the scripture, word for word.">
+  <meta property="og:description" content="Learn the Bible through 16 free World English Bible crossword puzzles. Start with a phone-friendly starter, or open a full Bible section. Every clue is the scripture, word for word.">
   <meta property="og:url" content="https://webbibleoutloud.com/puzzles/">
   <meta property="og:site_name" content="WEB Bible Out Loud">
   <meta property="og:image" content="https://i.ytimg.com/vi/P4Pv-9XiHW4/hqdefault.jpg">
@@ -55,7 +55,12 @@
       <p class="puzzles-lead">Free World English Bible crosswords.</p>
     </div>
 
-    <div id="puzzle-switcher" class="puzzle-switcher" role="tablist" aria-label="Choose a puzzle"></div>
+    <div id="puzzle-switcher" class="puzzle-switcher" role="group" aria-label="Choose a puzzle">
+      <button type="button" id="puzzle-prev" data-action="prev-puzzle">Previous</button>
+      <label class="puzzle-switcher-label" for="puzzle-select">Puzzle</label>
+      <select id="puzzle-select" aria-label="Choose a puzzle"></select>
+      <button type="button" id="puzzle-next" data-action="next-puzzle">Next</button>
+    </div>
 
     <section id="puzzle-play" class="puzzle-play" aria-labelledby="play-title" hidden>
       <h2 id="play-title" class="visually-hidden">Creation: Genesis 1–2</h2>
@@ -135,7 +140,7 @@
         <div>
           <p class="section-kicker">Browse by book and section</p>
           <h2 id="catalog-title">Choose a puzzle</h2>
-          <p class="section-desc">Start with a smaller starter puzzle, or open the full Creation section. Each crossword teaches a coherent passage. Every answer is a missing word from the World English Bible, and every clue keeps the verse wording unchanged. No account is required.</p>
+          <p class="section-desc">Start with a phone-friendly starter, or open a full Bible section. Each crossword teaches a coherent passage. Every answer is a missing word from the World English Bible, and every clue keeps the verse wording unchanged. No account is required.</p>
         </div>
       </div>
       <div id="featured-puzzle" class="featured-puzzle" hidden></div>

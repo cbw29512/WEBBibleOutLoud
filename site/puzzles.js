@@ -6,6 +6,7 @@
   var catalogEl = document.getElementById("puzzle-browse");
   var featuredEl = document.getElementById("featured-puzzle");
   var switcherEl = document.getElementById("puzzle-switcher");
+  var selectEl = document.getElementById("puzzle-select");
   var playEl = document.getElementById("puzzle-play");
   var completeEl = document.getElementById("puzzle-complete");
   var gridEl = document.getElementById("puzzle-grid");
@@ -545,7 +546,9 @@
 
   function highlightVerse(verse, highlights) {
     var text = verse.exact_text;
-    var marks = highlights.slice().sort(function (a, b) { return a.char_start - b.char_start; });
+    var marks = highlights.filter(function (mark) {
+      return mark && typeof mark.char_start === "number" && typeof mark.char_end === "number";
+    }).sort(function (a, b) { return a.char_start - b.char_start; });
     var html = "";
     var cursor = 0;
     marks.forEach(function (mark) {
@@ -578,7 +581,7 @@
     var highlightsByVerse = {};
     state.key.entries.forEach(function (entry) {
       var list = highlightsByVerse[entry.verse_id] || (highlightsByVerse[entry.verse_id] = []);
-      list.push(entry.highlight);
+      if (entry.highlight) list.push(entry.highlight);
     });
     var chapters = {};
     state.key.passage.verses.forEach(function (verse) {
@@ -656,7 +659,7 @@
     document.getElementById("play-title").textContent = catalogItem.label || puzzle.title;
     document.getElementById("play-teaches").textContent = puzzle.teaches || puzzle.description || "";
     document.getElementById("play-meta").textContent =
-      puzzle.scripture_references + " · " + (catalogItem.difficulty || puzzle.difficulty) + " · " + puzzle.answer_count + " words";
+      puzzle.scripture_references + " · " + (catalogItem.difficulty || puzzle.difficulty) + " · " + (puzzle.answer_count || puzzle.entries.length) + " words";
     document.getElementById("clues-note").textContent =
       "Clues follow " + puzzle.scripture_references + ", in verse order. Direction names are written in full.";
     document.getElementById("complete-passage-title").textContent =
@@ -699,25 +702,27 @@
     return item.title || displayLabel(item);
   }
 
-  function switcherOrder(catalog) {
-    var preferred = ["genesis-1-2-v3r2", "poc-psalm-23-v1", "poc-1-corinthians-13-v1"];
-    return catalog.puzzles.slice().sort(function (a, b) {
-      var left = preferred.indexOf(a.puzzle_id);
-      var right = preferred.indexOf(b.puzzle_id);
-      if (left < 0) left = preferred.length;
-      if (right < 0) right = preferred.length;
-      return left - right;
+  function groupedPuzzles(catalog) {
+    var starters = [];
+    var sections = [];
+    catalog.puzzles.forEach(function (item) {
+      if (item.kind === "section") sections.push(item);
+      else starters.push(item);
     });
+    return { starters: starters, sections: sections };
+  }
+
+  function catalogCard(item) {
+    return '<button type="button" class="puzzle-card" data-open-puzzle="' + escapeHtml(item.puzzle_id) + '">' +
+      '<span class="puzzle-card-kicker">' + escapeHtml(item.difficulty || item.section) + "</span>" +
+      "<strong>" + escapeHtml(displayLabel(item)) + "</strong>" +
+      "<p>" + escapeHtml(item.scripture_references) + " · " + escapeHtml(item.book) + "</p>" +
+      '<span class="puzzle-progress-tag">' + escapeHtml(progressLabel(item.puzzle_id)) + "</span>" +
+      "</button>";
   }
 
   function markCurrentPuzzle(puzzleId) {
-    if (switcherEl) {
-      switcherEl.querySelectorAll("[data-open-puzzle]").forEach(function (button) {
-        var current = button.getAttribute("data-open-puzzle") === puzzleId;
-        button.setAttribute("aria-selected", current ? "true" : "false");
-        button.tabIndex = current ? 0 : -1;
-      });
-    }
+    if (selectEl && selectEl.value !== puzzleId) selectEl.value = puzzleId;
     if (catalogEl) {
       catalogEl.querySelectorAll(".puzzle-card").forEach(function (card) {
         if (card.getAttribute("data-open-puzzle") === puzzleId) card.setAttribute("aria-current", "true");
@@ -728,21 +733,32 @@
 
   function renderCatalog(catalog) {
     if (featuredEl) featuredEl.hidden = true;
-    if (switcherEl) {
-      switcherEl.innerHTML = switcherOrder(catalog).map(function (item) {
-        return '<button type="button" role="tab" data-open-puzzle="' + escapeHtml(item.puzzle_id) + '" aria-selected="false" aria-controls="puzzle-play">' +
-          escapeHtml(switcherLabel(item)) + "</button>";
-      }).join("");
+    var groups = groupedPuzzles(catalog);
+    if (selectEl) {
+      selectEl.innerHTML =
+        '<optgroup label="Quick Starters (Phone Friendly)">' + groups.starters.map(function (item) {
+          return '<option value="' + escapeHtml(item.puzzle_id) + '">' + escapeHtml(switcherLabel(item)) + "</option>";
+        }).join("") + "</optgroup>" +
+        '<optgroup label="Full Bible Sections">' + groups.sections.map(function (item) {
+          return '<option value="' + escapeHtml(item.puzzle_id) + '">' + escapeHtml(switcherLabel(item)) + "</option>";
+        }).join("") + "</optgroup>";
     }
 
-    catalogEl.innerHTML = '<div class="puzzle-card-grid">' + catalog.puzzles.map(function (item) {
-      return '<button type="button" class="puzzle-card" data-open-puzzle="' + escapeHtml(item.puzzle_id) + '">' +
-        '<span class="puzzle-card-kicker">' + escapeHtml(item.difficulty || item.section) + "</span>" +
-        "<strong>" + escapeHtml(displayLabel(item)) + "</strong>" +
-        "<p>" + escapeHtml(item.scripture_references) + " · " + escapeHtml(item.book) + "</p>" +
-        '<span class="puzzle-progress-tag">' + escapeHtml(progressLabel(item.puzzle_id)) + "</span>" +
-        "</button>";
-    }).join("") + "</div>";
+    catalogEl.innerHTML =
+      '<div class="puzzle-browse-group"><h3>Quick Starters (Phone Friendly)</h3><div class="puzzle-card-grid">' +
+      groups.starters.map(catalogCard).join("") +
+      '</div></div><div class="puzzle-browse-group"><h3>Full Bible Sections</h3><div class="puzzle-card-grid">' +
+      groups.sections.map(catalogCard).join("") +
+      "</div></div>";
+  }
+
+  function openAdjacentPuzzle(step) {
+    var catalog = window.__puzzleCatalog;
+    if (!catalog || !state) return;
+    var ids = catalog.puzzles.map(function (item) { return item.puzzle_id; });
+    var index = ids.indexOf(state.puzzle.puzzle_id);
+    if (index < 0) index = 0;
+    openPuzzle(catalog, ids[(index + step + ids.length) % ids.length], false);
   }
 
   function openPuzzle(catalog, puzzleId, scrollToPlay) {
@@ -767,6 +783,11 @@
 
   function onKey(event) {
     if (!state || playEl.hidden) return;
+    var tag = event.target && event.target.tagName;
+    if (event.target === answerEl || event.target === selectEl || (switcherEl && switcherEl.contains(event.target))) {
+      return;
+    }
+    if (tag === "BUTTON" || tag === "A" || tag === "SELECT" || tag === "TEXTAREA") return;
     if (event.target === answerEl) {
       if (event.key === "ArrowRight" || event.key === "ArrowLeft" || event.key === "ArrowDown" || event.key === "ArrowUp") return;
       return;
@@ -807,6 +828,8 @@
     if (name === "restart") restartPuzzle();
     if (name === "prev-clue") goToClue(-1);
     if (name === "next-clue") goToClue(1);
+    if (name === "prev-puzzle") openAdjacentPuzzle(-1);
+    if (name === "next-puzzle") openAdjacentPuzzle(1);
     if (name === "toggle-auto-check") {
       prefs.autoCheck = !prefs.autoCheck;
       savePrefs();
@@ -830,6 +853,20 @@
   answerEl.addEventListener("input", function () {
     typeAnswer(answerEl.value);
   });
+  if (selectEl) {
+    selectEl.addEventListener("change", function () {
+      if (window.__puzzleCatalog && selectEl.value) openPuzzle(window.__puzzleCatalog, selectEl.value, false);
+    });
+    selectEl.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        openAdjacentPuzzle(-1);
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        openAdjacentPuzzle(1);
+      }
+    });
+  }
 
   window.addEventListener("resize", function () {
     if (state) renderAll();

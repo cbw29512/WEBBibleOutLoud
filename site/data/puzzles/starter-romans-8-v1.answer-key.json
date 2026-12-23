@@ -1,0 +1,464 @@
+{
+  "puzzle_id": "starter-romans-8-v1",
+  "version": "1",
+  "title": "Romans 8:26–39",
+  "scripture_references": "Romans 8:26–39",
+  "generation_seed": "WEB-CW-BATCH01-STARTER-ROM-8-v1|sel=69|grid=151",
+  "grid_width": 12,
+  "grid_height": 11,
+  "grid_solution": [
+    [
+      "U",
+      "T",
+      "T",
+      "E",
+      "R",
+      "E",
+      "D",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "",
+      "C",
+      ""
+    ],
+    [
+      "",
+      "F",
+      "",
+      "",
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "",
+      "O",
+      ""
+    ],
+    [
+      "G",
+      "O",
+      "D",
+      "",
+      "W",
+      "R",
+      "I",
+      "T",
+      "T",
+      "E",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "R",
+      "",
+      "",
+      "",
+      "",
+      "V",
+      "",
+      "",
+      "",
+      "Q",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "",
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "",
+      "U",
+      ""
+    ],
+    [
+      "",
+      "K",
+      "",
+      "G",
+      "L",
+      "O",
+      "R",
+      "I",
+      "F",
+      "I",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "N",
+      "",
+      "",
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "",
+      "R",
+      ""
+    ],
+    [
+      "P",
+      "E",
+      "R",
+      "S",
+      "U",
+      "A",
+      "D",
+      "E",
+      "D",
+      "",
+      "O",
+      ""
+    ],
+    [
+      "",
+      "W",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "R",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "N",
+      "A",
+      "K",
+      "E",
+      "D",
+      "N",
+      "E",
+      "S",
+      "S"
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 1,
+      "direction": "across",
+      "answer": "UTTERED",
+      "reference": "Romans 8:26",
+      "verse_id": "ROM.8.26",
+      "start_row": 0,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "ROM.8.26",
+        "char_start": 177,
+        "char_end": 184,
+        "text": "uttered"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "DELIVERED",
+      "reference": "Romans 8:32",
+      "verse_id": "ROM.8.32",
+      "start_row": 0,
+      "start_column": 6,
+      "highlight": {
+        "verse_id": "ROM.8.32",
+        "char_start": 37,
+        "char_end": 46,
+        "text": "delivered"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "down",
+      "answer": "CONQUERORS",
+      "reference": "Romans 8:37",
+      "verse_id": "ROM.8.37",
+      "start_row": 1,
+      "start_column": 10,
+      "highlight": {
+        "verse_id": "ROM.8.37",
+        "char_start": 41,
+        "char_end": 51,
+        "text": "conquerors"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "down",
+      "answer": "FOREKNEW",
+      "reference": "Romans 8:29",
+      "verse_id": "ROM.8.29",
+      "start_row": 2,
+      "start_column": 1,
+      "highlight": {
+        "verse_id": "ROM.8.29",
+        "char_start": 12,
+        "char_end": 20,
+        "text": "foreknew"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "across",
+      "answer": "GOD",
+      "reference": "Romans 8:31",
+      "verse_id": "ROM.8.31",
+      "start_row": 3,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "ROM.8.31",
+        "char_start": 46,
+        "char_end": 49,
+        "text": "God"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "across",
+      "answer": "WRITTEN",
+      "reference": "Romans 8:36",
+      "verse_id": "ROM.8.36",
+      "start_row": 3,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "ROM.8.36",
+        "char_start": 14,
+        "char_end": 21,
+        "text": "written"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "across",
+      "answer": "GLORIFIED",
+      "reference": "Romans 8:30",
+      "verse_id": "ROM.8.30",
+      "start_row": 6,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "ROM.8.30",
+        "char_start": 117,
+        "char_end": 126,
+        "text": "glorified"
+      }
+    },
+    {
+      "clue_number": 8,
+      "direction": "across",
+      "answer": "PERSUADED",
+      "reference": "Romans 8:38",
+      "verse_id": "ROM.8.38",
+      "start_row": 8,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "ROM.8.38",
+        "char_start": 9,
+        "char_end": 18,
+        "text": "persuaded"
+      }
+    },
+    {
+      "clue_number": 9,
+      "direction": "across",
+      "answer": "NAKEDNESS",
+      "reference": "Romans 8:35",
+      "verse_id": "ROM.8.35",
+      "start_row": 10,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "ROM.8.35",
+        "char_start": 107,
+        "char_end": 116,
+        "text": "nakedness"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "ROM.8.26",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 26,
+        "exact_text": "In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered.",
+        "source_reference": "ROM 8:26"
+      },
+      {
+        "verse_id": "ROM.8.27",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 27,
+        "exact_text": "He who searches the hearts knows what is on the Spirit’s mind, because he makes intercession for the saints according to God.",
+        "source_reference": "ROM 8:27"
+      },
+      {
+        "verse_id": "ROM.8.28",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 28,
+        "exact_text": "We know that all things work together for good for those who love God, for those who are called according to his purpose.",
+        "source_reference": "ROM 8:28"
+      },
+      {
+        "verse_id": "ROM.8.29",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 29,
+        "exact_text": "For whom he foreknew, he also predestined to be conformed to the image of his Son, that he might be the firstborn among many brothers.",
+        "source_reference": "ROM 8:29"
+      },
+      {
+        "verse_id": "ROM.8.30",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 30,
+        "exact_text": "Whom he predestined, those he also called. Whom he called, those he also justified. Whom he justified, those he also glorified.",
+        "source_reference": "ROM 8:30"
+      },
+      {
+        "verse_id": "ROM.8.31",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 31,
+        "exact_text": "What then shall we say about these things? If God is for us, who can be against us?",
+        "source_reference": "ROM 8:31"
+      },
+      {
+        "verse_id": "ROM.8.32",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 32,
+        "exact_text": "He who didn’t spare his own Son, but delivered him up for us all, how would he not also with him freely give us all things?",
+        "source_reference": "ROM 8:32"
+      },
+      {
+        "verse_id": "ROM.8.33",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 33,
+        "exact_text": "Who could bring a charge against God’s chosen ones? It is God who justifies.",
+        "source_reference": "ROM 8:33"
+      },
+      {
+        "verse_id": "ROM.8.34",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 34,
+        "exact_text": "Who is he who condemns? It is Christ who died, yes rather, who was raised from the dead, who is at the right hand of God, who also makes intercession for us.",
+        "source_reference": "ROM 8:34"
+      },
+      {
+        "verse_id": "ROM.8.35",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 35,
+        "exact_text": "Who shall separate us from the love of Christ? Could oppression, or anguish, or persecution, or famine, or nakedness, or peril, or sword?",
+        "source_reference": "ROM 8:35"
+      },
+      {
+        "verse_id": "ROM.8.36",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 36,
+        "exact_text": "Even as it is written, “For your sake we are killed all day long. We were accounted as sheep for the slaughter.”",
+        "source_reference": "ROM 8:36"
+      },
+      {
+        "verse_id": "ROM.8.37",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 37,
+        "exact_text": "No, in all these things we are more than conquerors through him who loved us.",
+        "source_reference": "ROM 8:37"
+      },
+      {
+        "verse_id": "ROM.8.38",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 38,
+        "exact_text": "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers,",
+        "source_reference": "ROM 8:38"
+      },
+      {
+        "verse_id": "ROM.8.39",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Romans",
+        "book_code": "ROM",
+        "chapter": 8,
+        "verse_number": 39,
+        "exact_text": "nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord.",
+        "source_reference": "ROM 8:39"
+      }
+    ]
+  }
+}

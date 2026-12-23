@@ -1,0 +1,146 @@
+{
+  "translation": "World English Bible",
+  "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+  "book": "Proverbs",
+  "book_code": "PRO",
+  "chapter": 3,
+  "verse_start": 1,
+  "verse_end": 12,
+  "scripture_references": "Proverbs 3:1–12",
+  "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+  "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+  "verses": [
+    {
+      "verse_id": "PRO.3.1",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 1,
+      "exact_text": "My son, don’t forget my teaching, but let your heart keep my commandments,",
+      "source_reference": "PRO 3:1"
+    },
+    {
+      "verse_id": "PRO.3.2",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 2,
+      "exact_text": "for they will add to you length of days, years of life, and peace.",
+      "source_reference": "PRO 3:2"
+    },
+    {
+      "verse_id": "PRO.3.3",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 3,
+      "exact_text": "Don’t let kindness and truth forsake you. Bind them around your neck. Write them on the tablet of your heart.",
+      "source_reference": "PRO 3:3"
+    },
+    {
+      "verse_id": "PRO.3.4",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 4,
+      "exact_text": "So you will find favor, and good understanding in the sight of God and man.",
+      "source_reference": "PRO 3:4"
+    },
+    {
+      "verse_id": "PRO.3.5",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 5,
+      "exact_text": "Trust in the LORD with all your heart, and don’t lean on your own understanding.",
+      "source_reference": "PRO 3:5"
+    },
+    {
+      "verse_id": "PRO.3.6",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 6,
+      "exact_text": "In all your ways acknowledge him, and he will make your paths straight.",
+      "source_reference": "PRO 3:6"
+    },
+    {
+      "verse_id": "PRO.3.7",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 7,
+      "exact_text": "Don’t be wise in your own eyes. Fear the LORD, and depart from evil.",
+      "source_reference": "PRO 3:7"
+    },
+    {
+      "verse_id": "PRO.3.8",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 8,
+      "exact_text": "It will be health to your body, and nourishment to your bones.",
+      "source_reference": "PRO 3:8"
+    },
+    {
+      "verse_id": "PRO.3.9",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 9,
+      "exact_text": "Honor the LORD with your substance, with the first fruits of all your increase;",
+      "source_reference": "PRO 3:9"
+    },
+    {
+      "verse_id": "PRO.3.10",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 10,
+      "exact_text": "so your barns will be filled with plenty, and your vats will overflow with new wine.",
+      "source_reference": "PRO 3:10"
+    },
+    {
+      "verse_id": "PRO.3.11",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 11,
+      "exact_text": "My son, don’t despise the LORD’s discipline, neither be weary of his correction;",
+      "source_reference": "PRO 3:11"
+    },
+    {
+      "verse_id": "PRO.3.12",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "Proverbs",
+      "book_code": "PRO",
+      "chapter": 3,
+      "verse_number": 12,
+      "exact_text": "for whom the LORD loves, he corrects, even as a father reproves the son in whom he delights.",
+      "source_reference": "PRO 3:12"
+    }
+  ]
+}

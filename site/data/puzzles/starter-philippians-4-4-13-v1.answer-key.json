@@ -1,0 +1,449 @@
+{
+  "puzzle_id": "starter-philippians-4-4-13-v1",
+  "version": "1",
+  "title": "Philippians 4:4–13",
+  "scripture_references": "Philippians 4:4–13",
+  "generation_seed": "WEB-CW-BATCH01-STARTER-PHI-4-v1|sel=44|grid=30",
+  "grid_width": 12,
+  "grid_height": 12,
+  "grid_solution": [
+    [
+      "",
+      "H",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "C",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "",
+      "S",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "A",
+      "N",
+      "Y",
+      "T",
+      "H",
+      "I",
+      "N",
+      "G",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "R",
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "D",
+      "",
+      "R",
+      "E",
+      "Q",
+      "U",
+      "E",
+      "S",
+      "T",
+      "S",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      "A"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "G",
+      "",
+      "",
+      "T",
+      "",
+      "F",
+      "",
+      "L"
+    ],
+    [
+      "G",
+      "R",
+      "E",
+      "A",
+      "T",
+      "L",
+      "Y",
+      "",
+      "",
+      "I",
+      "",
+      "W"
+    ],
+    [
+      "U",
+      "",
+      "",
+      "",
+      "H",
+      "",
+      "",
+      "",
+      "",
+      "L",
+      "",
+      "A"
+    ],
+    [
+      "A",
+      "",
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "",
+      "",
+      "L",
+      "",
+      "Y"
+    ],
+    [
+      "R",
+      "",
+      "G",
+      "E",
+      "N",
+      "T",
+      "L",
+      "E",
+      "N",
+      "E",
+      "S",
+      "S"
+    ],
+    [
+      "D",
+      "",
+      "",
+      "",
+      "S",
+      "",
+      "",
+      "",
+      "",
+      "D",
+      "",
+      ""
+    ]
+  ],
+  "entries": [
+    {
+      "clue_number": 1,
+      "direction": "down",
+      "answer": "HEARD",
+      "reference": "Philippians 4:9",
+      "verse_id": "PHI.4.9",
+      "start_row": 0,
+      "start_column": 1,
+      "highlight": {
+        "verse_id": "PHI.4.9",
+        "char_start": 43,
+        "char_end": 48,
+        "text": "heard"
+      }
+    },
+    {
+      "clue_number": 2,
+      "direction": "down",
+      "answer": "CONTENT",
+      "reference": "Philippians 4:11",
+      "verse_id": "PHI.4.11",
+      "start_row": 0,
+      "start_column": 7,
+      "highlight": {
+        "verse_id": "PHI.4.11",
+        "char_start": 83,
+        "char_end": 90,
+        "text": "content"
+      }
+    },
+    {
+      "clue_number": 3,
+      "direction": "down",
+      "answer": "STRENGTHENS",
+      "reference": "Philippians 4:13",
+      "verse_id": "PHI.4.13",
+      "start_row": 1,
+      "start_column": 4,
+      "highlight": {
+        "verse_id": "PHI.4.13",
+        "char_start": 39,
+        "char_end": 50,
+        "text": "strengthens"
+      }
+    },
+    {
+      "clue_number": 4,
+      "direction": "across",
+      "answer": "ANYTHING",
+      "reference": "Philippians 4:8",
+      "verse_id": "PHI.4.8",
+      "start_row": 2,
+      "start_column": 1,
+      "highlight": {
+        "verse_id": "PHI.4.8",
+        "char_start": 231,
+        "char_end": 239,
+        "text": "anything"
+      }
+    },
+    {
+      "clue_number": 5,
+      "direction": "across",
+      "answer": "REQUESTS",
+      "reference": "Philippians 4:6",
+      "verse_id": "PHI.4.6",
+      "start_row": 4,
+      "start_column": 3,
+      "highlight": {
+        "verse_id": "PHI.4.6",
+        "char_start": 93,
+        "char_end": 101,
+        "text": "requests"
+      }
+    },
+    {
+      "clue_number": 6,
+      "direction": "down",
+      "answer": "ALWAYS",
+      "reference": "Philippians 4:4",
+      "verse_id": "PHI.4.4",
+      "start_row": 5,
+      "start_column": 11,
+      "highlight": {
+        "verse_id": "PHI.4.4",
+        "char_start": 20,
+        "char_end": 26,
+        "text": "always"
+      }
+    },
+    {
+      "clue_number": 7,
+      "direction": "down",
+      "answer": "FILLED",
+      "reference": "Philippians 4:12",
+      "verse_id": "PHI.4.12",
+      "start_row": 6,
+      "start_column": 9,
+      "highlight": {
+        "verse_id": "PHI.4.12",
+        "char_start": 123,
+        "char_end": 129,
+        "text": "filled"
+      }
+    },
+    {
+      "clue_number": 8,
+      "direction": "across",
+      "answer": "GREATLY",
+      "reference": "Philippians 4:10",
+      "verse_id": "PHI.4.10",
+      "start_row": 7,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "PHI.4.10",
+        "char_start": 26,
+        "char_end": 33,
+        "text": "greatly"
+      }
+    },
+    {
+      "clue_number": 8,
+      "direction": "down",
+      "answer": "GUARD",
+      "reference": "Philippians 4:7",
+      "verse_id": "PHI.4.7",
+      "start_row": 7,
+      "start_column": 0,
+      "highlight": {
+        "verse_id": "PHI.4.7",
+        "char_start": 62,
+        "char_end": 67,
+        "text": "guard"
+      }
+    },
+    {
+      "clue_number": 9,
+      "direction": "across",
+      "answer": "GENTLENESS",
+      "reference": "Philippians 4:5",
+      "verse_id": "PHI.4.5",
+      "start_row": 10,
+      "start_column": 2,
+      "highlight": {
+        "verse_id": "PHI.4.5",
+        "char_start": 9,
+        "char_end": 19,
+        "text": "gentleness"
+      }
+    }
+  ],
+  "passage": {
+    "translation": "World English Bible",
+    "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+    "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+    "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+    "verses": [
+      {
+        "verse_id": "PHI.4.4",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 4,
+        "exact_text": "Rejoice in the Lord always! Again I will say, “Rejoice!”",
+        "source_reference": "PHI 4:4"
+      },
+      {
+        "verse_id": "PHI.4.5",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 5,
+        "exact_text": "Let your gentleness be known to all men. The Lord is at hand.",
+        "source_reference": "PHI 4:5"
+      },
+      {
+        "verse_id": "PHI.4.6",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 6,
+        "exact_text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+        "source_reference": "PHI 4:6"
+      },
+      {
+        "verse_id": "PHI.4.7",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 7,
+        "exact_text": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+        "source_reference": "PHI 4:7"
+      },
+      {
+        "verse_id": "PHI.4.8",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 8,
+        "exact_text": "Finally, brothers, whatever things are true, whatever things are honorable, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report: if there is any virtue and if there is anything worthy of praise, think about these things.",
+        "source_reference": "PHI 4:8"
+      },
+      {
+        "verse_id": "PHI.4.9",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 9,
+        "exact_text": "Do the things which you learned, received, heard, and saw in me, and the God of peace will be with you.",
+        "source_reference": "PHI 4:9"
+      },
+      {
+        "verse_id": "PHI.4.10",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 10,
+        "exact_text": "But I rejoice in the Lord greatly that now at length you have revived your thought for me; in which you did indeed take thought, but you lacked opportunity.",
+        "source_reference": "PHI 4:10"
+      },
+      {
+        "verse_id": "PHI.4.11",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 11,
+        "exact_text": "Not that I speak because of lack, for I have learned in whatever state I am, to be content in it.",
+        "source_reference": "PHI 4:11"
+      },
+      {
+        "verse_id": "PHI.4.12",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 12,
+        "exact_text": "I know how to be humbled, and I also know how to abound. In any and all circumstances I have learned the secret both to be filled and to be hungry, both to abound and to be in need.",
+        "source_reference": "PHI 4:12"
+      },
+      {
+        "verse_id": "PHI.4.13",
+        "translation": "World English Bible",
+        "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+        "book": "Philippians",
+        "book_code": "PHI",
+        "chapter": 4,
+        "verse_number": 13,
+        "exact_text": "I can do all things through Christ who strengthens me.",
+        "source_reference": "PHI 4:13"
+      }
+    ]
+  }
+}
