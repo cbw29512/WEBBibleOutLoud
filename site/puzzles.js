@@ -434,6 +434,18 @@
     autoBtn.textContent = prefs.autoCheck ? "Auto-Check On" : "Auto-Check";
   }
 
+  function fittedCellSize(width, large) {
+    var wrap = gridEl.parentElement;
+    var styles = window.getComputedStyle(wrap);
+    var available = wrap.clientWidth - parseFloat(styles.paddingLeft) - parseFloat(styles.paddingRight);
+    var gap = 1;
+    var border = 4;
+    var preferred = large ? 40 : 28;
+    var fitted = Math.floor((available - border - (width - 1) * gap) / width);
+    if (fitted >= 24) return Math.min(preferred, fitted);
+    return 24;
+  }
+
   function renderGrid() {
     var width = state.puzzle.grid_width;
     var height = state.puzzle.grid_height;
@@ -445,12 +457,10 @@
       });
     }
     var large = !!prefs.largeGrid;
-    var fitDesktop = window.matchMedia("(min-width: 901px)").matches && !large;
-    var cellSize = large ? 40 : 28;
-    gridEl.style.gridTemplateColumns = fitDesktop
-      ? "repeat(" + width + ", minmax(0, 1fr))"
-      : "repeat(" + width + ", " + cellSize + "px)";
-    gridEl.style.width = fitDesktop ? "100%" : "";
+    var cellSize = fittedCellSize(width, large);
+    gridEl.style.setProperty("--puzzle-cell", cellSize + "px");
+    gridEl.style.gridTemplateColumns = "repeat(" + width + ", " + cellSize + "px)";
+    gridEl.style.width = "";
     gridEl.innerHTML = "";
     for (var row = 0; row < height; row += 1) {
       var rowEl = document.createElement("div");
@@ -476,12 +486,18 @@
           if (state.wrong[key]) cell.classList.add("is-wrong");
           if (state.revealed[key]) cell.classList.add("is-revealed");
           if (number) {
+            cell.classList.add("has-number");
             var num = document.createElement("span");
             num.className = "puzzle-num";
             num.textContent = String(number);
             cell.appendChild(num);
           }
-          if (letter) cell.appendChild(document.createTextNode(letter));
+          if (letter) {
+            var glyph = document.createElement("span");
+            glyph.className = "puzzle-letter";
+            glyph.textContent = letter;
+            cell.appendChild(glyph);
+          }
           var label = (number ? number + " " : "") + "row " + (row + 1) + ", column " + (col + 1);
           if (letter) label += ", letter " + letter;
           cell.setAttribute("aria-label", label);
