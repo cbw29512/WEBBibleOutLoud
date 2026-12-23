@@ -3021,6 +3021,34 @@
      "label": "Galatians Chapter 6"
     }
    ]
+  },
+  {
+   "bibleBook": "Lamentations",
+   "slug": "lamentations",
+   "videoId": "K0uWqEVd750",
+   "summary": "The full book of Lamentations is five poems of grief over the fall of Jerusalem and the destruction of the temple. In the middle of its sorrow it remembers that the LORD's mercies are new every morning.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Lamentations Chapter 1"
+    },
+    {
+     "t": 352,
+     "label": "Lamentations Chapter 2"
+    },
+    {
+     "t": 719,
+     "label": "Lamentations Chapter 3"
+    },
+    {
+     "t": 1104,
+     "label": "Lamentations Chapter 4"
+    },
+    {
+     "t": 1363,
+     "label": "Lamentations Chapter 5"
+    }
+   ]
   }
  ]
 }
