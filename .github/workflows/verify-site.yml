@@ -19,6 +19,8 @@ jobs:
       - name: Validate and render JSON-driven video cards
         run: |
           node --check scripts/render-videos.cjs
+          node --check scripts/render-puzzles.cjs
+          node --check site/puzzles.js
           node scripts/render-videos.cjs
           node scripts/render-videos.cjs --check
       - name: Ensure generated homepage is committed and reproducible

@@ -1,0 +1,157 @@
+{
+  "translation": "World English Bible",
+  "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+  "book": "1 Corinthians",
+  "book_code": "1CO",
+  "chapter": 13,
+  "verse_start": 1,
+  "verse_end": 13,
+  "scripture_references": "1 Corinthians 13:1–13",
+  "source_path": "/workspace/web-bible-outloud/web_source/vpl/engwebp_vpl.txt",
+  "source_sha256": "8e37aaeba2f2c9fef4dad826bfe355f967c20288f4e0650f742cc6d7bfb775db",
+  "verses": [
+    {
+      "verse_id": "1CO.13.1",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 1,
+      "exact_text": "If I speak with the languages of men and of angels, but don’t have love, I have become sounding brass or a clanging cymbal.",
+      "source_reference": "1CO 13:1"
+    },
+    {
+      "verse_id": "1CO.13.2",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 2,
+      "exact_text": "If I have the gift of prophecy, and know all mysteries and all knowledge, and if I have all faith, so as to remove mountains, but don’t have love, I am nothing.",
+      "source_reference": "1CO 13:2"
+    },
+    {
+      "verse_id": "1CO.13.3",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 3,
+      "exact_text": "If I give away all my goods to feed the poor, and if I give my body to be burned, but don’t have love, it profits me nothing.",
+      "source_reference": "1CO 13:3"
+    },
+    {
+      "verse_id": "1CO.13.4",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 4,
+      "exact_text": "Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud,",
+      "source_reference": "1CO 13:4"
+    },
+    {
+      "verse_id": "1CO.13.5",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 5,
+      "exact_text": "doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil;",
+      "source_reference": "1CO 13:5"
+    },
+    {
+      "verse_id": "1CO.13.6",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 6,
+      "exact_text": "doesn’t rejoice in unrighteousness, but rejoices with the truth;",
+      "source_reference": "1CO 13:6"
+    },
+    {
+      "verse_id": "1CO.13.7",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 7,
+      "exact_text": "bears all things, believes all things, hopes all things, and endures all things.",
+      "source_reference": "1CO 13:7"
+    },
+    {
+      "verse_id": "1CO.13.8",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 8,
+      "exact_text": "Love never fails. But where there are prophecies, they will be done away with. Where there are various languages, they will cease. Where there is knowledge, it will be done away with.",
+      "source_reference": "1CO 13:8"
+    },
+    {
+      "verse_id": "1CO.13.9",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 9,
+      "exact_text": "For we know in part and we prophesy in part;",
+      "source_reference": "1CO 13:9"
+    },
+    {
+      "verse_id": "1CO.13.10",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 10,
+      "exact_text": "but when that which is complete has come, then that which is partial will be done away with.",
+      "source_reference": "1CO 13:10"
+    },
+    {
+      "verse_id": "1CO.13.11",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 11,
+      "exact_text": "When I was a child, I spoke as a child, I felt as a child, I thought as a child. Now that I have become a man, I have put away childish things.",
+      "source_reference": "1CO 13:11"
+    },
+    {
+      "verse_id": "1CO.13.12",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 12,
+      "exact_text": "For now we see in a mirror, dimly, but then face to face. Now I know in part, but then I will know fully, even as I was also fully known.",
+      "source_reference": "1CO 13:12"
+    },
+    {
+      "verse_id": "1CO.13.13",
+      "translation": "World English Bible",
+      "translation_version": "2020 stable text edition (66-book; dataset engwebp_vpl.txt)",
+      "book": "1 Corinthians",
+      "book_code": "1CO",
+      "chapter": 13,
+      "verse_number": 13,
+      "exact_text": "But now faith, hope, and love remain—these three. The greatest of these is love.",
+      "source_reference": "1CO 13:13"
+    }
+  ]
+}

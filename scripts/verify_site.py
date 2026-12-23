@@ -260,6 +260,38 @@ verify("Content-Security-Policy:" in headers and "frame-ancestors 'none'" in hea
 verify("X-Content-Type-Options: nosniff" in headers, "sniffing protection missing")
 verify("Sitemap: " + HOME + "sitemap.xml" in robots, "robots.txt points to wrong sitemap")
 verify(HOME + "privacy.html" in sitemap and "<loc>" + HOME + "</loc>" in sitemap, "sitemap incomplete")
+verify(HOME + "puzzles/" in sitemap, "puzzles page missing from sitemap")
+verify('href="/puzzles/"' in html, "homepage needs a Puzzles navigation link")
+puzzles_page = SITE / "puzzles/index.html"
+verify(puzzles_page.exists(), "missing puzzles page")
+if puzzles_page.exists():
+    puzzles_html = puzzles_page.read_text(encoding="utf-8")
+    verify("<title>Learn the Bible Through Puzzles | WEB Bible Out Loud</title>" in puzzles_html,
+           "puzzles page title must name the section cleanly")
+    verify("Eden" not in re.search(r"<title>(.*?)</title>", puzzles_html).group(1),
+           "puzzles page title must not use an Eden theme tag")
+    verify(SUPPORT in puzzles_html, "puzzles page needs the Buy Me a Coffee link")
+    verify("/merch/" in puzzles_html, "puzzles page needs a Merch link")
+    verify(CHANNEL_SOON in puzzles_html, "puzzles page needs the YouTube channel link")
+    verify("https://youtu.be/P4Pv-9XiHW4" in puzzles_html, "puzzles page needs the Genesis reading link")
+    verify("cc_load_policy=1" not in puzzles_html, "puzzles page must not force YouTube captions")
+    verify((SITE / "data/puzzles/catalog.json").exists(), "published puzzle catalog missing")
+    verify((SITE / "data/puzzles/genesis-1-2-v3r2.puzzle.json").exists(), "published Genesis puzzle missing")
+    verify((SITE / "data/puzzles/genesis-1-2-v3r2.answer-key.json").exists(), "published Genesis answer key missing")
+    verify((SITE / "data/puzzles/poc-psalm-23-v1.puzzle.json").exists(), "published Psalm 23 puzzle missing")
+    verify((SITE / "data/puzzles/poc-psalm-23-v1.answer-key.json").exists(), "published Psalm 23 answer key missing")
+    verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.puzzle.json").exists(), "published 1 Corinthians 13 puzzle missing")
+    verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.answer-key.json").exists(), "published 1 Corinthians 13 answer key missing")
+    verify("How to Play" in puzzles_html or "how-to-play" in puzzles_html, "puzzles page needs the How to Play cue")
+    verify("Type the Answer" in puzzles_html, "puzzles page needs the Type the Answer box")
+    verify("Hint (1 Letter)" in puzzles_html and "Auto-Check" in puzzles_html, "puzzles page needs plain-English hint and Auto-Check controls")
+    puzzle_page = Page()
+    puzzle_page.feed(puzzles_html)
+    for link in puzzle_page.links:
+        if link.startswith("/") and not link.startswith("//"):
+            path = link.split("#", 1)[0].split("?", 1)[0]
+            target = SITE / (path.lstrip("/") or "index.html")
+            verify(target.exists(), "missing puzzles internal link: " + link)
 verify('publish = "site"' in config and 'command = "node scripts/render-videos.cjs"' in config,
        "Git-based Netlify build or publish settings wrong")
 verify(all("<!-- " + m + "_START -->" in html for m in
