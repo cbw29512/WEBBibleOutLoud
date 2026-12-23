@@ -283,6 +283,9 @@ if puzzles_page.exists():
     verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.puzzle.json").exists(), "published 1 Corinthians 13 puzzle missing")
     verify((SITE / "data/puzzles/poc-1-corinthians-13-v1.answer-key.json").exists(), "published 1 Corinthians 13 answer key missing")
     verify("How to Play" in puzzles_html or "how-to-play" in puzzles_html, "puzzles page needs the How to Play cue")
+    verify('id="puzzle-switcher"' in puzzles_html, "puzzles page needs the compact puzzle switcher")
+    verify(puzzles_html.find('id="puzzle-switcher"') < puzzles_html.find('id="active-clue-box"') < puzzles_html.find('id="puzzle-grid"') < puzzles_html.find('id="how-to-play"'),
+           "puzzles page should show the switcher, active clue, and grid before How to Play")
     verify("Type the Answer" in puzzles_html, "puzzles page needs the Type the Answer box")
     verify("Hint (1 Letter)" in puzzles_html and "Auto-Check" in puzzles_html, "puzzles page needs plain-English hint and Auto-Check controls")
     puzzle_page = Page()

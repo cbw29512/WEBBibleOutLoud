@@ -5,6 +5,7 @@
   var PREFS_KEY = "web-bible-puzzle-prefs:v1";
   var catalogEl = document.getElementById("puzzle-browse");
   var featuredEl = document.getElementById("featured-puzzle");
+  var switcherEl = document.getElementById("puzzle-switcher");
   var playEl = document.getElementById("puzzle-play");
   var completeEl = document.getElementById("puzzle-complete");
   var gridEl = document.getElementById("puzzle-grid");
@@ -662,6 +663,7 @@
       puzzle.scripture_references + ", World English Bible";
     playEl.hidden = false;
     completeEl.hidden = !state.completed;
+    markCurrentPuzzle(catalogItem.puzzle_id);
     applyAutoCheck();
     selectEntry(orderedEntries()[0], false);
     if (state.completed) {
@@ -690,14 +692,48 @@
     return item.label || item.title;
   }
 
+  function switcherLabel(item) {
+    if (item.puzzle_id === "genesis-1-2-v3r2") return "Creation";
+    if (item.puzzle_id === "poc-psalm-23-v1") return "Psalm 23";
+    if (item.puzzle_id === "poc-1-corinthians-13-v1") return "1 Corinthians 13";
+    return item.title || displayLabel(item);
+  }
+
+  function switcherOrder(catalog) {
+    var preferred = ["genesis-1-2-v3r2", "poc-psalm-23-v1", "poc-1-corinthians-13-v1"];
+    return catalog.puzzles.slice().sort(function (a, b) {
+      var left = preferred.indexOf(a.puzzle_id);
+      var right = preferred.indexOf(b.puzzle_id);
+      if (left < 0) left = preferred.length;
+      if (right < 0) right = preferred.length;
+      return left - right;
+    });
+  }
+
+  function markCurrentPuzzle(puzzleId) {
+    if (switcherEl) {
+      switcherEl.querySelectorAll("[data-open-puzzle]").forEach(function (button) {
+        var current = button.getAttribute("data-open-puzzle") === puzzleId;
+        button.setAttribute("aria-selected", current ? "true" : "false");
+        button.tabIndex = current ? 0 : -1;
+      });
+    }
+    if (catalogEl) {
+      catalogEl.querySelectorAll(".puzzle-card").forEach(function (card) {
+        if (card.getAttribute("data-open-puzzle") === puzzleId) card.setAttribute("aria-current", "true");
+        else card.removeAttribute("aria-current");
+      });
+    }
+  }
+
   function renderCatalog(catalog) {
-    var featured = catalog.puzzles.find(function (item) { return item.puzzle_id === catalog.featuredPuzzleId; }) || catalog.puzzles[0];
-    featuredEl.hidden = false;
-    featuredEl.innerHTML =
-      '<p class="featured-kicker">Featured puzzle</p>' +
-      "<h3>" + escapeHtml(displayLabel(featured)) + "</h3>" +
-      "<p>" + escapeHtml(featured.scripture_references) + " · " + escapeHtml(featured.book) + "</p>" +
-      '<p><button type="button" class="support-cta" data-open-puzzle="' + escapeHtml(featured.puzzle_id) + '">Play ' + escapeHtml(displayLabel(featured)) + "</button></p>";
+    if (featuredEl) featuredEl.hidden = true;
+    if (switcherEl) {
+      switcherEl.innerHTML = switcherOrder(catalog).map(function (item) {
+        return '<button type="button" role="tab" data-open-puzzle="' + escapeHtml(item.puzzle_id) + '" aria-selected="false" aria-controls="puzzle-play">' +
+          escapeHtml(switcherLabel(item)) + "</button>";
+      }).join("");
+    }
 
     catalogEl.innerHTML = '<div class="puzzle-card-grid">' + catalog.puzzles.map(function (item) {
       return '<button type="button" class="puzzle-card" data-open-puzzle="' + escapeHtml(item.puzzle_id) + '">' +
@@ -753,7 +789,10 @@
 
   document.addEventListener("click", function (event) {
     var open = event.target.closest("[data-open-puzzle]");
-    if (open && window.__puzzleCatalog) openPuzzle(window.__puzzleCatalog, open.getAttribute("data-open-puzzle"), true);
+    if (open && window.__puzzleCatalog) {
+      var fromSwitcher = !!(switcherEl && switcherEl.contains(open));
+      openPuzzle(window.__puzzleCatalog, open.getAttribute("data-open-puzzle"), !fromSwitcher);
+    }
     var clue = event.target.closest("[data-entry]");
     if (clue && state) {
       var entry = state.puzzle.entries.find(function (item) { return item.entry_id === clue.getAttribute("data-entry"); });

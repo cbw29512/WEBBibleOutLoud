@@ -50,37 +50,16 @@
 </header>
 <main id="main" class="puzzles-page">
   <div class="wrap">
-    <nav class="crumbs puzzles-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <span aria-current="page">Learn the Bible Through Puzzles</span></nav>
-    <p class="section-kicker">World English Bible · Free to play</p>
-    <h1>Learn the Bible Through Puzzles</h1>
-    <p class="puzzles-lead">Each crossword teaches a coherent passage. Every answer is a missing word from the World English Bible, and every clue keeps the verse wording unchanged. Progress stays on this device. No account is required.</p>
+    <div class="puzzles-hero">
+      <h1>Learn the Bible Through Puzzles</h1>
+      <p class="puzzles-lead">Free World English Bible crosswords.</p>
+    </div>
 
-    <section class="puzzle-catalog" aria-labelledby="catalog-title">
-      <div class="section-head">
-        <div>
-          <p class="section-kicker">Browse by book and section</p>
-          <h2 id="catalog-title">Choose a puzzle</h2>
-          <p class="section-desc">Start with a smaller starter puzzle, or open the full Creation section.</p>
-        </div>
-      </div>
-      <div id="featured-puzzle" class="featured-puzzle" hidden></div>
-      <div id="puzzle-browse" class="puzzle-browse" aria-live="polite"></div>
-    </section>
+    <div id="puzzle-switcher" class="puzzle-switcher" role="tablist" aria-label="Choose a puzzle"></div>
 
     <section id="puzzle-play" class="puzzle-play" aria-labelledby="play-title" hidden>
-      <div class="puzzle-play-head">
-        <p class="section-kicker" id="play-kicker">Featured puzzle</p>
-        <h2 id="play-title">Creation: Genesis 1–2</h2>
-        <p class="section-desc" id="play-teaches"></p>
-        <p class="puzzle-meta" id="play-meta"></p>
-      </div>
-
-      <p class="how-to-play" id="how-to-play">1. Pick a clue or square. 2. Type the missing word. 3. Stuck? Tap Hint.</p>
-      <div class="phone-banner" id="phone-banner" hidden>
-        <p>This large crossword is easier on a tablet or computer. Play a smaller starter puzzle here, or use a bigger screen. Printable large-print packs and scripture study updates are on Buy Me a Coffee and YouTube.</p>
-        <p><button type="button" class="support-cta" data-open-puzzle="poc-psalm-23-v1">Play Starter: Psalm 23</button></p>
-      </div>
-      <div class="puzzle-status" id="puzzle-status" role="status" aria-live="polite">The first clue is ready. Type the missing word.</div>
+      <h2 id="play-title" class="visually-hidden">Creation: Genesis 1–2</h2>
+      <p class="section-kicker visually-hidden" id="play-kicker">Featured puzzle</p>
 
       <div class="active-clue-box" id="active-clue-box">
         <div class="active-clue-nav">
@@ -96,12 +75,12 @@
 
       <div class="puzzle-layout">
         <div class="puzzle-board-wrap">
-          <div class="grid-toolbar">
-            <button type="button" data-action="toggle-large-grid" id="large-grid-toggle" aria-pressed="false">Large Grid</button>
-          </div>
           <div id="puzzle-grid" class="puzzle-grid" role="grid" aria-label="Crossword grid" tabindex="0"></div>
           <label class="puzzle-type-label visually-hidden" for="puzzle-input">Type letters for the selected square</label>
           <input id="puzzle-input" class="puzzle-input visually-hidden" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="1" aria-label="Type a letter for the selected crossword square">
+          <div class="grid-toolbar">
+            <button type="button" data-action="toggle-large-grid" id="large-grid-toggle" aria-pressed="false">Large Grid</button>
+          </div>
           <div class="puzzle-controls" role="toolbar" aria-label="Puzzle controls">
             <button type="button" data-action="reveal-letter">Hint (1 Letter)</button>
             <button type="button" data-action="reveal-word">Reveal Word</button>
@@ -117,6 +96,19 @@
           <h3 id="clues-title">Clues in verse order</h3>
           <p class="puzzle-clues-note" id="clues-note">Clues follow Genesis 1:1–2:25, in verse order. Direction names are written in full.</p>
           <div id="clue-list"></div>
+        </div>
+      </div>
+
+      <div class="puzzle-play-help">
+        <p class="how-to-play" id="how-to-play">1. Pick a clue or square. 2. Type the missing word. 3. Stuck? Tap Hint.</p>
+        <div class="phone-banner" id="phone-banner" hidden>
+          <p>This large crossword is easier on a tablet or computer. Play a smaller starter puzzle here, or use a bigger screen. Printable large-print packs and scripture study updates are on Buy Me a Coffee and YouTube.</p>
+          <p><button type="button" class="support-cta" data-open-puzzle="poc-psalm-23-v1">Play Starter: Psalm 23</button></p>
+        </div>
+        <div class="puzzle-status" id="puzzle-status" role="status" aria-live="polite">The first clue is ready. Type the missing word.</div>
+        <div class="puzzle-play-head">
+          <p class="section-desc" id="play-teaches"></p>
+          <p class="puzzle-meta" id="play-meta"></p>
         </div>
       </div>
     </section>
@@ -136,6 +128,18 @@
         <p><a id="complete-video-link" href="https://youtu.be/P4Pv-9XiHW4" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
       </div>
       <p class="complete-more" id="complete-more">Continue with more World English Bible readings on <a href="/">WEB Bible Out Loud</a> and the <a href="/books/">complete books</a>.</p>
+    </section>
+
+    <section class="puzzle-catalog" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Browse by book and section</p>
+          <h2 id="catalog-title">Choose a puzzle</h2>
+          <p class="section-desc">Start with a smaller starter puzzle, or open the full Creation section. Each crossword teaches a coherent passage. Every answer is a missing word from the World English Bible, and every clue keeps the verse wording unchanged. No account is required.</p>
+        </div>
+      </div>
+      <div id="featured-puzzle" class="featured-puzzle" hidden></div>
+      <div id="puzzle-browse" class="puzzle-browse" aria-live="polite"></div>
     </section>
 
     <section class="puzzle-support" aria-labelledby="packs-title">
