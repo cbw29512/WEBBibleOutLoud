@@ -151,3 +151,18 @@
   .complete-passage mark{background:#eee;color:#111}
   .site-footer{border:0;padding:12px 0 0}
 }
+
+/* Featured Volume 1 printable PDF purchase banner (above the fold, 2026-12-24) */
+.vol1-buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin:0 0 12px;padding:12px 18px;border:2px solid #ffde99;border-radius:14px;background:linear-gradient(135deg,#2a2310,#1a1710 60%,#223237);box-shadow:0 0 0 1px rgba(255,222,153,.25),0 10px 30px rgba(0,0,0,.35)}
+.vol1-buy-copy{flex:1 1 420px;min-width:0}
+.vol1-buy-kicker{margin:0 0 2px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#ffde99}
+.puzzles-page .vol1-buy-title{margin:0 0 4px;font:700 clamp(1.05rem,2.1vw,1.4rem)/1.2 Georgia,serif;letter-spacing:-.01em;color:#fffdfa}
+.vol1-buy-value{margin:0;font-size:15px;line-height:1.4;color:#f3efe4}
+.vol1-buy-btn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 26px;border:2px solid #ffde99;border-radius:12px;background:#ffd23f;color:#141414;font-size:clamp(1.05rem,1.8vw,1.3rem);font-weight:900;line-height:1.2;text-align:center;text-decoration:none;box-shadow:0 6px 18px rgba(255,210,63,.35)}
+.vol1-buy-btn:hover,.vol1-buy-btn:focus-visible{background:#fff1a8;color:#000;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){
+  .vol1-buy{padding:10px 12px;gap:8px}
+  .vol1-buy-btn{flex:1 1 100%;width:100%;min-height:54px}
+  .vol1-buy-value{font-size:14px}
+}
+@media print{.vol1-buy{display:none!important}}
