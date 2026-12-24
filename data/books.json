@@ -3049,6 +3049,26 @@
      "label": "Lamentations Chapter 5"
     }
    ]
+  },
+  {
+   "bibleBook": "Titus",
+   "slug": "titus",
+   "videoId": "nx8gvtMI31E",
+   "summary": "The full book of Titus is Paul's letter to Titus on the island of Crete about appointing elders and teaching sound doctrine. It shows how the grace of God trains believers to live godly lives.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Titus Chapter 1"
+    },
+    {
+     "t": 156,
+     "label": "Titus Chapter 2"
+    },
+    {
+     "t": 284,
+     "label": "Titus Chapter 3"
+    }
+   ]
   }
  ]
 }
