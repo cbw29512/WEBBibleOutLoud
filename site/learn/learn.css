@@ -1,0 +1,71 @@
+/* Learn pages: black background, big high-contrast text, large tap targets, phone first. */
+body.learn{background:#000;color:#fff;font-size:24px;line-height:1.55}
+body.learn .site-header{background:#000;border-bottom:1px solid #444}
+body.learn .site-nav a{font-size:16px;color:#fff}
+body.learn .site-nav a[aria-current="page"]{color:#ffde99;text-decoration:underline;text-underline-offset:6px}
+body.learn .brand-kicker{color:#e6e6e6;font-size:12px}
+body.learn .site-footer{background:#000;border-top:1px solid #444}
+body.learn .footer-links a{font-size:18px;color:#fff;text-decoration:underline;min-height:44px}
+body.learn .footer-copy{color:#e6e6e6;font-size:18px}
+body.learn .footer-name{font-size:20px}
+.learn-main{padding:36px 0 56px}
+.learn-wrap{width:min(860px,calc(100% - 32px));margin:0 auto}
+.learn-kicker{color:#ffde99;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:18px;margin:0 0 8px}
+.learn h1{font:400 clamp(2.4rem,8vw,3.6rem)/1.08 Georgia,"Times New Roman",serif;margin:0 0 14px;color:#fff;letter-spacing:-.02em}
+.learn .lead{font-size:1.5rem;color:#fff;margin:0 0 20px}
+.learn h2{font:700 clamp(1.7rem,6vw,2.1rem)/1.2 Georgia,serif;color:#fff;margin:0 0 14px}
+.card{border:2px solid #fff;border-radius:18px;padding:22px 20px;background:#000;margin:0 0 28px}
+.card.gold{border-color:#ffde99}
+.q-text{font:700 clamp(2rem,7vw,2.4rem)/1.22 Georgia,serif;margin:0 0 18px;color:#fff}
+.answers{display:grid;gap:14px;margin:0 0 6px}
+.answer{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"l t" "l m";align-items:center;column-gap:16px;text-align:left;width:100%;min-height:76px;padding:14px 18px;background:#111;color:#fff;border:3px solid #fff;border-radius:16px;font:700 1.5rem/1.25 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;cursor:pointer;touch-action:manipulation}
+.answer .letter{grid-area:l;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#ffde99;color:#000;font-weight:900}
+.answer .a-text{grid-area:t}
+.answer .mark{grid-area:m;font-size:1.15rem;font-weight:800}
+.answer:hover:not(:disabled){background:#222}
+.answer:focus-visible,.btn:focus-visible{outline:4px solid #ffde99;outline-offset:3px}
+.answer:disabled{cursor:default;opacity:1}
+.answer.is-right{border-color:#7dff9f;background:#06210f}
+.answer.is-right .mark{color:#7dff9f}
+.answer.is-wrong{border-color:#ff9a9a;background:#2a0808}
+.answer.is-wrong .mark{color:#ff9a9a}
+.result{margin-top:20px;outline:none}
+.verdict{font:800 1.8rem/1.25 system-ui,Arial,sans-serif;margin:0 0 12px}
+.verdict.good{color:#7dff9f}.verdict.bad{color:#ff9a9a}
+.result-lead{color:#fff;margin:0 0 10px;font-size:1.3rem}
+.verse{margin:0 0 20px;padding:18px 18px;border-left:6px solid #ffde99;background:#111;border-radius:0 14px 14px 0}
+.verse blockquote{margin:0 0 10px;font:400 1.6rem/1.5 Georgia,"Times New Roman",serif;color:#fff}
+.verse figcaption{font:700 1.2rem/1.3 system-ui,Arial,sans-serif;color:#ffde99}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:64px;padding:14px 22px;border:3px solid #fff;border-radius:14px;background:#000;color:#fff;font:800 1.35rem/1.2 system-ui,Arial,sans-serif;text-decoration:none;text-align:center;cursor:pointer;touch-action:manipulation}
+.btn:hover{background:#222}
+.btn.primary{background:#ffde99;color:#000;border-color:#ffde99}
+.btn.primary:hover{background:#fff;border-color:#fff}
+.btn.block{display:flex;width:100%}
+.card-top{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;margin:0 0 10px}
+.card-top .learn-kicker{margin:0}
+.streak{display:flex;align-items:baseline;gap:6px;font-size:1.2rem;margin:0;color:#fff;white-space:nowrap}
+.streak-n{font:800 1.9rem/1 Georgia,serif;color:#ffde99}
+.streak-best{color:#e6e6e6}
+.note{font-size:1.15rem;color:#e6e6e6;margin:14px 0 0}
+.grid{display:grid;gap:16px}
+.story-card{display:block;text-decoration:none;color:#fff;border:3px solid #fff;border-radius:16px;padding:18px 18px;background:#000}
+.story-card:hover{background:#181818;border-color:#ffde99}
+.story-card h3{font:700 1.7rem/1.2 Georgia,serif;margin:0 0 6px;color:#fff}
+.story-card p{margin:0 0 4px;font-size:1.25rem;color:#fff}
+.story-card .best{color:#ffde99;font-weight:700;font-size:1.15rem}
+.soon{border:2px dashed #888;border-radius:16px;padding:16px 18px}
+.soon h3{margin:0 0 4px;font:700 1.5rem/1.2 Georgia,serif;color:#fff}
+.soon p{margin:0;font-size:1.2rem;color:#e6e6e6}
+.links{display:grid;gap:12px;margin:34px 0 0}
+.links h2{margin:0 0 4px}
+.progress{font-weight:800;font-size:1.3rem;margin:0 0 8px;color:#ffde99}
+.bar{height:12px;background:#333;border-radius:8px;margin:0 0 20px;overflow:hidden}
+.bar span{display:block;height:100%;background:#ffde99}
+.back{display:inline-block;margin:0 0 18px;color:#fff;font-size:1.2rem;font-weight:700}
+@media (min-width:700px){.links{grid-template-columns:repeat(3,1fr)}.links h2{grid-column:1/-1}.links .btn{height:100%}}
+@media (max-width:640px){body.learn .header-inner{flex-direction:column;align-items:flex-start;gap:0;padding:8px 0 4px;min-height:0}body.learn .site-nav{flex-wrap:wrap;gap:0 14px}body.learn .site-nav .nav-shop{display:inline-flex}body.learn .learn-main{padding-top:20px}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* Short quizzes index */
+.book-group{margin-top:30px}
+.book-group h2{margin-bottom:12px}

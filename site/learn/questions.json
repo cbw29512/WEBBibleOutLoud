@@ -1,0 +1,1141 @@
+{
+ "version": 1,
+ "source": "World English Bible (public domain), text from ebible.org engwebp files",
+ "count": 67,
+ "questions": [
+  {
+   "id": "gen-stairway",
+   "question": "What did Jacob see in his dream, with the angels of God going up and down on it?",
+   "options": [
+    "A tall tower",
+    "A river of light",
+    "A burning bush",
+    "A stairway reaching to heaven"
+   ],
+   "answerIndex": 3,
+   "ref": "Genesis 28:12",
+   "text": "He dreamed and saw a stairway set upon the earth, and its top reached to heaven. Behold, the angels of God were ascending and descending on it.",
+   "video": {
+    "url": "/books/genesis/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Genesis"
+   }
+  },
+  {
+   "id": "jhn-world",
+   "question": "John 3:16 says God so loved what?",
+   "options": [
+    "The nations of Israel",
+    "The faithful few",
+    "The world",
+    "The twelve tribes"
+   ],
+   "answerIndex": 2,
+   "ref": "John 3:16",
+   "text": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.",
+   "video": {
+    "url": "https://youtube.com/shorts/nKXmL4S-C7E",
+    "kind": "Short",
+    "label": "Watch the Short for John 3:16–21"
+   }
+  },
+  {
+   "id": "jas-swift",
+   "question": "James 1:19 says to be swift to do what?",
+   "options": [
+    "Speak",
+    "Give",
+    "Hear",
+    "Judge"
+   ],
+   "answerIndex": 2,
+   "ref": "James 1:19",
+   "text": "So, then, my beloved brothers, let every man be swift to hear, slow to speak, and slow to anger;",
+   "video": {
+    "url": "https://youtube.com/shorts/JoWWmGYJ8kI",
+    "kind": "Short",
+    "label": "Watch the Short for James 1:19–21"
+   }
+  },
+  {
+   "id": "jhn-wine",
+   "question": "What did the water become at the wedding feast that the ruler of the feast tasted?",
+   "options": [
+    "Honey",
+    "Wine",
+    "Oil",
+    "Milk"
+   ],
+   "answerIndex": 1,
+   "ref": "John 2:9",
+   "text": "When the ruler of the feast tasted the water now become wine, and didn’t know where it came from (but the servants who had drawn the water knew), the ruler of the feast called the bridegroom",
+   "video": {
+    "url": "https://youtube.com/shorts/G65-joYNiLQ",
+    "kind": "Short",
+    "label": "Watch the Short for John 2:1–11"
+   }
+  },
+  {
+   "id": "1sa-stones",
+   "question": "How many smooth stones did David choose out of the brook?",
+   "options": [
+    "Twelve",
+    "Five",
+    "Three",
+    "Seven"
+   ],
+   "answerIndex": 1,
+   "ref": "1 Samuel 17:39–40",
+   "text": "David strapped his sword on his clothing and he tried to move, for he had not tested it. David said to Saul, “I can’t go with these, for I have not tested them.” Then David took them off. He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd’s bag which he had. His sling was in his hand; and he came near to the Philistine.",
+   "video": null
+  },
+  {
+   "id": "num-bless",
+   "question": "In the priestly blessing, “The LORD bless you, and ...” what comes next?",
+   "options": [
+    "Hear you",
+    "Keep you",
+    "Find you",
+    "Lead you"
+   ],
+   "answerIndex": 1,
+   "ref": "Numbers 6:24",
+   "text": "‘The LORD bless you, and keep you.",
+   "video": {
+    "url": "https://youtube.com/shorts/9aNcwJ1NRKU",
+    "kind": "Short",
+    "label": "Watch the Short for Numbers 6:22–27"
+   }
+  },
+  {
+   "id": "dan-angel",
+   "question": "What did Daniel tell the king that God sent to shut the lions’ mouths?",
+   "options": [
+    "His angel",
+    "His prophet",
+    "A great wind",
+    "A shepherd"
+   ],
+   "answerIndex": 0,
+   "ref": "Daniel 6:21–22",
+   "text": "Then Daniel said to the king, “O king, live forever! My God has sent his angel, and has shut the lions’ mouths, and they have not hurt me, because innocence was found in me before him; and also before you, O king, I have done no harm.”",
+   "video": null
+  },
+  {
+   "id": "eph-armor",
+   "question": "What does Ephesians 6:11 say to put on?",
+   "options": [
+    "The whole armor of God",
+    "The crown of the king",
+    "The robe of the priest",
+    "The shoes of peace and a sword"
+   ],
+   "answerIndex": 0,
+   "ref": "Ephesians 6:11",
+   "text": "Put on the whole armor of God, that you may be able to stand against the wiles of the devil.",
+   "video": null
+  },
+  {
+   "id": "psa-hills",
+   "question": "In Psalm 121:1, where does the writer lift up his eyes?",
+   "options": [
+    "To the hills",
+    "To the stars",
+    "To the city",
+    "To the sea"
+   ],
+   "answerIndex": 0,
+   "ref": "Psalm 121:1",
+   "text": "I will lift up my eyes to the hills. Where does my help come from?",
+   "video": {
+    "url": "https://youtube.com/shorts/bPBxz-ixT-0",
+    "kind": "Short",
+    "label": "Watch the Short for Psalm 121:1–8"
+   }
+  },
+  {
+   "id": "act-damascus",
+   "question": "Near which city did a light from the sky shine around Saul as he traveled?",
+   "options": [
+    "Damascus",
+    "Jerusalem",
+    "Corinth",
+    "Antioch"
+   ],
+   "answerIndex": 0,
+   "ref": "Acts 9:1–3",
+   "text": "But Saul, still breathing threats and slaughter against the disciples of the Lord, went to the high priest and asked for letters from him to the synagogues of Damascus, that if he found any who were of the Way, whether men or women, he might bring them bound to Jerusalem. As he traveled, he got close to Damascus, and suddenly a light from the sky shone around him.",
+   "video": null
+  },
+  {
+   "id": "rom-good",
+   "question": "Romans 12:21 says to overcome evil with what?",
+   "options": [
+    "Silence",
+    "Strength",
+    "Good",
+    "Patience"
+   ],
+   "answerIndex": 2,
+   "ref": "Romans 12:21",
+   "text": "Don’t be overcome by evil, but overcome evil with good.",
+   "video": null
+  },
+  {
+   "id": "gen-dust",
+   "question": "What did the LORD God form man from?",
+   "options": [
+    "The clay of the river",
+    "The dust of the ground",
+    "The sand of the sea",
+    "The stones of the field"
+   ],
+   "answerIndex": 1,
+   "ref": "Genesis 2:7",
+   "text": "The LORD God formed man from the dust of the ground, and breathed into his nostrils the breath of life; and man became a living soul.",
+   "video": {
+    "url": "https://youtu.be/P4Pv-9XiHW4",
+    "kind": "Long reading",
+    "label": "Watch the full reading of Genesis 1–3"
+   }
+  },
+  {
+   "id": "gal-fruit",
+   "question": "In Galatians 5:22, which comes first in the list of the fruit of the Spirit?",
+   "options": [
+    "Peace",
+    "Kindness",
+    "Joy",
+    "Love"
+   ],
+   "answerIndex": 3,
+   "ref": "Galatians 5:22",
+   "text": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith,",
+   "video": null
+  },
+  {
+   "id": "psa-still",
+   "question": "In Psalm 46:10, what are we told to be?",
+   "options": [
+    "Strong",
+    "Silent for a year",
+    "First",
+    "Still"
+   ],
+   "answerIndex": 3,
+   "ref": "Psalm 46:10",
+   "text": "“Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”",
+   "video": {
+    "url": "/books/psalms/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Psalms"
+   }
+  },
+  {
+   "id": "mic-humbly",
+   "question": "Micah 6:8 says to walk humbly with whom?",
+   "options": [
+    "Your God",
+    "Your teacher",
+    "Your people",
+    "Your king"
+   ],
+   "answerIndex": 0,
+   "ref": "Micah 6:8",
+   "text": "He has shown you, O man, what is good. What does the LORD require of you, but to act justly, to love mercy, and to walk humbly with your God?",
+   "video": null
+  },
+  {
+   "id": "gen-israel",
+   "question": "What new name did Jacob receive?",
+   "options": [
+    "Israel",
+    "Judah",
+    "Joseph",
+    "Benjamin"
+   ],
+   "answerIndex": 0,
+   "ref": "Genesis 32:28",
+   "text": "He said, “Your name will no longer be called Jacob, but Israel; for you have fought with God and with men, and have prevailed.”",
+   "video": {
+    "url": "/books/genesis/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Genesis"
+   }
+  },
+  {
+   "id": "php-anxious",
+   "question": "Philippians 4:6 says that in everything, by prayer and petition with thanksgiving, you should do what?",
+   "options": [
+    "Fast for three days",
+    "Ask the elders for advice",
+    "Let your requests be made known to God",
+    "Wait for a sign"
+   ],
+   "answerIndex": 2,
+   "ref": "Philippians 4:6",
+   "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.",
+   "video": {
+    "url": "/books/philippians/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Philippians"
+   }
+  },
+  {
+   "id": "luk-zacchaeus",
+   "question": "What did Zacchaeus climb up into so he could see Jesus?",
+   "options": [
+    "A tall wall",
+    "A fig tree",
+    "A sycamore tree",
+    "A palm tree"
+   ],
+   "answerIndex": 2,
+   "ref": "Luke 19:4",
+   "text": "He ran on ahead and climbed up into a sycamore tree to see him, for he was going to pass that way.",
+   "video": {
+    "url": "/books/luke/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Luke"
+   }
+  },
+  {
+   "id": "pro-gentle",
+   "question": "What does Proverbs 15:1 say turns away wrath?",
+   "options": [
+    "A gentle answer",
+    "A large gift",
+    "A long silence",
+    "A quick escape"
+   ],
+   "answerIndex": 0,
+   "ref": "Proverbs 15:1",
+   "text": "A gentle answer turns away wrath, but a harsh word stirs up anger.",
+   "video": {
+    "url": "/books/proverbs/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Proverbs"
+   }
+  },
+  {
+   "id": "exo-wind",
+   "question": "What did the LORD use to make the sea go back?",
+   "options": [
+    "A strong east wind",
+    "A great earthquake",
+    "A pillar of fire",
+    "A storm of hail"
+   ],
+   "answerIndex": 0,
+   "ref": "Exodus 14:21",
+   "text": "Moses stretched out his hand over the sea, and the LORD caused the sea to go back by a strong east wind all night, and made the sea dry land, and the waters were divided.",
+   "video": {
+    "url": "https://youtube.com/shorts/GyNDYEdg3Gk",
+    "kind": "Short",
+    "label": "Watch the Short for Exodus 14:21–23"
+   }
+  },
+  {
+   "id": "mat-mustard",
+   "question": "Jesus said that faith as small as what could move a mountain?",
+   "options": [
+    "A drop of water",
+    "A grain of wheat",
+    "A grain of mustard seed",
+    "A handful of sand"
+   ],
+   "answerIndex": 2,
+   "ref": "Matthew 17:20",
+   "text": "He said to them, “Because of your unbelief. For most certainly I tell you, if you have faith as a grain of mustard seed, you will tell this mountain, ‘Move from here to there,’ and it will move; and nothing will be impossible for you.",
+   "video": {
+    "url": "/books/matthew/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Matthew"
+   }
+  },
+  {
+   "id": "ecc-season",
+   "question": "Ecclesiastes 3:1 says, “For everything there is a ...”",
+   "options": [
+    "Season",
+    "Teacher",
+    "Harvest",
+    "Reason"
+   ],
+   "answerIndex": 0,
+   "ref": "Ecclesiastes 3:1",
+   "text": "For everything there is a season, and a time for every purpose under heaven:",
+   "video": null
+  },
+  {
+   "id": "exo-honor",
+   "question": "In Exodus 20:12, whom are people told to honor?",
+   "options": [
+    "Your neighbor and your friend",
+    "Your father and your mother",
+    "The elders and the judges",
+    "The king and the priest"
+   ],
+   "answerIndex": 1,
+   "ref": "Exodus 20:12",
+   "text": "“Honor your father and your mother, that your days may be long in the land which the LORD your God gives you.",
+   "video": {
+    "url": "https://youtube.com/shorts/eeZXDv2FCco",
+    "kind": "Short",
+    "label": "Watch the Short for Exodus 20:12–17"
+   }
+  },
+  {
+   "id": "jdg-hair",
+   "question": "In Judges 16:17, what does the man say will happen to his strength if he is shaved?",
+   "options": [
+    "It would turn to fire",
+    "It would return in a day",
+    "It would go from him",
+    "It would double"
+   ],
+   "answerIndex": 2,
+   "ref": "Judges 16:17",
+   "text": "He told her all his heart and said to her, “No razor has ever come on my head; for I have been a Nazirite to God from my mother’s womb. If I am shaved, then my strength will go from me and I will become weak, and be like any other man.”",
+   "video": null
+  },
+  {
+   "id": "psa-heavens",
+   "question": "What does Psalm 19:1 say declares the glory of God?",
+   "options": [
+    "The mountains",
+    "The rivers",
+    "The heavens",
+    "The kings"
+   ],
+   "answerIndex": 2,
+   "ref": "Psalm 19:1",
+   "text": "The heavens declare the glory of God. The expanse shows his handiwork.",
+   "video": {
+    "url": "https://youtube.com/shorts/vK0khrUmYM0",
+    "kind": "Short",
+    "label": "Watch the Short for Psalm 19:1–6"
+   }
+  },
+  {
+   "id": "psa-lamp",
+   "question": "What is “a lamp to my feet, and a light for my path”?",
+   "options": [
+    "Your hand",
+    "Your name",
+    "Your house",
+    "Your word"
+   ],
+   "answerIndex": 3,
+   "ref": "Psalm 119:105",
+   "text": "Your word is a lamp to my feet, and a light for my path.",
+   "video": {
+    "url": "https://youtube.com/shorts/bc3dpq287C0",
+    "kind": "Short",
+    "label": "Watch the Short for Psalm 119:105–111"
+   }
+  },
+  {
+   "id": "mat-peacemakers",
+   "question": "Who does Matthew 5:9 say will be called children of God?",
+   "options": [
+    "The strong",
+    "The wise",
+    "The wealthy",
+    "The peacemakers"
+   ],
+   "answerIndex": 3,
+   "ref": "Matthew 5:9",
+   "text": "Blessed are the peacemakers, for they shall be called children of God.",
+   "video": {
+    "url": "/books/matthew/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Matthew"
+   }
+  },
+  {
+   "id": "mat-father",
+   "question": "How does the prayer in Matthew 6:9 begin?",
+   "options": [
+    "Holy is the Lord",
+    "Hear us, O God",
+    "Our Father in heaven",
+    "Blessed be the King"
+   ],
+   "answerIndex": 2,
+   "ref": "Matthew 6:9",
+   "text": "Pray like this: “‘Our Father in heaven, may your name be kept holy.",
+   "video": {
+    "url": "/books/matthew/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Matthew"
+   }
+  },
+  {
+   "id": "exo-manna",
+   "question": "What did manna taste like?",
+   "options": [
+    "Wafers with honey",
+    "Fresh figs",
+    "Olive oil",
+    "Barley bread"
+   ],
+   "answerIndex": 0,
+   "ref": "Exodus 16:31",
+   "text": "The house of Israel called its name “Manna”, and it was like coriander seed, white; and its taste was like wafers with honey.",
+   "video": {
+    "url": "/books/exodus/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Exodus"
+   }
+  },
+  {
+   "id": "gen-abram",
+   "question": "Whom did the LORD tell, “Leave your country, and your relatives, and your father’s house”?",
+   "options": [
+    "Isaac",
+    "Noah",
+    "Moses",
+    "Abram"
+   ],
+   "answerIndex": 3,
+   "ref": "Genesis 12:1",
+   "text": "Now the LORD said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you.",
+   "video": {
+    "url": "https://youtube.com/shorts/N_xsQNizd8k",
+    "kind": "Short",
+    "label": "Watch the Short for Genesis 12:1–4"
+   }
+  },
+  {
+   "id": "jhn-thomas",
+   "question": "Which disciple said, “Unless I see in his hands the print of the nails ... I will not believe”?",
+   "options": [
+    "Matthew",
+    "Peter",
+    "Philip",
+    "Thomas"
+   ],
+   "answerIndex": 3,
+   "ref": "John 20:24–25",
+   "text": "But Thomas, one of the twelve, called Didymus, wasn’t with them when Jesus came. The other disciples therefore said to him, “We have seen the Lord!” But he said to them, “Unless I see in his hands the print of the nails, put my finger into the print of the nails, and put my hand into his side, I will not believe.”",
+   "video": {
+    "url": "https://youtube.com/shorts/FVraGq2sYuI",
+    "kind": "Short",
+    "label": "Watch the Short for John 20:24–29"
+   }
+  },
+  {
+   "id": "exo-bush",
+   "question": "What did Moses see about the bush in the flame of fire?",
+   "options": [
+    "It grew very tall",
+    "It spoke his name",
+    "It turned to gold",
+    "It burned, but was not consumed"
+   ],
+   "answerIndex": 3,
+   "ref": "Exodus 3:2",
+   "text": "The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.",
+   "video": {
+    "url": "https://youtube.com/shorts/rgQCL39cJxU",
+    "kind": "Short",
+    "label": "Watch the Short for Exodus 3:1–4"
+   }
+  },
+  {
+   "id": "gen-serpent",
+   "question": "Which creature does Genesis say was more subtle than any animal of the field?",
+   "options": [
+    "The lion",
+    "The serpent",
+    "The fox",
+    "The raven"
+   ],
+   "answerIndex": 1,
+   "ref": "Genesis 3:1",
+   "text": "Now the serpent was more subtle than any animal of the field which the LORD God had made. He said to the woman, “Has God really said, ‘You shall not eat of any tree of the garden’?”",
+   "video": {
+    "url": "https://youtube.com/shorts/vZ4V3LjQx_o",
+    "kind": "Short",
+    "label": "Watch the Short for Genesis 3:1–5"
+   }
+  },
+  {
+   "id": "jos-wall",
+   "question": "What fell down flat when the people shouted and the priests blew the trumpets?",
+   "options": [
+    "The tower",
+    "The gate",
+    "The temple",
+    "The wall"
+   ],
+   "answerIndex": 3,
+   "ref": "Joshua 6:20",
+   "text": "So the people shouted and the priests blew the trumpets. When the people heard the sound of the trumpet, the people shouted with a great shout, and the wall fell down flat, so that the people went up into the city, every man straight in front of him, and they took the city.",
+   "video": null
+  },
+  {
+   "id": "mat-fishers",
+   "question": "What did Jesus say he would make Simon and Andrew?",
+   "options": [
+    "Builders of houses",
+    "Shepherds of sheep",
+    "Keepers of the temple",
+    "Fishers for men"
+   ],
+   "answerIndex": 3,
+   "ref": "Matthew 4:18–19",
+   "text": "Walking by the sea of Galilee, he saw two brothers: Simon, who is called Peter, and Andrew, his brother, casting a net into the sea; for they were fishermen. He said to them, “Come after me, and I will make you fishers for men.”",
+   "video": {
+    "url": "/books/matthew/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Matthew"
+   }
+  },
+  {
+   "id": "mat-light",
+   "question": "What did Jesus say his listeners are?",
+   "options": [
+    "The light of the world",
+    "The salt of the sea",
+    "The shepherds of the flock",
+    "The roots of the tree"
+   ],
+   "answerIndex": 0,
+   "ref": "Matthew 5:14",
+   "text": "“You are the light of the world. A city located on a hill can’t be hidden.",
+   "video": {
+    "url": "/books/matthew/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Matthew"
+   }
+  },
+  {
+   "id": "jhn-love",
+   "question": "What new commandment did Jesus give his disciples in John 13:34?",
+   "options": [
+    "That you build a temple",
+    "That you go to Jerusalem",
+    "That you fast each week",
+    "That you love one another"
+   ],
+   "answerIndex": 3,
+   "ref": "John 13:34",
+   "text": "A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another.",
+   "video": {
+    "url": "https://youtube.com/shorts/8NGD_uK9v2k",
+    "kind": "Short",
+    "label": "Watch the Short for John 13:31–35"
+   }
+  },
+  {
+   "id": "mat-knock",
+   "question": "“Ask, and it will be given you. Seek, and you will find. ...” What comes next?",
+   "options": [
+    "Give, and it will be returned",
+    "Pray, and it will be done",
+    "Wait, and it will come to you",
+    "Knock, and it will be opened for you"
+   ],
+   "answerIndex": 3,
+   "ref": "Matthew 7:7",
+   "text": "“Ask, and it will be given you. Seek, and you will find. Knock, and it will be opened for you.",
+   "video": {
+    "url": "/books/matthew/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Matthew"
+   }
+  },
+  {
+   "id": "gen-ram",
+   "question": "What did Abraham see caught in the thicket by its horns?",
+   "options": [
+    "A goat",
+    "A lamb",
+    "A deer",
+    "A ram"
+   ],
+   "answerIndex": 3,
+   "ref": "Genesis 22:13",
+   "text": "Abraham lifted up his eyes, and looked, and saw that behind him was a ram caught in the thicket by his horns. Abraham went and took the ram, and offered him up for a burnt offering instead of his son.",
+   "video": {
+    "url": "https://youtube.com/shorts/InhNv-PeYjA",
+    "kind": "Short",
+    "label": "Watch the Short for Genesis 22:10–14"
+   }
+  },
+  {
+   "id": "gen-rib",
+   "question": "What did the LORD God use to make a woman?",
+   "options": [
+    "Dust from the garden",
+    "A handful of clay",
+    "A breath of wind",
+    "A rib he had taken from the man"
+   ],
+   "answerIndex": 3,
+   "ref": "Genesis 2:22",
+   "text": "The LORD God made a woman from the rib which he had taken from the man, and brought her to the man.",
+   "video": {
+    "url": "https://youtu.be/P4Pv-9XiHW4",
+    "kind": "Long reading",
+    "label": "Watch the full reading of Genesis 1–3"
+   }
+  },
+  {
+   "id": "gen-tunic",
+   "question": "What did Israel make for Joseph, because he loved him more than all his children?",
+   "options": [
+    "A tunic of many colors",
+    "A shepherd’s staff",
+    "A woolen tent",
+    "A golden ring"
+   ],
+   "answerIndex": 0,
+   "ref": "Genesis 37:3",
+   "text": "Now Israel loved Joseph more than all his children, because he was the son of his old age, and he made him a tunic of many colors.",
+   "video": {
+    "url": "/books/genesis/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Genesis"
+   }
+  },
+  {
+   "id": "pro-trust",
+   "question": "Proverbs 3:5 says, “don’t lean on” what?",
+   "options": [
+    "Your own understanding",
+    "Your strength",
+    "Your riches",
+    "Your friends"
+   ],
+   "answerIndex": 0,
+   "ref": "Proverbs 3:5",
+   "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding.",
+   "video": {
+    "url": "/books/proverbs/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Proverbs"
+   }
+  },
+  {
+   "id": "jhn-word",
+   "question": "“In the beginning was the ..., and the ... was with God.” What fills the blank?",
+   "options": [
+    "Spirit",
+    "Word",
+    "Truth",
+    "Light"
+   ],
+   "answerIndex": 1,
+   "ref": "John 1:1",
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+   "video": {
+    "url": "https://youtube.com/shorts/EPrtVZOEGdI",
+    "kind": "Short",
+    "label": "Watch the Short for John 1:1–5"
+   }
+  },
+  {
+   "id": "mat-star",
+   "question": "What did the wise men say they saw in the east?",
+   "options": [
+    "A rainbow",
+    "A great fire",
+    "A bright cloud",
+    "His star"
+   ],
+   "answerIndex": 3,
+   "ref": "Matthew 2:1–2",
+   "text": "Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying, “Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”",
+   "video": {
+    "url": "https://youtube.com/shorts/7ftzu-Ex70Y",
+    "kind": "Short",
+    "label": "Watch the Short for Matthew 2:1–12"
+   }
+  },
+  {
+   "id": "deu-might",
+   "question": "“You shall love the LORD your God with all your heart, with all your soul, and with all your ...”",
+   "options": [
+    "Days",
+    "Mind",
+    "Might",
+    "Strength of arm"
+   ],
+   "answerIndex": 2,
+   "ref": "Deuteronomy 6:5",
+   "text": "You shall love the LORD your God with all your heart, with all your soul, and with all your might.",
+   "video": {
+    "url": "/books/deuteronomy/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Deuteronomy"
+   }
+  },
+  {
+   "id": "psa-shepherd",
+   "question": "In Psalm 23:1, who is the LORD said to be?",
+   "options": [
+    "My teacher",
+    "My judge",
+    "My neighbor",
+    "My shepherd"
+   ],
+   "answerIndex": 3,
+   "ref": "Psalm 23:1",
+   "text": "The LORD is my shepherd; I shall lack nothing.",
+   "video": {
+    "url": "https://youtube.com/shorts/rIZIa-aOM6Q",
+    "kind": "Short",
+    "label": "Watch the Short for Psalm 23:1–6"
+   }
+  },
+  {
+   "id": "luk-golden",
+   "question": "In Luke 6:31, how are we told to treat people?",
+   "options": [
+    "As they have treated you",
+    "As the law requires",
+    "As little as possible",
+    "As you would like people to treat you"
+   ],
+   "answerIndex": 3,
+   "ref": "Luke 6:31",
+   "text": "“As you would like people to do to you, do exactly so to them.",
+   "video": {
+    "url": "/books/luke/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Luke"
+   }
+  },
+  {
+   "id": "isa-send",
+   "question": "When the Lord asked, “Whom shall I send?” what did Isaiah say?",
+   "options": [
+    "I am not able.",
+    "Send my brother.",
+    "Let me think about it.",
+    "Here I am. Send me!"
+   ],
+   "answerIndex": 3,
+   "ref": "Isaiah 6:8",
+   "text": "I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”",
+   "video": null
+  },
+  {
+   "id": "mat-gifts",
+   "question": "Which gifts did the wise men offer to the young child?",
+   "options": [
+    "Gold, bread, and wine",
+    "Gold, frankincense, and myrrh",
+    "Silver, wheat, and oil",
+    "Spices, cloth, and salt"
+   ],
+   "answerIndex": 1,
+   "ref": "Matthew 2:11",
+   "text": "They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him. Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh.",
+   "video": {
+    "url": "https://youtube.com/shorts/7ftzu-Ex70Y",
+    "kind": "Short",
+    "label": "Watch the Short for Matthew 2:1–12"
+   }
+  },
+  {
+   "id": "1co-greatest",
+   "question": "“Faith, hope, and love remain—these three.” Which is the greatest of these?",
+   "options": [
+    "Faith",
+    "Hope",
+    "They are all equal",
+    "Love"
+   ],
+   "answerIndex": 3,
+   "ref": "1 Corinthians 13:13",
+   "text": "But now faith, hope, and love remain—these three. The greatest of these is love.",
+   "video": null
+  },
+  {
+   "id": "mrk-calm",
+   "question": "What did Jesus say to the sea when he rebuked the wind?",
+   "options": [
+    "Peace! Be still!",
+    "Go back!",
+    "Rise up!",
+    "Be calm, my friends."
+   ],
+   "answerIndex": 0,
+   "ref": "Mark 4:39",
+   "text": "He awoke and rebuked the wind, and said to the sea, “Peace! Be still!” The wind ceased and there was a great calm.",
+   "video": null
+  },
+  {
+   "id": "1sa-heart",
+   "question": "According to 1 Samuel 16:7, what does the LORD look at?",
+   "options": [
+    "The face",
+    "The height",
+    "The heart",
+    "The clothing"
+   ],
+   "answerIndex": 2,
+   "ref": "1 Samuel 16:7",
+   "text": "But the LORD said to Samuel, “Don’t look on his face, or on the height of his stature, because I have rejected him; for I don’t see as man sees. For man looks at the outward appearance, but the LORD looks at the heart.”",
+   "video": null
+  },
+  {
+   "id": "lev-neighbor",
+   "question": "Whom are you to love as yourself, in Leviticus 19:18?",
+   "options": [
+    "Your enemy",
+    "Your neighbor",
+    "Your teacher",
+    "Your king"
+   ],
+   "answerIndex": 1,
+   "ref": "Leviticus 19:18",
+   "text": "“‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am the LORD.",
+   "video": {
+    "url": "https://youtube.com/shorts/wmLhg1ExOuE",
+    "kind": "Short",
+    "label": "Watch the Short for Leviticus 19:17–18"
+   }
+  },
+  {
+   "id": "exo-basket",
+   "question": "What did Moses’ mother put him in when she could no longer hide him?",
+   "options": [
+    "A papyrus basket",
+    "A woven blanket",
+    "A clay jar",
+    "A wooden boat"
+   ],
+   "answerIndex": 0,
+   "ref": "Exodus 2:3",
+   "text": "When she could no longer hide him, she took a papyrus basket for him, and coated it with tar and with pitch. She put the child in it, and laid it in the reeds by the river’s bank.",
+   "video": {
+    "url": "https://youtube.com/shorts/lQjLrBLRGdM",
+    "kind": "Short",
+    "label": "Watch the Short for Exodus 2:1–10"
+   }
+  },
+  {
+   "id": "mat-peter-water",
+   "question": "Who stepped down from the boat and walked on the waters to come to Jesus?",
+   "options": [
+    "Thomas",
+    "Andrew",
+    "Peter",
+    "John"
+   ],
+   "answerIndex": 2,
+   "ref": "Matthew 14:28–29",
+   "text": "Peter answered him and said, “Lord, if it is you, command me to come to you on the waters.” He said, “Come!” Peter stepped down from the boat and walked on the waters to come to Jesus.",
+   "video": {
+    "url": "https://youtube.com/shorts/c6dFts3hgMA",
+    "kind": "Short",
+    "label": "Watch the Short for Matthew 14:22–33"
+   }
+  },
+  {
+   "id": "est-time",
+   "question": "What does Mordecai say Esther may have come to the kingdom for?",
+   "options": [
+    "For a season of peace",
+    "For the king’s army",
+    "For her family’s sake",
+    "For such a time as this"
+   ],
+   "answerIndex": 3,
+   "ref": "Esther 4:13–14",
+   "text": "Then Mordecai asked them to return this answer to Esther: “Don’t think to yourself that you will escape in the king’s house any more than all the Jews. For if you remain silent now, then relief and deliverance will come to the Jews from another place, but you and your father’s house will perish. Who knows if you haven’t come to the kingdom for such a time as this?”",
+   "video": null
+  },
+  {
+   "id": "num-donkey",
+   "question": "Which animal did the LORD open the mouth of, so it spoke to Balaam?",
+   "options": [
+    "A donkey",
+    "A horse",
+    "An ox",
+    "A camel"
+   ],
+   "answerIndex": 0,
+   "ref": "Numbers 22:28",
+   "text": "The LORD opened the mouth of the donkey, and she said to Balaam, “What have I done to you, that you have struck me these three times?”",
+   "video": {
+    "url": "/books/numbers/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Numbers"
+   }
+  },
+  {
+   "id": "rut-people",
+   "question": "Ruth said, “Your people will be my people, and your God ...”",
+   "options": [
+    "My shepherd",
+    "My God",
+    "My rock",
+    "My king"
+   ],
+   "answerIndex": 1,
+   "ref": "Ruth 1:16",
+   "text": "Ruth said, “Don’t urge me to leave you, and to return from following you, for where you go, I will go; and where you stay, I will stay. Your people will be my people, and your God my God.",
+   "video": {
+    "url": "https://youtube.com/shorts/Frw3agZybkw",
+    "kind": "Short",
+    "label": "Watch the Short for Ruth 1:16–17"
+   }
+  },
+  {
+   "id": "jhn-loaves",
+   "question": "How many barley loaves and fish did the boy have?",
+   "options": [
+    "Two loaves and five fish",
+    "Five barley loaves and two fish",
+    "Twelve loaves and three fish",
+    "Seven loaves and a few fish"
+   ],
+   "answerIndex": 1,
+   "ref": "John 6:9",
+   "text": "“There is a boy here who has five barley loaves and two fish, but what are these among so many?”",
+   "video": {
+    "url": "https://youtube.com/shorts/MFCk5PuOoM4",
+    "kind": "Short",
+    "label": "Watch the Short for John 6:1–9"
+   }
+  },
+  {
+   "id": "1ki-heart",
+   "question": "In 1 Kings 3:9, what does the king ask the LORD to give his servant, to judge the people?",
+   "options": [
+    "An understanding heart",
+    "Great riches",
+    "A long life",
+    "A strong army"
+   ],
+   "answerIndex": 0,
+   "ref": "1 Kings 3:9",
+   "text": "Give your servant therefore an understanding heart to judge your people, that I may discern between good and evil; for who is able to judge this great people of yours?”",
+   "video": null
+  },
+  {
+   "id": "rev-door",
+   "question": "In Revelation 3:20, where does the speaker stand and knock?",
+   "options": [
+    "At the door",
+    "At the window",
+    "At the gate",
+    "At the wall"
+   ],
+   "answerIndex": 0,
+   "ref": "Revelation 3:20",
+   "text": "Behold, I stand at the door and knock. If anyone hears my voice and opens the door, then I will come in to him and will dine with him, and he with me.",
+   "video": {
+    "url": "https://youtube.com/shorts/Trud5U5UX08",
+    "kind": "Short",
+    "label": "Watch the Short for Revelation 3:20–22"
+   }
+  },
+  {
+   "id": "mat-birds",
+   "question": "What does Jesus tell people to look at, saying they don’t sow, reap, or gather into barns?",
+   "options": [
+    "The sheep of the hills",
+    "The lilies of the field",
+    "The birds of the sky",
+    "The fish of the sea"
+   ],
+   "answerIndex": 2,
+   "ref": "Matthew 6:26",
+   "text": "See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they?",
+   "video": {
+    "url": "/books/matthew/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Matthew"
+   }
+  },
+  {
+   "id": "isa-eagles",
+   "question": "Isaiah 40:31 says those who wait for the LORD will mount up with what?",
+   "options": [
+    "Shields of bronze",
+    "Wings like eagles",
+    "Ladders of gold",
+    "Horses of fire"
+   ],
+   "answerIndex": 1,
+   "ref": "Isaiah 40:31",
+   "text": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+   "video": null
+  },
+  {
+   "id": "gen-cain",
+   "question": "When the LORD asked Cain where Abel was, what did Cain say?",
+   "options": [
+    "He has gone to the city.",
+    "He is in the field.",
+    "I will go and find him.",
+    "Am I my brother’s keeper?"
+   ],
+   "answerIndex": 3,
+   "ref": "Genesis 4:9",
+   "text": "The LORD said to Cain, “Where is Abel, your brother?” He said, “I don’t know. Am I my brother’s keeper?”",
+   "video": {
+    "url": "/books/genesis/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Genesis"
+   }
+  },
+  {
+   "id": "rev-tear",
+   "question": "What does Revelation 21:4 say God will wipe away from their eyes?",
+   "options": [
+    "All darkness",
+    "The dust",
+    "Every tear",
+    "Every sorrow"
+   ],
+   "answerIndex": 2,
+   "ref": "Revelation 21:4",
+   "text": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more. The first things have passed away.”",
+   "video": {
+    "url": "https://youtube.com/shorts/HaT9rmAhG5k",
+    "kind": "Short",
+    "label": "Watch the Short for Revelation 21:1–4"
+   }
+  },
+  {
+   "id": "heb-faith",
+   "question": "Hebrews 11:1 says faith is assurance of what?",
+   "options": [
+    "Things seen",
+    "Things hoped for",
+    "Things owned",
+    "Things taught"
+   ],
+   "answerIndex": 1,
+   "ref": "Hebrews 11:1",
+   "text": "Now faith is assurance of things hoped for, proof of things not seen.",
+   "video": null
+  },
+  {
+   "id": "gen-babel",
+   "question": "In Genesis 11:4, the people said, “Come, let’s build ourselves ...” what?",
+   "options": [
+    "A city and a tower",
+    "A house and a garden",
+    "A temple and an altar",
+    "A wall and a gate"
+   ],
+   "answerIndex": 0,
+   "ref": "Genesis 11:4",
+   "text": "They said, “Come, let’s build ourselves a city, and a tower whose top reaches to the sky, and let’s make a name for ourselves, lest we be scattered abroad on the surface of the whole earth.”",
+   "video": {
+    "url": "/books/genesis/",
+    "kind": "Full Book",
+    "label": "Watch the complete book of Genesis"
+   }
+  }
+ ]
+}
