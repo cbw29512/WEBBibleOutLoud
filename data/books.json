@@ -3104,6 +3104,38 @@
      "label": "1 Thessalonians Chapter 5"
     }
    ]
+  },
+  {
+   "bibleBook": "Ephesians",
+   "slug": "ephesians",
+   "videoId": "h-Z_VljJ_Qc",
+   "summary": "The full book of Ephesians is Paul's letter about every spiritual blessing in Christ and salvation by grace through faith. It calls the church to unity and new life, and ends with putting on the whole armor of God.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Ephesians Chapter 1"
+    },
+    {
+     "t": 196,
+     "label": "Ephesians Chapter 2"
+    },
+    {
+     "t": 375,
+     "label": "Ephesians Chapter 3"
+    },
+    {
+     "t": 543,
+     "label": "Ephesians Chapter 4"
+    },
+    {
+     "t": 799,
+     "label": "Ephesians Chapter 5"
+    },
+    {
+     "t": 1049,
+     "label": "Ephesians Chapter 6"
+    }
+   ]
   }
  ]
 }
