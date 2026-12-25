@@ -3076,6 +3076,34 @@
    "videoId": "K5fybjJ8xt4",
    "summary": "The full book of 3 John is a short letter to Gaius, praising his faithfulness and hospitality to traveling teachers, and warning about Diotrephes.",
    "chapters": []
+  },
+  {
+   "bibleBook": "1 Thessalonians",
+   "slug": "1-thessalonians",
+   "videoId": "qj29h0t8DZY",
+   "summary": "The full book of 1 Thessalonians is Paul's warm letter to a young church that had turned to God from idols. He encourages them about believers who have died and the Lord's return, and calls them to rejoice always and pray without ceasing.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "1 Thessalonians Chapter 1"
+    },
+    {
+     "t": 97,
+     "label": "1 Thessalonians Chapter 2"
+    },
+    {
+     "t": 290,
+     "label": "1 Thessalonians Chapter 3"
+    },
+    {
+     "t": 408,
+     "label": "1 Thessalonians Chapter 4"
+    },
+    {
+     "t": 567,
+     "label": "1 Thessalonians Chapter 5"
+    }
+   ]
   }
  ]
 }
