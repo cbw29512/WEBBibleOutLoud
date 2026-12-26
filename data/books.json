@@ -3260,6 +3260,31 @@
      "label": "1 Chronicles Chapter 29"
     }
    ]
+  },
+  {
+   "bibleBook": "2 Timothy",
+   "slug": "2-timothy",
+   "videoId": "laQSNLSuPbA",
+   "summary": "The full book of 2 Timothy is Paul's last letter, written from prison to Timothy, urging him to guard the Good News and not be ashamed. It teaches that all Scripture is God-breathed and ends with Paul having finished the race and kept the faith.",
+   "durationSeconds": 731,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "2 Timothy Chapter 1"
+    },
+    {
+     "t": 165,
+     "label": "2 Timothy Chapter 2"
+    },
+    {
+     "t": 381,
+     "label": "2 Timothy Chapter 3"
+    },
+    {
+     "t": 529,
+     "label": "2 Timothy Chapter 4"
+    }
+   ]
   }
  ]
 }
