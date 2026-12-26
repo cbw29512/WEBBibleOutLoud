@@ -2711,6 +2711,26 @@
       "chapter": 1,
       "verse": 1,
       "scope": "book"
+    },
+    {
+      "title": "1 John for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/BEQhUq8MBbo",
+      "type": "long",
+      "publishedAt": "2026-12-26T22:00:14Z",
+      "bibleBook": "1 John",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Genesis 4 — Cain and Abel | Audio Bible With Text, Every Verse (WEB, No Music)",
+      "url": "https://youtu.be/X30v8zM6xao",
+      "type": "long",
+      "publishedAt": "2026-12-26T20:00:13Z",
+      "bibleBook": "Genesis",
+      "chapter": 4,
+      "verse": 1,
+      "scope": "passage"
     }
   ],
   "storyCollectionNote": "The curated stories currently have video coverage from the Gospel of John only. This is not a claim that other biblical stories have no available text."
