@@ -3285,6 +3285,34 @@
      "label": "2 Timothy Chapter 4"
     }
    ]
+  },
+  {
+   "bibleBook": "1 John",
+   "slug": "1-john",
+   "videoId": "IVAP9JLYoIE",
+   "summary": "The full book of 1 John calls believers to walk in the light, love one another, and know that they have eternal life. It teaches that God is love.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "1 John Chapter 1"
+    },
+    {
+     "t": 92,
+     "label": "1 John Chapter 2"
+    },
+    {
+     "t": 374,
+     "label": "1 John Chapter 3"
+    },
+    {
+     "t": 587,
+     "label": "1 John Chapter 4"
+    },
+    {
+     "t": 778,
+     "label": "1 John Chapter 5"
+    }
+   ]
   }
  ]
 }
