@@ -4599,6 +4599,82 @@
    "book": "Proverbs"
   },
   {
+   "id": "short-proverbs-8-22-36",
+   "title": "Proverbs 8:22–36",
+   "blurb": "Wisdom Beside the Creator",
+   "passage": "Proverbs 8:22–36",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/dubbvVLJWPU",
+     "label": "Watch the Short for Proverbs 8:22–36"
+    },
+    {
+     "url": "/books/proverbs/",
+     "label": "Watch the complete book of Proverbs"
+    }
+   ],
+   "questions": [
+    {
+     "id": "proverbs-8-22-36-q1",
+     "question": "When did the LORD possess wisdom?",
+     "options": [
+      "after the earth was finished",
+      "in the beginning of his work, before his deeds of old",
+      "when Israel came out of Egypt",
+      "when the temple was built"
+     ],
+     "answerIndex": 1,
+     "ref": "Proverbs 8:22",
+     "text": "The LORD possessed me in the beginning of his work, before his deeds of old."
+    },
+    {
+     "id": "proverbs-8-22-36-q2",
+     "question": "What was wisdom by the LORD's side?",
+     "options": [
+      "a king",
+      "a messenger",
+      "the craftsman",
+      "a priest"
+     ],
+     "answerIndex": 2,
+     "ref": "Proverbs 8:30",
+     "text": "then I was the craftsman by his side. I was a delight day by day, always rejoicing before him,"
+    },
+    {
+     "id": "proverbs-8-22-36-q3",
+     "question": "What does whoever finds wisdom find?",
+     "options": [
+      "life",
+      "riches only",
+      "a throne",
+      "rest from work"
+     ],
+     "answerIndex": 0,
+     "ref": "Proverbs 8:35",
+     "text": "For whoever finds me finds life, and will obtain favor from the LORD."
+    },
+    {
+     "id": "proverbs-8-22-36-q4",
+     "question": "What do all those who hate wisdom love?",
+     "options": [
+      "sleep",
+      "death",
+      "the sea",
+      "silver"
+     ],
+     "answerIndex": 1,
+     "ref": "Proverbs 8:36",
+     "text": "But he who sins against me wrongs his own soul. All those who hate me love death."
+    }
+   ],
+   "backLabel": "More Short quizzes",
+   "backUrl": "/learn/shorts/",
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "slug": "proverbs-8-22-36",
+   "book": "Proverbs",
+   "videoId": "dubbvVLJWPU"
+  },
+  {
    "id": "short-ecclesiastes-3-1-15",
    "title": "Ecclesiastes 3:1–15",
    "blurb": "A Time for Everything",
