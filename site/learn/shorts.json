@@ -633,6 +633,82 @@
    "book": "Exodus"
   },
   {
+   "id": "short-exodus-3-5-12",
+   "title": "Exodus 3:5–12",
+   "blurb": "Moses at the Burning Bush",
+   "passage": "Exodus 3:5–12",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/6N84yLONhpc",
+     "label": "Watch the Short for Exodus 3:5–12"
+    },
+    {
+     "url": "/books/exodus/",
+     "label": "Watch the complete book of Exodus"
+    }
+   ],
+   "questions": [
+    {
+     "id": "exodus-3-5-12-q1",
+     "question": "Why should Moses take off his sandals?",
+     "options": [
+      "the ground is burning hot",
+      "the mountain belongs to Pharaoh",
+      "the place you are standing on is holy ground",
+      "the journey is nearly over"
+     ],
+     "answerIndex": 2,
+     "ref": "Exodus 3:5",
+     "text": "He said, “Don’t come close. Take off your sandals, for the place you are standing on is holy ground.”"
+    },
+    {
+     "id": "exodus-3-5-12-q2",
+     "question": "Why did Moses hide his face?",
+     "options": [
+      "he was ashamed of his past",
+      "the wind blew dust around him",
+      "the light was too bright",
+      "he was afraid to look at God"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 3:6",
+     "text": "Moreover he said, “I am the God of your father, the God of Abraham, the God of Isaac, and the God of Jacob.” Moses hid his face because he was afraid to look at God."
+    },
+    {
+     "id": "exodus-3-5-12-q3",
+     "question": "To what kind of land did God say he would bring his people?",
+     "options": [
+      "a land of tall cedars",
+      "a land of quiet rivers",
+      "a land flowing with milk and honey",
+      "a land of great cities"
+     ],
+     "answerIndex": 2,
+     "ref": "Exodus 3:8",
+     "text": "I have come down to deliver them out of the hand of the Egyptians, and to bring them up out of that land to a good and large land, to a land flowing with milk and honey; to the place of the Canaanite, the Hittite, the Amorite, the Perizzite, the Hivite, and the Jebusite."
+    },
+    {
+     "id": "exodus-3-5-12-q4",
+     "question": "What did Moses ask God?",
+     "options": [
+      "Why should I leave this mountain",
+      "When will the people be free",
+      "How shall I speak to the elders",
+      "Who am I, that I should go to Pharaoh"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 3:11",
+     "text": "Moses said to God, “Who am I, that I should go to Pharaoh, and that I should bring the children of Israel out of Egypt?”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "6N84yLONhpc",
+   "slug": "exodus-3-5-12",
+   "book": "Exodus"
+  },
+  {
    "id": "short-exodus-3-13-15",
    "title": "Exodus 3:13–15",
    "blurb": "Questions from this reading in the World English Bible.",
@@ -693,6 +769,234 @@
    "backLabel": "More Short quizzes",
    "videoId": "WblH6Oqr5Qk",
    "slug": "exodus-3-13-15",
+   "book": "Exodus"
+  },
+  {
+   "id": "short-exodus-5-1-9",
+   "title": "Exodus 5:1–9",
+   "blurb": "Let My People Go",
+   "passage": "Exodus 5:1–9",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/4pV0Aj_gBEA",
+     "label": "Watch the Short for Exodus 5:1–9"
+    },
+    {
+     "url": "/books/exodus/",
+     "label": "Watch the complete book of Exodus"
+    }
+   ],
+   "questions": [
+    {
+     "id": "exodus-5-1-9-q1",
+     "question": "What did Moses and Aaron say to Pharaoh?",
+     "options": [
+      "Let us go to the mountain",
+      "Let Israel serve the LORD",
+      "Let the people rest",
+      "Let my people go"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 5:1",
+     "text": "Afterward Moses and Aaron came, and said to Pharaoh, “This is what the LORD, the God of Israel, says, ‘Let my people go, that they may hold a feast to me in the wilderness.’”"
+    },
+    {
+     "id": "exodus-5-1-9-q2",
+     "question": "What did Pharaoh say about the LORD?",
+     "options": [
+      "I will obey the LORD",
+      "Who is Moses to speak for the LORD",
+      "I don’t know the LORD",
+      "I fear the LORD"
+     ],
+     "answerIndex": 2,
+     "ref": "Exodus 5:2",
+     "text": "Pharaoh said, “Who is the LORD, that I should listen to his voice to let Israel go? I don’t know the LORD, and moreover I will not let Israel go.”"
+    },
+    {
+     "id": "exodus-5-1-9-q3",
+     "question": "How many days’ journey into the wilderness did they ask to go?",
+     "options": [
+      "three days’ journey",
+      "two days’ journey",
+      "seven days’ journey",
+      "five days’ journey"
+     ],
+     "answerIndex": 0,
+     "ref": "Exodus 5:3",
+     "text": "They said, “The God of the Hebrews has met with us. Please let us go three days’ journey into the wilderness, and sacrifice to the LORD, our God, lest he fall on us with pestilence, or with the sword.”"
+    },
+    {
+     "id": "exodus-5-1-9-q4",
+     "question": "What did Pharaoh say they should no longer give the people?",
+     "options": [
+      "straw to make brick",
+      "water to drink",
+      "bread to eat",
+      "tools to work"
+     ],
+     "answerIndex": 0,
+     "ref": "Exodus 5:7",
+     "text": "“You shall no longer give the people straw to make brick, as before. Let them go and gather straw for themselves."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "4pV0Aj_gBEA",
+   "slug": "exodus-5-1-9",
+   "book": "Exodus"
+  },
+  {
+   "id": "short-exodus-7-14-24",
+   "title": "Exodus 7:14–24",
+   "blurb": "The Nile Turned to Blood",
+   "passage": "Exodus 7:14–24",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/enOjbuseDm4",
+     "label": "Watch the Short for Exodus 7:14–24"
+    },
+    {
+     "url": "/books/exodus/",
+     "label": "Watch the complete book of Exodus"
+    }
+   ],
+   "questions": [
+    {
+     "id": "exodus-7-14-24-q1",
+     "question": "What did the LORD say about Pharaoh’s heart?",
+     "options": [
+      "Pharaoh’s heart is afraid",
+      "Pharaoh’s heart is stubborn",
+      "Pharaoh’s heart is cold",
+      "Pharaoh’s heart is proud"
+     ],
+     "answerIndex": 1,
+     "ref": "Exodus 7:14",
+     "text": "The LORD said to Moses, “Pharaoh’s heart is stubborn. He refuses to let the people go."
+    },
+    {
+     "id": "exodus-7-14-24-q2",
+     "question": "Where was Moses to stand to meet Pharaoh in the morning?",
+     "options": [
+      "at the palace gate",
+      "by the river’s bank",
+      "beside the city wall",
+      "on the mountain"
+     ],
+     "answerIndex": 1,
+     "ref": "Exodus 7:15",
+     "text": "Go to Pharaoh in the morning. Behold, he is going out to the water. You shall stand by the river’s bank to meet him. You shall take the rod which was turned to a serpent in your hand."
+    },
+    {
+     "id": "exodus-7-14-24-q3",
+     "question": "Into what were the waters in the river turned?",
+     "options": [
+      "salt",
+      "mud",
+      "wine",
+      "blood"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 7:20",
+     "text": "Moses and Aaron did so, as the LORD commanded; and he lifted up the rod, and struck the waters that were in the river, in the sight of Pharaoh, and in the sight of his servants; and all the waters that were in the river were turned to blood."
+    },
+    {
+     "id": "exodus-7-14-24-q4",
+     "question": "Who did the same thing with their enchantments?",
+     "options": [
+      "The servants of Pharaoh",
+      "The elders of Egypt",
+      "The magicians of Egypt",
+      "The priests of Egypt"
+     ],
+     "answerIndex": 2,
+     "ref": "Exodus 7:22",
+     "text": "The magicians of Egypt did the same thing with their enchantments. So Pharaoh’s heart was hardened, and he didn’t listen to them, as the LORD had spoken."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "enOjbuseDm4",
+   "slug": "exodus-7-14-24",
+   "book": "Exodus"
+  },
+  {
+   "id": "short-exodus-12-1-14",
+   "title": "Exodus 12:1–14",
+   "blurb": "The Passover Lamb",
+   "passage": "Exodus 12:1–14",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/fsCojQFLf7Y",
+     "label": "Watch the Short for Exodus 12:1–14"
+    },
+    {
+     "url": "/books/exodus/",
+     "label": "Watch the complete book of Exodus"
+    }
+   ],
+   "questions": [
+    {
+     "id": "exodus-12-1-14-q1",
+     "question": "On which day of the month shall every man take a lamb?",
+     "options": [
+      "the first day",
+      "the tenth day",
+      "the fifth day",
+      "the seventh day"
+     ],
+     "answerIndex": 1,
+     "ref": "Exodus 12:3",
+     "text": "Speak to all the congregation of Israel, saying, ‘On the tenth day of this month, they shall take to them every man a lamb, according to their fathers’ houses, a lamb for a household;"
+    },
+    {
+     "id": "exodus-12-1-14-q2",
+     "question": "What kind of lamb shall it be?",
+     "options": [
+      "a lamb from the flock of the priest",
+      "without defect, a female a year old",
+      "without defect, a male a year old",
+      "a young male two years old"
+     ],
+     "answerIndex": 2,
+     "ref": "Exodus 12:5",
+     "text": "Your lamb shall be without defect, a male a year old. You shall take it from the sheep or from the goats."
+    },
+    {
+     "id": "exodus-12-1-14-q3",
+     "question": "Where shall they put some of the blood?",
+     "options": [
+      "on the altar and on the table",
+      "on the threshold and on the floor",
+      "on the walls of the house",
+      "on the two door posts and on the lintel"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 12:7",
+     "text": "They shall take some of the blood, and put it on the two door posts and on the lintel, on the houses in which they shall eat it."
+    },
+    {
+     "id": "exodus-12-1-14-q4",
+     "question": "What shall the blood be to them on the houses where they are?",
+     "options": [
+      "a token",
+      "a seal",
+      "a sign of the covenant",
+      "a covering"
+     ],
+     "answerIndex": 0,
+     "ref": "Exodus 12:13",
+     "text": "The blood shall be to you for a token on the houses where you are. When I see the blood, I will pass over you, and no plague will be on you to destroy you when I strike the land of Egypt."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "fsCojQFLf7Y",
+   "slug": "exodus-12-1-14",
    "book": "Exodus"
   },
   {
@@ -898,6 +1202,158 @@
    "book": "Exodus"
   },
   {
+   "id": "short-exodus-16-1-15",
+   "title": "Exodus 16:1–15",
+   "blurb": "Bread From Heaven",
+   "passage": "Exodus 16:1–15",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/-F5FGWbx2Cs",
+     "label": "Watch the Short for Exodus 16:1–15"
+    },
+    {
+     "url": "/books/exodus/",
+     "label": "Watch the complete book of Exodus"
+    }
+   ],
+   "questions": [
+    {
+     "id": "exodus-16-1-15-q1",
+     "question": "Into which wilderness did the children of Israel come?",
+     "options": [
+      "the wilderness of Sin",
+      "the wilderness of Kadesh",
+      "the wilderness of Paran",
+      "the wilderness of Shur"
+     ],
+     "answerIndex": 0,
+     "ref": "Exodus 16:1",
+     "text": "They took their journey from Elim, and all the congregation of the children of Israel came to the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departing out of the land of Egypt."
+    },
+    {
+     "id": "exodus-16-1-15-q2",
+     "question": "What did the LORD say he would rain from the sky for the people?",
+     "options": [
+      "manna",
+      "water",
+      "oil",
+      "bread"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 16:4",
+     "text": "Then the LORD said to Moses, “Behold, I will rain bread from the sky for you, and the people shall go out and gather a day’s portion every day, that I may test them, whether they will walk in my law or not."
+    },
+    {
+     "id": "exodus-16-1-15-q3",
+     "question": "On which day shall they gather twice as much as they gather daily?",
+     "options": [
+      "the fifth day",
+      "the sixth day",
+      "the third day",
+      "the tenth day"
+     ],
+     "answerIndex": 1,
+     "ref": "Exodus 16:5",
+     "text": "It shall come to pass on the sixth day, that they shall prepare that which they bring in, and it shall be twice as much as they gather daily.”"
+    },
+    {
+     "id": "exodus-16-1-15-q4",
+     "question": "What came up in the evening and covered the camp?",
+     "options": [
+      "locusts",
+      "a flock of ravens",
+      "quail",
+      "a thick fog"
+     ],
+     "answerIndex": 2,
+     "ref": "Exodus 16:13",
+     "text": "In the evening, quail came up and covered the camp; and in the morning the dew lay around the camp."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "-F5FGWbx2Cs",
+   "slug": "exodus-16-1-15",
+   "book": "Exodus"
+  },
+  {
+   "id": "short-exodus-17-1-7",
+   "title": "Exodus 17:1–7",
+   "blurb": "Water from the Rock",
+   "passage": "Exodus 17:1–7",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/8O3XnIgYs4k",
+     "label": "Watch the Short for Exodus 17:1–7"
+    },
+    {
+     "url": "/books/exodus/",
+     "label": "Watch the complete book of Exodus"
+    }
+   ],
+   "questions": [
+    {
+     "id": "exodus-17-1-7-q1",
+     "question": "Where did the congregation encamp, where there was no water?",
+     "options": [
+      "Sinai",
+      "Elim",
+      "Rephidim",
+      "Marah"
+     ],
+     "answerIndex": 2,
+     "ref": "Exodus 17:1",
+     "text": "All the congregation of the children of Israel traveled from the wilderness of Sin, starting according to the LORD’s commandment, and encamped in Rephidim; but there was no water for the people to drink."
+    },
+    {
+     "id": "exodus-17-1-7-q2",
+     "question": "What did the people say to Moses?",
+     "options": [
+      "Pray to the LORD for us",
+      "Give us bread to eat",
+      "Take us back to Egypt",
+      "Give us water to drink"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 17:2",
+     "text": "Therefore the people quarreled with Moses, and said, “Give us water to drink.” Moses said to them, “Why do you quarrel with me? Why do you test the LORD?”"
+    },
+    {
+     "id": "exodus-17-1-7-q3",
+     "question": "What did Moses say the people were almost ready to do?",
+     "options": [
+      "kill me",
+      "stone me",
+      "leave me",
+      "curse me"
+     ],
+     "answerIndex": 1,
+     "ref": "Exodus 17:4",
+     "text": "Moses cried to the LORD, saying, “What shall I do with these people? They are almost ready to stone me.”"
+    },
+    {
+     "id": "exodus-17-1-7-q4",
+     "question": "What did Moses call the name of the place?",
+     "options": [
+      "Marah, and Elim",
+      "Massah, and Meribah",
+      "Rephidim, and Elim",
+      "Horeb, and Sinai"
+     ],
+     "answerIndex": 1,
+     "ref": "Exodus 17:7",
+     "text": "He called the name of the place Massah, and Meribah, because the children of Israel quarreled, and because they tested the LORD, saying, “Is the LORD among us, or not?”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "8O3XnIgYs4k",
+   "slug": "exodus-17-1-7",
+   "book": "Exodus"
+  },
+  {
    "id": "short-exodus-20-1-6",
    "title": "Exodus 20:1–6",
    "blurb": "Questions from this reading in the World English Bible.",
@@ -1084,6 +1540,82 @@
    "backLabel": "More Short quizzes",
    "videoId": "eeZXDv2FCco",
    "slug": "exodus-20-12-17",
+   "book": "Exodus"
+  },
+  {
+   "id": "short-exodus-32-1-14",
+   "title": "Exodus 32:1–14",
+   "blurb": "The Golden Calf",
+   "passage": "Exodus 32:1–14",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/G4WqMmLJpUE",
+     "label": "Watch the Short for Exodus 32:1–14"
+    },
+    {
+     "url": "/books/exodus/",
+     "label": "Watch the complete book of Exodus"
+    }
+   ],
+   "questions": [
+    {
+     "id": "exodus-32-1-14-q1",
+     "question": "What did the people ask Aaron to make?",
+     "options": [
+      "a new altar for the LORD",
+      "gods, which shall go before us",
+      "a throne for Moses",
+      "a tent for the ark"
+     ],
+     "answerIndex": 1,
+     "ref": "Exodus 32:1",
+     "text": "When the people saw that Moses delayed coming down from the mountain, the people gathered themselves together to Aaron, and said to him, “Come, make us gods, which shall go before us; for as for this Moses, the man who brought us up out of the land of Egypt, we don’t know what has become of him.”"
+    },
+    {
+     "id": "exodus-32-1-14-q2",
+     "question": "What did Aaron tell the people to take off?",
+     "options": [
+      "their sandals",
+      "their robes",
+      "the silver rings",
+      "the golden rings"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 32:2",
+     "text": "Aaron said to them, “Take off the golden rings, which are in the ears of your wives, of your sons, and of your daughters, and bring them to me.”"
+    },
+    {
+     "id": "exodus-32-1-14-q3",
+     "question": "What did Aaron make?",
+     "options": [
+      "a golden altar",
+      "a molten bull",
+      "a carved serpent",
+      "a molded calf"
+     ],
+     "answerIndex": 3,
+     "ref": "Exodus 32:4",
+     "text": "He received what they handed him, fashioned it with an engraving tool, and made it a molded calf. Then they said, “These are your gods, Israel, which brought you up out of the land of Egypt.”"
+    },
+    {
+     "id": "exodus-32-1-14-q4",
+     "question": "What did the LORD say the people are?",
+     "options": [
+      "a foolish people",
+      "a wicked people",
+      "a stiff-necked people",
+      "a rebellious nation"
+     ],
+     "answerIndex": 2,
+     "ref": "Exodus 32:9",
+     "text": "The LORD said to Moses, “I have seen these people, and behold, they are a stiff-necked people."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "G4WqMmLJpUE",
+   "slug": "exodus-32-1-14",
    "book": "Exodus"
   },
   {
@@ -1276,6 +1808,158 @@
    "book": "Numbers"
   },
   {
+   "id": "short-numbers-21-1-9",
+   "title": "Numbers 21:1–9",
+   "blurb": "The Bronze Serpent",
+   "passage": "Numbers 21:1–9",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/mJNsZw87d9I",
+     "label": "Watch the Short for Numbers 21:1–9"
+    },
+    {
+     "url": "/books/numbers/",
+     "label": "Watch the complete book of Numbers"
+    }
+   ],
+   "questions": [
+    {
+     "id": "numbers-21-1-9-q1",
+     "question": "Who fought against Israel and took some of them captive?",
+     "options": [
+      "The king of Moab",
+      "The Canaanite, the king of Arad",
+      "The Amorite king",
+      "The king of Edom"
+     ],
+     "answerIndex": 1,
+     "ref": "Numbers 21:1",
+     "text": "The Canaanite, the king of Arad, who lived in the South, heard that Israel came by the way of Atharim. He fought against Israel, and took some of them captive."
+    },
+    {
+     "id": "numbers-21-1-9-q2",
+     "question": "What was the name of the place called?",
+     "options": [
+      "Hormah",
+      "Bethel",
+      "Kadesh",
+      "Gilgal"
+     ],
+     "answerIndex": 0,
+     "ref": "Numbers 21:3",
+     "text": "The LORD listened to the voice of Israel, and delivered up the Canaanites; and they utterly destroyed them and their cities. The name of the place was called Hormah."
+    },
+    {
+     "id": "numbers-21-1-9-q3",
+     "question": "What did the LORD send among the people?",
+     "options": [
+      "wild lions",
+      "a plague",
+      "a great storm",
+      "venomous snakes"
+     ],
+     "answerIndex": 3,
+     "ref": "Numbers 21:6",
+     "text": "The LORD sent venomous snakes among the people, and they bit the people. Many people of Israel died."
+    },
+    {
+     "id": "numbers-21-1-9-q4",
+     "question": "What did Moses make and set on the pole?",
+     "options": [
+      "a serpent of gold",
+      "a serpent of bronze",
+      "a serpent of wood",
+      "a banner of bronze"
+     ],
+     "answerIndex": 1,
+     "ref": "Numbers 21:9",
+     "text": "Moses made a serpent of bronze, and set it on the pole. If a serpent had bitten any man, when he looked at the serpent of bronze, he lived."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "mJNsZw87d9I",
+   "slug": "numbers-21-1-9",
+   "book": "Numbers"
+  },
+  {
+   "id": "short-numbers-22-21-35",
+   "title": "Numbers 22:21–35",
+   "blurb": "Balaam and the Donkey",
+   "passage": "Numbers 22:21–35",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/5Bm78_uRrWU",
+     "label": "Watch the Short for Numbers 22:21–35"
+    },
+    {
+     "url": "/books/numbers/",
+     "label": "Watch the complete book of Numbers"
+    }
+   ],
+   "questions": [
+    {
+     "id": "numbers-22-21-35-q1",
+     "question": "What did Balaam do in the morning before he went with the princes of Moab?",
+     "options": [
+      "loaded his camel",
+      "packed his tent",
+      "called his servants",
+      "saddled his donkey"
+     ],
+     "answerIndex": 3,
+     "ref": "Numbers 22:21",
+     "text": "Balaam rose up in the morning, and saddled his donkey, and went with the princes of Moab."
+    },
+    {
+     "id": "numbers-22-21-35-q2",
+     "question": "What did the donkey see standing in the way?",
+     "options": [
+      "a burning bush",
+      "a band of soldiers",
+      "a lion",
+      "the LORD’s angel"
+     ],
+     "answerIndex": 3,
+     "ref": "Numbers 22:23",
+     "text": "The donkey saw the LORD’s angel standing in the way, with his sword drawn in his hand; and the donkey turned out of the path, and went into the field. Balaam struck the donkey, to turn her into the path."
+    },
+    {
+     "id": "numbers-22-21-35-q3",
+     "question": "How many times had Balaam struck the donkey?",
+     "options": [
+      "four times",
+      "five times",
+      "three times",
+      "two times"
+     ],
+     "answerIndex": 2,
+     "ref": "Numbers 22:28",
+     "text": "The LORD opened the mouth of the donkey, and she said to Balaam, “What have I done to you, that you have struck me these three times?”"
+    },
+    {
+     "id": "numbers-22-21-35-q4",
+     "question": "What did Balaam say to the LORD’s angel?",
+     "options": [
+      "I have done no wrong",
+      "I did not see the donkey",
+      "I have sinned",
+      "Let me go back to Moab"
+     ],
+     "answerIndex": 2,
+     "ref": "Numbers 22:34",
+     "text": "Balaam said to the LORD’s angel, “I have sinned; for I didn’t know that you stood in the way against me. Now therefore, if it displeases you, I will go back again.”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "5Bm78_uRrWU",
+   "slug": "numbers-22-21-35",
+   "book": "Numbers"
+  },
+  {
    "id": "short-numbers-23-19-20",
    "title": "Numbers 23:19–20",
    "blurb": "\"God is not a man, that he should lie\"",
@@ -1339,6 +2023,234 @@
    "book": "Numbers"
   },
   {
+   "id": "short-joshua-1-1-9",
+   "title": "Joshua 1:1–9",
+   "blurb": "Be Strong and Courageous",
+   "passage": "Joshua 1:1–9",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/iTSKwYdbVC0",
+     "label": "Watch the Short for Joshua 1:1–9"
+    },
+    {
+     "url": "/books/joshua/",
+     "label": "Watch the complete book of Joshua"
+    }
+   ],
+   "questions": [
+    {
+     "id": "joshua-1-1-9-q1",
+     "question": "Whose son was Joshua?",
+     "options": [
+      "Caleb",
+      "Nun",
+      "Hur",
+      "Eleazar"
+     ],
+     "answerIndex": 1,
+     "ref": "Joshua 1:1",
+     "text": "Now after the death of Moses the servant of the LORD, the LORD spoke to Joshua the son of Nun, Moses’ servant, saying,"
+    },
+    {
+     "id": "joshua-1-1-9-q2",
+     "question": "What great river marks the border?",
+     "options": [
+      "the river Jordan",
+      "the river Euphrates",
+      "the river Kishon",
+      "the river Nile"
+     ],
+     "answerIndex": 1,
+     "ref": "Joshua 1:4",
+     "text": "From the wilderness and this Lebanon even to the great river, the river Euphrates, all the land of the Hittites, and to the great sea toward the going down of the sun, shall be your border."
+    },
+    {
+     "id": "joshua-1-1-9-q3",
+     "question": "What does the LORD promise?",
+     "options": [
+      "I will make your name great.",
+      "I will give you rest from your enemies.",
+      "I will send my angel before you.",
+      "I will not fail you nor forsake you."
+     ],
+     "answerIndex": 3,
+     "ref": "Joshua 1:5",
+     "text": "No man will be able to stand before you all the days of your life. As I was with Moses, so I will be with you. I will not fail you nor forsake you."
+    },
+    {
+     "id": "joshua-1-1-9-q4",
+     "question": "When shall Joshua meditate on this book of the law?",
+     "options": [
+      "every morning",
+      "day and night",
+      "every Sabbath",
+      "morning and evening"
+     ],
+     "answerIndex": 1,
+     "ref": "Joshua 1:8",
+     "text": "This book of the law shall not depart from your mouth, but you shall meditate on it day and night, that you may observe to do according to all that is written in it; for then you shall make your way prosperous, and then you shall have good success."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "iTSKwYdbVC0",
+   "slug": "joshua-1-1-9",
+   "book": "Joshua"
+  },
+  {
+   "id": "short-joshua-3-9-17",
+   "title": "Joshua 3:9–17",
+   "blurb": "Crossing the Jordan",
+   "passage": "Joshua 3:9–17",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/YZvgelyN3Os",
+     "label": "Watch the Short for Joshua 3:9–17"
+    },
+    {
+     "url": "/books/joshua/",
+     "label": "Watch the complete book of Joshua"
+    }
+   ],
+   "questions": [
+    {
+     "id": "joshua-3-9-17-q1",
+     "question": "How many men should they take out of the tribes of Israel?",
+     "options": [
+      "seven men",
+      "twelve men",
+      "ten men",
+      "two men"
+     ],
+     "answerIndex": 1,
+     "ref": "Joshua 3:12",
+     "text": "Now therefore take twelve men out of the tribes of Israel, for every tribe a man."
+    },
+    {
+     "id": "joshua-3-9-17-q2",
+     "question": "What will happen when the feet of the priests rest in the waters of the Jordan?",
+     "options": [
+      "the waters of the Jordan will be cut off",
+      "the river will flow backward",
+      "the waters will rise higher",
+      "the people will walk on the water"
+     ],
+     "answerIndex": 0,
+     "ref": "Joshua 3:13",
+     "text": "It shall be that when the soles of the feet of the priests who bear the ark of GOD, the Lord of all the earth, rest in the waters of the Jordan, that the waters of the Jordan will be cut off. The waters that come down from above shall stand in one heap.”"
+    },
+    {
+     "id": "joshua-3-9-17-q3",
+     "question": "Near which city did the people pass over?",
+     "options": [
+      "Shiloh",
+      "Jericho",
+      "Bethel",
+      "Gilgal"
+     ],
+     "answerIndex": 1,
+     "ref": "Joshua 3:16",
+     "text": "the waters which came down from above stood, and rose up in one heap a great way off, at Adam, the city that is beside Zarethan; and those that went down toward the sea of the Arabah, even the Salt Sea, were wholly cut off. Then the people passed over near Jericho."
+    },
+    {
+     "id": "joshua-3-9-17-q4",
+     "question": "Where did the priests stand firm?",
+     "options": [
+      "in the middle of the camp",
+      "on dry ground near Jericho",
+      "on the bank of the Jordan",
+      "on dry ground in the middle of the Jordan"
+     ],
+     "answerIndex": 3,
+     "ref": "Joshua 3:17",
+     "text": "The priests who bore the ark of the LORD’s covenant stood firm on dry ground in the middle of the Jordan; and all Israel crossed over on dry ground, until all the nation had passed completely over the Jordan."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "YZvgelyN3Os",
+   "slug": "joshua-3-9-17",
+   "book": "Joshua"
+  },
+  {
+   "id": "short-joshua-6-12-20",
+   "title": "Joshua 6:12–20",
+   "blurb": "The Walls of Jericho Fall",
+   "passage": "Joshua 6:12–20",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/G4uS8Alswxs",
+     "label": "Watch the Short for Joshua 6:12–20"
+    },
+    {
+     "url": "/books/joshua/",
+     "label": "Watch the complete book of Joshua"
+    }
+   ],
+   "questions": [
+    {
+     "id": "joshua-6-12-20-q1",
+     "question": "How many times did they march around the city on the seventh day?",
+     "options": [
+      "seven times",
+      "twelve times",
+      "six times",
+      "three times"
+     ],
+     "answerIndex": 0,
+     "ref": "Joshua 6:15",
+     "text": "On the seventh day, they rose early at the dawning of the day, and marched around the city in the same way seven times. On this day only they marched around the city seven times."
+    },
+    {
+     "id": "joshua-6-12-20-q2",
+     "question": "What did Joshua tell the people to do?",
+     "options": [
+      "Shout, for the LORD has given you the city!",
+      "Be silent, for the LORD is near!",
+      "Blow the trumpets and wait!",
+      "Run into the city!"
+     ],
+     "answerIndex": 0,
+     "ref": "Joshua 6:16",
+     "text": "At the seventh time, when the priests blew the trumpets, Joshua said to the people, “Shout, for the LORD has given you the city!"
+    },
+    {
+     "id": "joshua-6-12-20-q3",
+     "question": "Who only shall live?",
+     "options": [
+      "the king’s servants",
+      "Rahab the prostitute",
+      "the king of Jericho",
+      "the elders of the city"
+     ],
+     "answerIndex": 1,
+     "ref": "Joshua 6:17",
+     "text": "The city shall be devoted, even it and all that is in it, to the LORD. Only Rahab the prostitute shall live, she and all who are with her in the house, because she hid the messengers that we sent."
+    },
+    {
+     "id": "joshua-6-12-20-q4",
+     "question": "What happened to the wall?",
+     "options": [
+      "the wall fell down flat",
+      "the gates broke open",
+      "the wall caught fire",
+      "the wall split in two"
+     ],
+     "answerIndex": 0,
+     "ref": "Joshua 6:20",
+     "text": "So the people shouted and the priests blew the trumpets. When the people heard the sound of the trumpet, the people shouted with a great shout, and the wall fell down flat, so that the people went up into the city, every man straight in front of him, and they took the city."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "G4uS8Alswxs",
+   "slug": "joshua-6-12-20",
+   "book": "Joshua"
+  },
+  {
    "id": "short-ruth-1-16-17",
    "title": "Ruth 1:16–17",
    "blurb": "Questions from this reading in the World English Bible.",
@@ -1400,6 +2312,310 @@
    "videoId": "Frw3agZybkw",
    "slug": "ruth-1-16-17",
    "book": "Ruth"
+  },
+  {
+   "id": "short-ruth-2-1-12",
+   "title": "Ruth 2:1–12",
+   "blurb": "Ruth Meets Boaz",
+   "passage": "Ruth 2:1–12",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/XiVoXiLtVk4",
+     "label": "Watch the Short for Ruth 2:1–12"
+    },
+    {
+     "url": "/books/ruth/",
+     "label": "Watch the complete book of Ruth"
+    }
+   ],
+   "questions": [
+    {
+     "id": "ruth-2-1-12-q1",
+     "question": "Who was Naomi’s relative, a mighty man of wealth?",
+     "options": [
+      "Obed",
+      "Machlon",
+      "Boaz",
+      "Jesse"
+     ],
+     "answerIndex": 2,
+     "ref": "Ruth 2:1",
+     "text": "Naomi had a relative of her husband’s, a mighty man of wealth, of the family of Elimelech, and his name was Boaz."
+    },
+    {
+     "id": "ruth-2-1-12-q2",
+     "question": "What did Ruth ask Naomi to let her do?",
+     "options": [
+      "glean among the ears of grain",
+      "tend the sheep",
+      "draw water from the well",
+      "sell bread in the city"
+     ],
+     "answerIndex": 0,
+     "ref": "Ruth 2:2",
+     "text": "Ruth the Moabitess said to Naomi, “Let me now go to the field, and glean among the ears of grain after him in whose sight I find favor.” She said to her, “Go, my daughter.”"
+    },
+    {
+     "id": "ruth-2-1-12-q3",
+     "question": "What did Boaz say to the reapers?",
+     "options": [
+      "Welcome, my brothers.",
+      "Peace be to this field.",
+      "Work hard until evening.",
+      "May the LORD be with you."
+     ],
+     "answerIndex": 3,
+     "ref": "Ruth 2:4",
+     "text": "Behold, Boaz came from Bethlehem, and said to the reapers, “May the LORD be with you.” They answered him, “May the LORD bless you.”"
+    },
+    {
+     "id": "ruth-2-1-12-q4",
+     "question": "Under whose wings had Ruth come to take refuge?",
+     "options": [
+      "the God of Moab",
+      "Boaz, the mighty man",
+      "the LORD, the God of Israel",
+      "Naomi, her mother-in-law"
+     ],
+     "answerIndex": 2,
+     "ref": "Ruth 2:12",
+     "text": "May the LORD repay your work, and a full reward be given to you from the LORD, the God of Israel, under whose wings you have come to take refuge.”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "XiVoXiLtVk4",
+   "slug": "ruth-2-1-12",
+   "book": "Ruth"
+  },
+  {
+   "id": "short-ruth-3-1-13",
+   "title": "Ruth 3:1–13",
+   "blurb": "Ruth at the Threshing Floor",
+   "passage": "Ruth 3:1–13",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/dxPGdBoxS5w",
+     "label": "Watch the Short for Ruth 3:1–13"
+    },
+    {
+     "url": "/books/ruth/",
+     "label": "Watch the complete book of Ruth"
+    }
+   ],
+   "questions": [
+    {
+     "id": "ruth-3-1-13-q1",
+     "question": "What will Boaz be doing tonight on the threshing floor?",
+     "options": [
+      "sleeping by the gate",
+      "winnowing barley",
+      "threshing wheat",
+      "gathering grain"
+     ],
+     "answerIndex": 1,
+     "ref": "Ruth 3:2",
+     "text": "Now isn’t Boaz our kinsman, with whose maidens you were? Behold, he will be winnowing barley tonight on the threshing floor."
+    },
+    {
+     "id": "ruth-3-1-13-q2",
+     "question": "When was the man startled?",
+     "options": [
+      "At midnight",
+      "At evening",
+      "At noon",
+      "At dawn"
+     ],
+     "answerIndex": 0,
+     "ref": "Ruth 3:8",
+     "text": "At midnight, the man was startled and turned himself; and behold, a woman lay at his feet."
+    },
+    {
+     "id": "ruth-3-1-13-q3",
+     "question": "What did Ruth ask Boaz to spread over her?",
+     "options": [
+      "the corner of your garment",
+      "your blanket",
+      "your covering of linen",
+      "your cloak of wool"
+     ],
+     "answerIndex": 0,
+     "ref": "Ruth 3:9",
+     "text": "He said, “Who are you?” She answered, “I am Ruth your servant. Therefore spread the corner of your garment over your servant; for you are a near kinsman.”"
+    },
+    {
+     "id": "ruth-3-1-13-q4",
+     "question": "What does all the city of his people know about Ruth?",
+     "options": [
+      "that you are a hard worker",
+      "that you are a worthy woman",
+      "that you are a kind stranger",
+      "that you are a faithful daughter"
+     ],
+     "answerIndex": 1,
+     "ref": "Ruth 3:11",
+     "text": "Now, my daughter, don’t be afraid. I will do to you all that you say; for all the city of my people knows that you are a worthy woman."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "dxPGdBoxS5w",
+   "slug": "ruth-3-1-13",
+   "book": "Ruth"
+  },
+  {
+   "id": "short-job-1-13-22",
+   "title": "Job 1:13–22",
+   "blurb": "Job's Losses and Worship",
+   "passage": "Job 1:13–22",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/WemsMTN1XCU",
+     "label": "Watch the Short for Job 1:13–22"
+    },
+    {
+     "url": "/books/job/",
+     "label": "Watch the complete book of Job"
+    }
+   ],
+   "questions": [
+    {
+     "id": "job-1-13-22-q1",
+     "question": "Who attacked and took away the oxen and the donkeys?",
+     "options": [
+      "the Sabeans",
+      "the Egyptians",
+      "the Philistines",
+      "the Midianites"
+     ],
+     "answerIndex": 0,
+     "ref": "Job 1:15",
+     "text": "and the Sabeans attacked, and took them away. Yes, they have killed the servants with the edge of the sword, and I alone have escaped to tell you.”"
+    },
+    {
+     "id": "job-1-13-22-q2",
+     "question": "What fell from the sky and burned up the sheep?",
+     "options": [
+      "A flood of water",
+      "A rain of stones",
+      "The fire of God",
+      "A band of robbers"
+     ],
+     "answerIndex": 2,
+     "ref": "Job 1:16",
+     "text": "While he was still speaking, another also came and said, “The fire of God has fallen from the sky, and has burned up the sheep and the servants, and consumed them, and I alone have escaped to tell you.”"
+    },
+    {
+     "id": "job-1-13-22-q3",
+     "question": "What did Job do after he arose?",
+     "options": [
+      "tore his robe, and covered his head",
+      "tore his robe, and shaved his head",
+      "tore his robe, and cried aloud",
+      "tore his robe, and ran away"
+     ],
+     "answerIndex": 1,
+     "ref": "Job 1:20",
+     "text": "Then Job arose, and tore his robe, and shaved his head, and fell down on the ground, and worshiped."
+    },
+    {
+     "id": "job-1-13-22-q4",
+     "question": "What did Job say?",
+     "options": [
+      "Why has the LORD done this to me?",
+      "I will not serve the LORD.",
+      "The LORD gives, and the LORD will restore.",
+      "The LORD gave, and the LORD has taken away."
+     ],
+     "answerIndex": 3,
+     "ref": "Job 1:21",
+     "text": "He said, “Naked I came out of my mother’s womb, and naked will I return there. The LORD gave, and the LORD has taken away. Blessed be the LORD’s name.”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "WemsMTN1XCU",
+   "slug": "job-1-13-22",
+   "book": "Job"
+  },
+  {
+   "id": "short-job-38-1-18",
+   "title": "Job 38:1–18",
+   "blurb": "The LORD Answers Job from the Whirlwind",
+   "passage": "Job 38:1–18",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/e4WrUQYFviQ",
+     "label": "Watch the Short for Job 38:1–18"
+    },
+    {
+     "url": "/books/job/",
+     "label": "Watch the complete book of Job"
+    }
+   ],
+   "questions": [
+    {
+     "id": "job-38-1-18-q1",
+     "question": "From where did the LORD answer Job?",
+     "options": [
+      "out of heaven",
+      "out of the fire",
+      "out of the whirlwind",
+      "out of the cloud"
+     ],
+     "answerIndex": 2,
+     "ref": "Job 38:1",
+     "text": "Then the LORD answered Job out of the whirlwind,"
+    },
+    {
+     "id": "job-38-1-18-q2",
+     "question": "What did the LORD ask Job?",
+     "options": [
+      "Why have you spoken against me?",
+      "Who told you that you were wise?",
+      "Where were you when I made the sea?",
+      "Where were you when I laid the foundations of the earth?"
+     ],
+     "answerIndex": 3,
+     "ref": "Job 38:4",
+     "text": "“Where were you when I laid the foundations of the earth? Declare, if you have understanding."
+    },
+    {
+     "id": "job-38-1-18-q3",
+     "question": "What sang together?",
+     "options": [
+      "the sons of men",
+      "the angels of heaven",
+      "the morning stars",
+      "the birds of the sky"
+     ],
+     "answerIndex": 2,
+     "ref": "Job 38:7",
+     "text": "when the morning stars sang together, and all the sons of God shouted for joy?"
+    },
+    {
+     "id": "job-38-1-18-q4",
+     "question": "What did God make the sea’s garment?",
+     "options": [
+      "clouds",
+      "sand",
+      "frost",
+      "mist"
+     ],
+     "answerIndex": 0,
+     "ref": "Job 38:9",
+     "text": "when I made clouds its garment, and wrapped it in thick darkness,"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "e4WrUQYFviQ",
+   "slug": "job-38-1-18",
+   "book": "Job"
   },
   {
    "id": "short-psalm-1-1-6",
@@ -2436,6 +3652,82 @@
    "book": "Psalms"
   },
   {
+   "id": "short-psalm-90-1-17",
+   "title": "Psalm 90:1–17",
+   "blurb": "Teach Us to Count Our Days",
+   "passage": "Psalm 90:1–17",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/VdV0FlDGDI8",
+     "label": "Watch the Short for Psalm 90:1–17"
+    },
+    {
+     "url": "/books/psalms/",
+     "label": "Watch the complete book of Psalms"
+    }
+   ],
+   "questions": [
+    {
+     "id": "psalm-90-1-17-q1",
+     "question": "Who is the prayer by?",
+     "options": [
+      "David, the king",
+      "Moses, the man of God",
+      "Solomon, the son of David",
+      "Ethan, the Ezrahite"
+     ],
+     "answerIndex": 1,
+     "ref": "Psalm 90:1",
+     "text": "A Prayer by Moses, the man of God. Lord, you have been our dwelling place for all generations."
+    },
+    {
+     "id": "psalm-90-1-17-q2",
+     "question": "A thousand years in God’s sight are just like what?",
+     "options": [
+      "a day of rest",
+      "yesterday when it is past",
+      "an hour of the night",
+      "a moment of joy"
+     ],
+     "answerIndex": 1,
+     "ref": "Psalm 90:4",
+     "text": "For a thousand years in your sight are just like yesterday when it is past, like a watch in the night."
+    },
+    {
+     "id": "psalm-90-1-17-q3",
+     "question": "What are the days of our years?",
+     "options": [
+      "seventy, or even by reason of strength eighty years",
+      "fifty, or even by reason of strength sixty years",
+      "sixty, or even by reason of strength seventy years",
+      "eighty, or even by reason of strength ninety years"
+     ],
+     "answerIndex": 0,
+     "ref": "Psalm 90:10",
+     "text": "The days of our years are seventy, or even by reason of strength eighty years; yet their pride is but labor and sorrow, for it passes quickly, and we fly away."
+    },
+    {
+     "id": "psalm-90-1-17-q4",
+     "question": "What does the prayer ask God to teach us?",
+     "options": [
+      "to count our days",
+      "to seek wisdom",
+      "to number our years",
+      "to know our end"
+     ],
+     "answerIndex": 0,
+     "ref": "Psalm 90:12",
+     "text": "So teach us to count our days, that we may gain a heart of wisdom."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "VdV0FlDGDI8",
+   "slug": "psalm-90-1-17",
+   "book": "Psalms"
+  },
+  {
    "id": "short-psalm-91-1-6",
    "title": "Psalm 91:1–6",
    "blurb": "Questions from this reading in the World English Bible.",
@@ -2940,6 +4232,82 @@
    "book": "Psalms"
   },
   {
+   "id": "short-psalm-145-1-21",
+   "title": "Psalm 145:1–21",
+   "blurb": "Great Is the LORD",
+   "passage": "Psalm 145:1–21",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/dMqZnd2w7Q8",
+     "label": "Watch the Short for Psalm 145:1–21"
+    },
+    {
+     "url": "/books/psalms/",
+     "label": "Watch the complete book of Psalms"
+    }
+   ],
+   "questions": [
+    {
+     "id": "psalm-145-1-21-q1",
+     "question": "Whose praise psalm is this?",
+     "options": [
+      "Moses",
+      "David",
+      "Solomon",
+      "Asaph"
+     ],
+     "answerIndex": 1,
+     "ref": "Psalm 145:1",
+     "text": "A praise psalm by David. I will exalt you, my God, the King. I will praise your name forever and ever."
+    },
+    {
+     "id": "psalm-145-1-21-q2",
+     "question": "What is the LORD, and greatly to be praised?",
+     "options": [
+      "Gentle",
+      "Patient",
+      "Ancient",
+      "Great"
+     ],
+     "answerIndex": 3,
+     "ref": "Psalm 145:3",
+     "text": "Great is the LORD, and greatly to be praised! His greatness is unsearchable."
+    },
+    {
+     "id": "psalm-145-1-21-q3",
+     "question": "What does the LORD do for all who fall?",
+     "options": [
+      "heals",
+      "forgives",
+      "upholds",
+      "calls"
+     ],
+     "answerIndex": 2,
+     "ref": "Psalm 145:14",
+     "text": "The LORD upholds all who fall, and raises up all those who are bowed down."
+    },
+    {
+     "id": "psalm-145-1-21-q4",
+     "question": "To whom is the LORD near?",
+     "options": [
+      "all those who seek riches",
+      "all those who call on him",
+      "all those who live in Zion",
+      "all those who offer sacrifice"
+     ],
+     "answerIndex": 1,
+     "ref": "Psalm 145:18",
+     "text": "The LORD is near to all those who call on him, to all who call on him in truth."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "dMqZnd2w7Q8",
+   "slug": "psalm-145-1-21",
+   "book": "Psalms"
+  },
+  {
    "id": "short-psalm-147-3-5",
    "title": "Psalm 147:3–5",
    "blurb": "\"He heals the broken in heart\"",
@@ -3003,6 +4371,386 @@
    "book": "Psalms"
   },
   {
+   "id": "short-proverbs-3-1-18",
+   "title": "Proverbs 3:1–18",
+   "blurb": "Trust in the LORD",
+   "passage": "Proverbs 3:1–18",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/q9WtN7gsQN4",
+     "label": "Watch the Short for Proverbs 3:1–18"
+    },
+    {
+     "url": "/books/proverbs/",
+     "label": "Watch the complete book of Proverbs"
+    }
+   ],
+   "questions": [
+    {
+     "id": "proverbs-3-1-18-q1",
+     "question": "What does the teaching say not to let forsake you?",
+     "options": [
+      "wisdom and honor",
+      "joy and gladness",
+      "kindness and truth",
+      "riches and peace"
+     ],
+     "answerIndex": 2,
+     "ref": "Proverbs 3:3",
+     "text": "Don’t let kindness and truth forsake you. Bind them around your neck. Write them on the tablet of your heart."
+    },
+    {
+     "id": "proverbs-3-1-18-q2",
+     "question": "How should you trust in the LORD?",
+     "options": [
+      "with all your soul",
+      "with all your heart",
+      "with all your mind",
+      "with all your strength"
+     ],
+     "answerIndex": 1,
+     "ref": "Proverbs 3:5",
+     "text": "Trust in the LORD with all your heart, and don’t lean on your own understanding."
+    },
+    {
+     "id": "proverbs-3-1-18-q3",
+     "question": "What will he do if you acknowledge him in all your ways?",
+     "options": [
+      "he will lengthen your days",
+      "he will make your paths straight",
+      "he will fill your barns",
+      "he will guard your steps"
+     ],
+     "answerIndex": 1,
+     "ref": "Proverbs 3:6",
+     "text": "In all your ways acknowledge him, and he will make your paths straight."
+    },
+    {
+     "id": "proverbs-3-1-18-q4",
+     "question": "What is wisdom to those who lay hold of her?",
+     "options": [
+      "a lamp for the feet",
+      "a tree of life",
+      "a fountain of joy",
+      "a crown of glory"
+     ],
+     "answerIndex": 1,
+     "ref": "Proverbs 3:18",
+     "text": "She is a tree of life to those who lay hold of her. Happy is everyone who retains her."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "q9WtN7gsQN4",
+   "slug": "proverbs-3-1-18",
+   "book": "Proverbs"
+  },
+  {
+   "id": "short-proverbs-31-10-31",
+   "title": "Proverbs 31:10–31",
+   "blurb": "A Worthy Woman",
+   "passage": "Proverbs 31:10–31",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/gLwgVURSYa8",
+     "label": "Watch the Short for Proverbs 31:10–31"
+    },
+    {
+     "url": "/books/proverbs/",
+     "label": "Watch the complete book of Proverbs"
+    }
+   ],
+   "questions": [
+    {
+     "id": "proverbs-31-10-31-q1",
+     "question": "Far above what is the value of a worthy woman?",
+     "options": [
+      "silver",
+      "gold",
+      "rubies",
+      "pearls"
+     ],
+     "answerIndex": 2,
+     "ref": "Proverbs 31:10",
+     "text": "Who can find a worthy woman? For her value is far above rubies."
+    },
+    {
+     "id": "proverbs-31-10-31-q2",
+     "question": "What does she seek, working eagerly with her hands?",
+     "options": [
+      "bread and wine",
+      "grain and oil",
+      "silver and gold",
+      "wool and flax"
+     ],
+     "answerIndex": 3,
+     "ref": "Proverbs 31:13",
+     "text": "She seeks wool and flax, and works eagerly with her hands."
+    },
+    {
+     "id": "proverbs-31-10-31-q3",
+     "question": "To whom does she open her arms?",
+     "options": [
+      "the poor",
+      "the sick",
+      "the stranger",
+      "the widow"
+     ],
+     "answerIndex": 0,
+     "ref": "Proverbs 31:20",
+     "text": "She opens her arms to the poor; yes, she extends her hands to the needy."
+    },
+    {
+     "id": "proverbs-31-10-31-q4",
+     "question": "What is deceitful, while beauty is vain?",
+     "options": [
+      "Laughter",
+      "Wealth",
+      "Charm",
+      "Youth"
+     ],
+     "answerIndex": 2,
+     "ref": "Proverbs 31:30",
+     "text": "Charm is deceitful, and beauty is vain; but a woman who fears the LORD, she shall be praised."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "gLwgVURSYa8",
+   "slug": "proverbs-31-10-31",
+   "book": "Proverbs"
+  },
+  {
+   "id": "short-ecclesiastes-3-1-15",
+   "title": "Ecclesiastes 3:1–15",
+   "blurb": "A Time for Everything",
+   "passage": "Ecclesiastes 3:1–15",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/Y6ooESY760U",
+     "label": "Watch the Short for Ecclesiastes 3:1–15"
+    },
+    {
+     "url": "/books/ecclesiastes/",
+     "label": "Watch the complete book of Ecclesiastes"
+    }
+   ],
+   "questions": [
+    {
+     "id": "ecclesiastes-3-1-15-q1",
+     "question": "What is there for everything?",
+     "options": [
+      "a reason",
+      "a price",
+      "a season",
+      "a place"
+     ],
+     "answerIndex": 2,
+     "ref": "Ecclesiastes 3:1",
+     "text": "For everything there is a season, and a time for every purpose under heaven:"
+    },
+    {
+     "id": "ecclesiastes-3-1-15-q2",
+     "question": "What is there a time for, paired with a time to mourn?",
+     "options": [
+      "a time to sing",
+      "a time to shout",
+      "a time to rest",
+      "a time to dance"
+     ],
+     "answerIndex": 3,
+     "ref": "Ecclesiastes 3:4",
+     "text": "a time to weep, and a time to laugh; a time to mourn, and a time to dance;"
+    },
+    {
+     "id": "ecclesiastes-3-1-15-q3",
+     "question": "What has God made everything?",
+     "options": [
+      "new every morning",
+      "useful for man",
+      "perfect from the start",
+      "beautiful in its time"
+     ],
+     "answerIndex": 3,
+     "ref": "Ecclesiastes 3:11",
+     "text": "He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end."
+    },
+    {
+     "id": "ecclesiastes-3-1-15-q4",
+     "question": "What is the gift of God?",
+     "options": [
+      "that every man should eat and drink, and enjoy good in all his labor",
+      "that every man should know the seasons",
+      "that every man should rest from all his labor",
+      "that every man should live many years"
+     ],
+     "answerIndex": 0,
+     "ref": "Ecclesiastes 3:13",
+     "text": "Also that every man should eat and drink, and enjoy good in all his labor, is the gift of God."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "Y6ooESY760U",
+   "slug": "ecclesiastes-3-1-15",
+   "book": "Ecclesiastes"
+  },
+  {
+   "id": "short-ecclesiastes-12-1-14",
+   "title": "Ecclesiastes 12:1–14",
+   "blurb": "Remember Your Creator",
+   "passage": "Ecclesiastes 12:1–14",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/omrKrIzJJJ8",
+     "label": "Watch the Short for Ecclesiastes 12:1–14"
+    },
+    {
+     "url": "/books/ecclesiastes/",
+     "label": "Watch the complete book of Ecclesiastes"
+    }
+   ],
+   "questions": [
+    {
+     "id": "ecclesiastes-12-1-14-q1",
+     "question": "When should you remember your Creator?",
+     "options": [
+      "in the days of your old age",
+      "in the day of trouble",
+      "in the days of your youth",
+      "in the days of plenty"
+     ],
+     "answerIndex": 2,
+     "ref": "Ecclesiastes 12:1",
+     "text": "Remember also your Creator in the days of your youth, before the evil days come, and the years draw near, when you will say, “I have no pleasure in them;”"
+    },
+    {
+     "id": "ecclesiastes-12-1-14-q2",
+     "question": "Where does the spirit return?",
+     "options": [
+      "to the heavens above",
+      "to the place of rest",
+      "to the everlasting home",
+      "to God who gave it"
+     ],
+     "answerIndex": 3,
+     "ref": "Ecclesiastes 12:7",
+     "text": "and the dust returns to the earth as it was, and the spirit returns to God who gave it."
+    },
+    {
+     "id": "ecclesiastes-12-1-14-q3",
+     "question": "What does the Preacher say is vanity?",
+     "options": [
+      "Riches",
+      "Wisdom",
+      "All",
+      "Labor"
+     ],
+     "answerIndex": 2,
+     "ref": "Ecclesiastes 12:8",
+     "text": "“Vanity of vanities,” says the Preacher. “All is vanity!”"
+    },
+    {
+     "id": "ecclesiastes-12-1-14-q4",
+     "question": "What is the whole duty of man?",
+     "options": [
+      "Seek wisdom and understanding",
+      "Love your neighbor and do good",
+      "Fear God and keep his commandments",
+      "Remember your Creator"
+     ],
+     "answerIndex": 2,
+     "ref": "Ecclesiastes 12:13",
+     "text": "This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "omrKrIzJJJ8",
+   "slug": "ecclesiastes-12-1-14",
+   "book": "Ecclesiastes"
+  },
+  {
+   "id": "short-jonah-1-1-10",
+   "title": "Jonah 1:1–10",
+   "blurb": "Jonah Runs From God",
+   "passage": "Jonah 1:1–10",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/cbs4KTSZm6c",
+     "label": "Watch the Short for Jonah 1:1–10"
+    },
+    {
+     "url": "/books/jonah/",
+     "label": "Watch the complete book of Jonah"
+    }
+   ],
+   "questions": [
+    {
+     "id": "jonah-1-1-10-q1",
+     "question": "To which city did the LORD tell Jonah to go and preach?",
+     "options": [
+      "Jerusalem",
+      "Tyre",
+      "Nineveh",
+      "Damascus"
+     ],
+     "answerIndex": 2,
+     "ref": "Jonah 1:2",
+     "text": "“Arise, go to Nineveh, that great city, and preach against it, for their wickedness has come up before me.”"
+    },
+    {
+     "id": "jonah-1-1-10-q2",
+     "question": "Where did Jonah go to flee from the presence of the LORD?",
+     "options": [
+      "Damascus",
+      "Tarshish",
+      "Egypt",
+      "Babylon"
+     ],
+     "answerIndex": 1,
+     "ref": "Jonah 1:3",
+     "text": "But Jonah rose up to flee to Tarshish from the presence of the LORD. He went down to Joppa, and found a ship going to Tarshish; so he paid its fare, and went down into it, to go with them to Tarshish from the presence of the LORD."
+    },
+    {
+     "id": "jonah-1-1-10-q3",
+     "question": "Where was Jonah during the storm?",
+     "options": [
+      "at the front of the ship",
+      "on the deck of the ship",
+      "into the innermost parts of the ship",
+      "beside the cargo"
+     ],
+     "answerIndex": 2,
+     "ref": "Jonah 1:5",
+     "text": "Then the mariners were afraid, and every man cried to his god. They threw the cargo that was in the ship into the sea to lighten the ship. But Jonah had gone down into the innermost parts of the ship and he was laying down, and was fast asleep."
+    },
+    {
+     "id": "jonah-1-1-10-q4",
+     "question": "On whom did the lot fall?",
+     "options": [
+      "a traveling merchant",
+      "a servant boy",
+      "the oldest sailor",
+      "Jonah"
+     ],
+     "answerIndex": 3,
+     "ref": "Jonah 1:7",
+     "text": "They all said to each other, “Come! Let’s cast lots, that we may know who is responsible for this evil that is on us.” So they cast lots, and the lot fell on Jonah."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "cbs4KTSZm6c",
+   "slug": "jonah-1-1-10",
+   "book": "Jonah"
+  },
+  {
    "id": "short-jonah-2-7-10",
    "title": "Jonah 2:7–10",
    "blurb": "Questions from this reading in the World English Bible.",
@@ -3063,6 +4811,82 @@
    "backLabel": "More Short quizzes",
    "videoId": "Zia1dEKtCN0",
    "slug": "jonah-2-7-10",
+   "book": "Jonah"
+  },
+  {
+   "id": "short-jonah-4-1-11",
+   "title": "Jonah 4:1–11",
+   "blurb": "Jonah and the Vine",
+   "passage": "Jonah 4:1–11",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/oWKt81f6jJQ",
+     "label": "Watch the Short for Jonah 4:1–11"
+    },
+    {
+     "url": "/books/jonah/",
+     "label": "Watch the complete book of Jonah"
+    }
+   ],
+   "questions": [
+    {
+     "id": "jonah-4-1-11-q1",
+     "question": "How did Jonah feel when the city was spared?",
+     "options": [
+      "Jonah was glad and gave thanks",
+      "it displeased Jonah exceedingly, and he was angry",
+      "Jonah rejoiced with the people",
+      "Jonah was afraid and hid"
+     ],
+     "answerIndex": 1,
+     "ref": "Jonah 4:1",
+     "text": "But it displeased Jonah exceedingly, and he was angry."
+    },
+    {
+     "id": "jonah-4-1-11-q2",
+     "question": "Where did Jonah sit on the east side of the city?",
+     "options": [
+      "on a rock",
+      "beside a well",
+      "under it in the shade",
+      "under a tree"
+     ],
+     "answerIndex": 2,
+     "ref": "Jonah 4:5",
+     "text": "Then Jonah went out of the city and sat on the east side of the city, and there made himself a booth and sat under it in the shade, until he might see what would become of the city."
+    },
+    {
+     "id": "jonah-4-1-11-q3",
+     "question": "What did God prepare at dawn the next day?",
+     "options": [
+      "a storm",
+      "a raven",
+      "a fire",
+      "a worm"
+     ],
+     "answerIndex": 3,
+     "ref": "Jonah 4:7",
+     "text": "But God prepared a worm at dawn the next day, and it chewed on the vine so that it withered."
+    },
+    {
+     "id": "jonah-4-1-11-q4",
+     "question": "More than how many persons in Nineveh can’t discern between their right hand and their left hand?",
+     "options": [
+      "forty thousand",
+      "sixty thousand",
+      "one hundred twenty thousand",
+      "twelve thousand"
+     ],
+     "answerIndex": 2,
+     "ref": "Jonah 4:11",
+     "text": "Shouldn’t I be concerned for Nineveh, that great city, in which are more than one hundred twenty thousand persons who can’t discern between their right hand and their left hand, and also many animals?”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "oWKt81f6jJQ",
+   "slug": "jonah-4-1-11",
    "book": "Jonah"
   },
   {
@@ -3135,6 +4959,78 @@
    "backLabel": "More Short quizzes",
    "videoId": "7ftzu-Ex70Y",
    "slug": "matthew-2-1-12",
+   "book": "Matthew"
+  },
+  {
+   "id": "short-matthew-4-1-11",
+   "title": "Matthew 4:1–11",
+   "blurb": "The Temptation of Jesus",
+   "passage": "Matthew 4:1–11",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/tByJRh9OpDM",
+     "label": "Watch the Short for Matthew 4:1–11"
+    }
+   ],
+   "questions": [
+    {
+     "id": "matthew-4-1-11-q1",
+     "question": "Who led Jesus up into the wilderness to be tempted?",
+     "options": [
+      "an angel",
+      "his disciples",
+      "the Spirit",
+      "John"
+     ],
+     "answerIndex": 2,
+     "ref": "Matthew 4:1",
+     "text": "Then Jesus was led up by the Spirit into the wilderness to be tempted by the devil."
+    },
+    {
+     "id": "matthew-4-1-11-q2",
+     "question": "How long had Jesus fasted?",
+     "options": [
+      "thirty days and thirty nights",
+      "three days and three nights",
+      "forty days and forty nights",
+      "seven days and seven nights"
+     ],
+     "answerIndex": 2,
+     "ref": "Matthew 4:2",
+     "text": "When he had fasted forty days and forty nights, he was hungry afterward."
+    },
+    {
+     "id": "matthew-4-1-11-q3",
+     "question": "Where did the devil set Jesus?",
+     "options": [
+      "on the pinnacle of the temple",
+      "on the shore of the sea",
+      "on the roof of a house",
+      "at the city gate"
+     ],
+     "answerIndex": 0,
+     "ref": "Matthew 4:5",
+     "text": "Then the devil took him into the holy city. He set him on the pinnacle of the temple,"
+    },
+    {
+     "id": "matthew-4-1-11-q4",
+     "question": "What did Jesus say to the devil?",
+     "options": [
+      "Get behind me, Satan!",
+      "You have no power here!",
+      "Leave me in peace, tempter!",
+      "Go back to the wilderness!"
+     ],
+     "answerIndex": 0,
+     "ref": "Matthew 4:10",
+     "text": "Then Jesus said to him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "tByJRh9OpDM",
+   "slug": "matthew-4-1-11",
    "book": "Matthew"
   },
   {
@@ -3354,6 +5250,454 @@
    "book": "Matthew"
   },
   {
+   "id": "short-matthew-25-31-46",
+   "title": "Matthew 25:31–46",
+   "blurb": "The Sheep and the Goats",
+   "passage": "Matthew 25:31–46",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/vOJRETd-gQk",
+     "label": "Watch the Short for Matthew 25:31–46"
+    }
+   ],
+   "questions": [
+    {
+     "id": "matthew-25-31-46-q1",
+     "question": "How will the Son of Man separate the nations?",
+     "options": [
+      "as a farmer separates the wheat from the weeds",
+      "as a shepherd separates the sheep from the goats",
+      "as a potter separates the clay",
+      "as a fisherman separates the fish"
+     ],
+     "answerIndex": 1,
+     "ref": "Matthew 25:32",
+     "text": "Before him all the nations will be gathered, and he will separate them one from another, as a shepherd separates the sheep from the goats."
+    },
+    {
+     "id": "matthew-25-31-46-q2",
+     "question": "On which hand will he set the sheep?",
+     "options": [
+      "his right hand",
+      "beside the throne",
+      "his left hand",
+      "before the angels"
+     ],
+     "answerIndex": 0,
+     "ref": "Matthew 25:33",
+     "text": "He will set the sheep on his right hand, but the goats on the left."
+    },
+    {
+     "id": "matthew-25-31-46-q3",
+     "question": "What did the King say the righteous did when he was a stranger?",
+     "options": [
+      "you fed me",
+      "you took me in",
+      "you gave me a coat",
+      "you opened your door"
+     ],
+     "answerIndex": 1,
+     "ref": "Matthew 25:35",
+     "text": "for I was hungry and you gave me food to eat. I was thirsty and you gave me drink. I was a stranger and you took me in."
+    },
+    {
+     "id": "matthew-25-31-46-q4",
+     "question": "Into what will these go away?",
+     "options": [
+      "eternal punishment",
+      "a far country",
+      "eternal darkness",
+      "the wilderness"
+     ],
+     "answerIndex": 0,
+     "ref": "Matthew 25:46",
+     "text": "These will go away into eternal punishment, but the righteous into eternal life.”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "vOJRETd-gQk",
+   "slug": "matthew-25-31-46",
+   "book": "Matthew"
+  },
+  {
+   "id": "short-matthew-28-1-10",
+   "title": "Matthew 28:1–10",
+   "blurb": "The Resurrection of Jesus",
+   "passage": "Matthew 28:1–10",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/QPnFAFQJM3k",
+     "label": "Watch the Short for Matthew 28:1–10"
+    }
+   ],
+   "questions": [
+    {
+     "id": "matthew-28-1-10-q1",
+     "question": "Who came to see the tomb as it began to dawn on the first day of the week?",
+     "options": [
+      "Mary Magdalene and the other Mary",
+      "Mary and Martha",
+      "Joanna and Salome",
+      "Peter and John"
+     ],
+     "answerIndex": 0,
+     "ref": "Matthew 28:1",
+     "text": "Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb."
+    },
+    {
+     "id": "matthew-28-1-10-q2",
+     "question": "What happened when an angel of the Lord descended from the sky?",
+     "options": [
+      "a loud trumpet sounded",
+      "the sky grew dark",
+      "there was a great earthquake",
+      "there was a great storm"
+     ],
+     "answerIndex": 2,
+     "ref": "Matthew 28:2",
+     "text": "Behold, there was a great earthquake, for an angel of the Lord descended from the sky and came and rolled away the stone from the door and sat on it."
+    },
+    {
+     "id": "matthew-28-1-10-q3",
+     "question": "What did the angel tell the women?",
+     "options": [
+      "Go back to your homes",
+      "Don’t be afraid",
+      "Come closer to me",
+      "Stay here and watch"
+     ],
+     "answerIndex": 1,
+     "ref": "Matthew 28:5",
+     "text": "The angel answered the women, “Don’t be afraid, for I know that you seek Jesus, who has been crucified."
+    },
+    {
+     "id": "matthew-28-1-10-q4",
+     "question": "How did the women depart from the tomb?",
+     "options": [
+      "with sorrow and tears",
+      "quietly and slowly",
+      "with fear and great joy",
+      "with doubt and wonder"
+     ],
+     "answerIndex": 2,
+     "ref": "Matthew 28:8",
+     "text": "They departed quickly from the tomb with fear and great joy, and ran to bring his disciples word."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "QPnFAFQJM3k",
+   "slug": "matthew-28-1-10",
+   "book": "Matthew"
+  },
+  {
+   "id": "short-mark-1-1-15",
+   "title": "Mark 1:1–15",
+   "blurb": "John the Baptist and Jesus' Baptism",
+   "passage": "Mark 1:1–15",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/r8feHm_4pZ4",
+     "label": "Watch the Short for Mark 1:1–15"
+    },
+    {
+     "url": "/books/mark/",
+     "label": "Watch the complete book of Mark"
+    }
+   ],
+   "questions": [
+    {
+     "id": "mark-1-1-15-q1",
+     "question": "Where did John come baptizing?",
+     "options": [
+      "in the wilderness",
+      "in Bethany",
+      "in Jerusalem",
+      "in Nazareth"
+     ],
+     "answerIndex": 0,
+     "ref": "Mark 1:4",
+     "text": "John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins."
+    },
+    {
+     "id": "mark-1-1-15-q2",
+     "question": "What did John eat?",
+     "options": [
+      "barley and honey",
+      "figs and olives",
+      "locusts and wild honey",
+      "bread and fish"
+     ],
+     "answerIndex": 2,
+     "ref": "Mark 1:6",
+     "text": "John was clothed with camel’s hair and a leather belt around his waist. He ate locusts and wild honey."
+    },
+    {
+     "id": "mark-1-1-15-q3",
+     "question": "With what will he who is mightier than John baptize?",
+     "options": [
+      "the Holy Spirit",
+      "oil",
+      "fire",
+      "the word"
+     ],
+     "answerIndex": 0,
+     "ref": "Mark 1:8",
+     "text": "I baptized you in water, but he will baptize you in the Holy Spirit.”"
+    },
+    {
+     "id": "mark-1-1-15-q4",
+     "question": "How many days was Jesus in the wilderness, tempted by Satan?",
+     "options": [
+      "thirty days",
+      "seven days",
+      "twelve days",
+      "forty days"
+     ],
+     "answerIndex": 3,
+     "ref": "Mark 1:13",
+     "text": "He was there in the wilderness forty days, tempted by Satan. He was with the wild animals; and the angels were serving him."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "r8feHm_4pZ4",
+   "slug": "mark-1-1-15",
+   "book": "Mark"
+  },
+  {
+   "id": "short-mark-2-1-12",
+   "title": "Mark 2:1–12",
+   "blurb": "Jesus Heals a Paralytic",
+   "passage": "Mark 2:1–12",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/200l-x8WzrE",
+     "label": "Watch the Short for Mark 2:1–12"
+    },
+    {
+     "url": "/books/mark/",
+     "label": "Watch the complete book of Mark"
+    }
+   ],
+   "questions": [
+    {
+     "id": "mark-2-1-12-q1",
+     "question": "Into which town had Jesus entered again?",
+     "options": [
+      "Jerusalem",
+      "Bethsaida",
+      "Capernaum",
+      "Nazareth"
+     ],
+     "answerIndex": 2,
+     "ref": "Mark 2:1",
+     "text": "When he entered again into Capernaum after some days, it was heard that he was at home."
+    },
+    {
+     "id": "mark-2-1-12-q2",
+     "question": "How many people came, carrying a paralytic?",
+     "options": [
+      "Four people",
+      "Two people",
+      "Three people",
+      "Five people"
+     ],
+     "answerIndex": 0,
+     "ref": "Mark 2:3",
+     "text": "Four people came, carrying a paralytic to him."
+    },
+    {
+     "id": "mark-2-1-12-q3",
+     "question": "What did they remove when they could not come near him for the crowd?",
+     "options": [
+      "the wall",
+      "the roof",
+      "the window",
+      "the gate"
+     ],
+     "answerIndex": 1,
+     "ref": "Mark 2:4",
+     "text": "When they could not come near to him for the crowd, they removed the roof where he was. When they had broken it up, they let down the mat that the paralytic was lying on."
+    },
+    {
+     "id": "mark-2-1-12-q4",
+     "question": "What did Jesus say to the paralytic first?",
+     "options": [
+      "Son, your faith has healed you.",
+      "Son, rise up and walk.",
+      "Son, go home in peace.",
+      "Son, your sins are forgiven you."
+     ],
+     "answerIndex": 3,
+     "ref": "Mark 2:5",
+     "text": "Jesus, seeing their faith, said to the paralytic, “Son, your sins are forgiven you.”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "200l-x8WzrE",
+   "slug": "mark-2-1-12",
+   "book": "Mark"
+  },
+  {
+   "id": "short-mark-4-30-41",
+   "title": "Mark 4:30–41",
+   "blurb": "The Mustard Seed and Jesus Calms the Storm",
+   "passage": "Mark 4:30–41",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/9EG6RMZh3_U",
+     "label": "Watch the Short for Mark 4:30–41"
+    },
+    {
+     "url": "/books/mark/",
+     "label": "Watch the complete book of Mark"
+    }
+   ],
+   "questions": [
+    {
+     "id": "mark-4-30-41-q1",
+     "question": "What is God’s Kingdom like?",
+     "options": [
+      "a fig tree",
+      "a vine",
+      "a grain of mustard seed",
+      "a seed of wheat"
+     ],
+     "answerIndex": 2,
+     "ref": "Mark 4:31",
+     "text": "It’s like a grain of mustard seed, which, when it is sown in the earth, though it is less than all the seeds that are on the earth,"
+    },
+    {
+     "id": "mark-4-30-41-q2",
+     "question": "Who can lodge under its shadow?",
+     "options": [
+      "the travelers on the road",
+      "the children of the village",
+      "the beasts of the field",
+      "the birds of the sky"
+     ],
+     "answerIndex": 3,
+     "ref": "Mark 4:32",
+     "text": "yet when it is sown, grows up and becomes greater than all the herbs, and puts out great branches, so that the birds of the sky can lodge under its shadow.”"
+    },
+    {
+     "id": "mark-4-30-41-q3",
+     "question": "Where was Jesus, asleep on the cushion?",
+     "options": [
+      "beside the sail",
+      "in the middle of the boat",
+      "in the bow",
+      "in the stern"
+     ],
+     "answerIndex": 3,
+     "ref": "Mark 4:38",
+     "text": "He himself was in the stern, asleep on the cushion; and they woke him up and asked him, “Teacher, don’t you care that we are dying?”"
+    },
+    {
+     "id": "mark-4-30-41-q4",
+     "question": "What did Jesus say to the sea?",
+     "options": [
+      "Be quiet and rest!",
+      "Cease, O wind!",
+      "Peace! Be still!",
+      "Be calm, O waves!"
+     ],
+     "answerIndex": 2,
+     "ref": "Mark 4:39",
+     "text": "He awoke and rebuked the wind, and said to the sea, “Peace! Be still!” The wind ceased and there was a great calm."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "9EG6RMZh3_U",
+   "slug": "mark-4-30-41",
+   "book": "Mark"
+  },
+  {
+   "id": "short-mark-6-30-44",
+   "title": "Mark 6:30–44",
+   "blurb": "Jesus Feeds the Five Thousand",
+   "passage": "Mark 6:30–44",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/AWI3VQgTYgY",
+     "label": "Watch the Short for Mark 6:30–44"
+    },
+    {
+     "url": "/books/mark/",
+     "label": "Watch the complete book of Mark"
+    }
+   ],
+   "questions": [
+    {
+     "id": "mark-6-30-44-q1",
+     "question": "Why did Jesus have compassion on the great multitude?",
+     "options": [
+      "they were like sheep without a shepherd",
+      "they were sick and poor",
+      "they were hungry and tired",
+      "they were lost in the wilderness"
+     ],
+     "answerIndex": 0,
+     "ref": "Mark 6:34",
+     "text": "Jesus came out, saw a great multitude, and he had compassion on them because they were like sheep without a shepherd; and he began to teach them many things."
+    },
+    {
+     "id": "mark-6-30-44-q2",
+     "question": "How many loaves and fish did they have?",
+     "options": [
+      "Five, and three fish",
+      "Seven, and two fish",
+      "Five, and two fish",
+      "Two, and five fish"
+     ],
+     "answerIndex": 2,
+     "ref": "Mark 6:38",
+     "text": "He said to them, “How many loaves do you have? Go see.” When they knew, they said, “Five, and two fish.”"
+    },
+    {
+     "id": "mark-6-30-44-q3",
+     "question": "On what did everyone sit down in groups?",
+     "options": [
+      "the hillside",
+      "the dry ground",
+      "the green grass",
+      "the sand"
+     ],
+     "answerIndex": 2,
+     "ref": "Mark 6:39",
+     "text": "He commanded them that everyone should sit down in groups on the green grass."
+    },
+    {
+     "id": "mark-6-30-44-q4",
+     "question": "How many baskets full of broken pieces did they take up?",
+     "options": [
+      "five baskets",
+      "twelve baskets",
+      "seven baskets",
+      "ten baskets"
+     ],
+     "answerIndex": 1,
+     "ref": "Mark 6:43",
+     "text": "They took up twelve baskets full of broken pieces and also of the fish."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "AWI3VQgTYgY",
+   "slug": "mark-6-30-44",
+   "book": "Mark"
+  },
+  {
    "id": "short-luke-1-26-38",
    "title": "Luke 1:26–38",
    "blurb": "The Angel Gabriel Visits Mary",
@@ -3426,6 +5770,78 @@
    "book": "Luke"
   },
   {
+   "id": "short-luke-1-39-56",
+   "title": "Luke 1:39–56",
+   "blurb": "Mary Visits Elizabeth",
+   "passage": "Luke 1:39–56",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/w_jtkGums6k",
+     "label": "Watch the Short for Luke 1:39–56"
+    }
+   ],
+   "questions": [
+    {
+     "id": "luke-1-39-56-q1",
+     "question": "Where did Mary go with haste?",
+     "options": [
+      "into Jerusalem",
+      "into the hill country",
+      "into the wilderness",
+      "into the city of Nazareth"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 1:39",
+     "text": "Mary arose in those days and went into the hill country with haste, into a city of Judah,"
+    },
+    {
+     "id": "luke-1-39-56-q2",
+     "question": "Whose house did Mary enter?",
+     "options": [
+      "the house of Simeon",
+      "the house of Zacharias",
+      "the house of Joseph",
+      "the house of her parents"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 1:40",
+     "text": "and entered into the house of Zacharias and greeted Elizabeth."
+    },
+    {
+     "id": "luke-1-39-56-q3",
+     "question": "What did the baby do when Elizabeth heard Mary’s greeting?",
+     "options": [
+      "was still in her womb",
+      "moved for fear",
+      "leaped in her womb",
+      "cried out"
+     ],
+     "answerIndex": 2,
+     "ref": "Luke 1:41",
+     "text": "When Elizabeth heard Mary’s greeting, the baby leaped in her womb; and Elizabeth was filled with the Holy Spirit."
+    },
+    {
+     "id": "luke-1-39-56-q4",
+     "question": "How long did Mary stay with Elizabeth?",
+     "options": [
+      "about three months",
+      "about three days",
+      "about three weeks",
+      "about six months"
+     ],
+     "answerIndex": 0,
+     "ref": "Luke 1:56",
+     "text": "Mary stayed with her about three months, and then returned to her house."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "w_jtkGums6k",
+   "slug": "luke-1-39-56",
+   "book": "Luke"
+  },
+  {
    "id": "short-luke-2-1-14",
    "title": "Luke 2:1–14",
    "blurb": "The Birth of Jesus",
@@ -3495,6 +5911,222 @@
    "backLabel": "More Short quizzes",
    "videoId": "JxhB2xoiNkU",
    "slug": "luke-2-1-14",
+   "book": "Luke"
+  },
+  {
+   "id": "short-luke-2-41-52",
+   "title": "Luke 2:41–52",
+   "blurb": "The Boy Jesus in the Temple",
+   "passage": "Luke 2:41–52",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/yfXJ5hMwhmA",
+     "label": "Watch the Short for Luke 2:41–52"
+    }
+   ],
+   "questions": [
+    {
+     "id": "luke-2-41-52-q1",
+     "question": "To which feast did his parents go every year in Jerusalem?",
+     "options": [
+      "the feast of Booths",
+      "the feast of Weeks",
+      "the feast of Trumpets",
+      "the feast of the Passover"
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 2:41",
+     "text": "His parents went every year to Jerusalem at the feast of the Passover."
+    },
+    {
+     "id": "luke-2-41-52-q2",
+     "question": "How old was Jesus when they went up to Jerusalem?",
+     "options": [
+      "twelve years old",
+      "eight years old",
+      "thirteen years old",
+      "ten years old"
+     ],
+     "answerIndex": 0,
+     "ref": "Luke 2:42",
+     "text": "When he was twelve years old, they went up to Jerusalem according to the custom of the feast;"
+    },
+    {
+     "id": "luke-2-41-52-q3",
+     "question": "After how many days did they find him in the temple?",
+     "options": [
+      "three days",
+      "seven days",
+      "five days",
+      "two days"
+     ],
+     "answerIndex": 0,
+     "ref": "Luke 2:46",
+     "text": "After three days they found him in the temple, sitting in the middle of the teachers, both listening to them and asking them questions."
+    },
+    {
+     "id": "luke-2-41-52-q4",
+     "question": "In what did Jesus increase?",
+     "options": [
+      "wisdom and stature",
+      "grace and power",
+      "knowledge and riches",
+      "strength and courage"
+     ],
+     "answerIndex": 0,
+     "ref": "Luke 2:52",
+     "text": "And Jesus increased in wisdom and stature, and in favor with God and men."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "yfXJ5hMwhmA",
+   "slug": "luke-2-41-52",
+   "book": "Luke"
+  },
+  {
+   "id": "short-luke-4-16-30",
+   "title": "Luke 4:16–30",
+   "blurb": "Jesus Rejected at Nazareth",
+   "passage": "Luke 4:16–30",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/enB5v_maBZM",
+     "label": "Watch the Short for Luke 4:16–30"
+    }
+   ],
+   "questions": [
+    {
+     "id": "luke-4-16-30-q1",
+     "question": "Where did Jesus stand up to read on the Sabbath day?",
+     "options": [
+      "the synagogue",
+      "the marketplace",
+      "the hillside",
+      "the temple"
+     ],
+     "answerIndex": 0,
+     "ref": "Luke 4:16",
+     "text": "He came to Nazareth, where he had been brought up. He entered, as was his custom, into the synagogue on the Sabbath day, and stood up to read."
+    },
+    {
+     "id": "luke-4-16-30-q2",
+     "question": "Whose book was handed to him?",
+     "options": [
+      "the prophet Isaiah",
+      "the prophet Elijah",
+      "Moses",
+      "the prophet Jeremiah"
+     ],
+     "answerIndex": 0,
+     "ref": "Luke 4:17",
+     "text": "The book of the prophet Isaiah was handed to him. He opened the book, and found the place where it was written,"
+    },
+    {
+     "id": "luke-4-16-30-q3",
+     "question": "What did Jesus say about a prophet?",
+     "options": [
+      "every prophet is honored in his hometown",
+      "a prophet speaks only to kings",
+      "a prophet must live in Jerusalem",
+      "no prophet is acceptable in his hometown"
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 4:24",
+     "text": "He said, “Most certainly I tell you, no prophet is acceptable in his hometown."
+    },
+    {
+     "id": "luke-4-16-30-q4",
+     "question": "Who was the only leper cleansed in the time of Elisha the prophet?",
+     "options": [
+      "Gehazi, the servant",
+      "Naaman, the Syrian",
+      "a widow of Zarephath",
+      "the king of Israel"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 4:27",
+     "text": "There were many lepers in Israel in the time of Elisha the prophet, yet not one of them was cleansed, except Naaman, the Syrian.”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "enB5v_maBZM",
+   "slug": "luke-4-16-30",
+   "book": "Luke"
+  },
+  {
+   "id": "short-luke-7-36-50",
+   "title": "Luke 7:36–50",
+   "blurb": "The Woman Who Anointed Jesus",
+   "passage": "Luke 7:36–50",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/jqUmkXzlo1E",
+     "label": "Watch the Short for Luke 7:36–50"
+    }
+   ],
+   "questions": [
+    {
+     "id": "luke-7-36-50-q1",
+     "question": "What did the woman bring into the Pharisee’s house?",
+     "options": [
+      "a flask of wine",
+      "a jar of water",
+      "a basket of bread",
+      "an alabaster jar of ointment"
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 7:37",
+     "text": "Behold, a woman in the city who was a sinner, when she knew that he was reclining in the Pharisee’s house, brought an alabaster jar of ointment."
+    },
+    {
+     "id": "luke-7-36-50-q2",
+     "question": "With what did she wipe his feet?",
+     "options": [
+      "a linen cloth",
+      "the edge of her robe",
+      "the hair of her head",
+      "a soft towel"
+     ],
+     "answerIndex": 2,
+     "ref": "Luke 7:38",
+     "text": "Standing behind at his feet weeping, she began to wet his feet with her tears, and she wiped them with the hair of her head, kissed his feet, and anointed them with the ointment."
+    },
+    {
+     "id": "luke-7-36-50-q3",
+     "question": "What was the name of the Pharisee who had invited him?",
+     "options": [
+      "Nicodemus",
+      "Zacchaeus",
+      "Jairus",
+      "Simon"
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 7:40",
+     "text": "Jesus answered him, “Simon, I have something to tell you.” He said, “Teacher, say on.”"
+    },
+    {
+     "id": "luke-7-36-50-q4",
+     "question": "What did Jesus say to the woman at the end?",
+     "options": [
+      "Your tears have saved you. Go in hope.",
+      "Your love has saved you. Go in joy.",
+      "Rise up and follow me.",
+      "Your faith has saved you. Go in peace."
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 7:50",
+     "text": "He said to the woman, “Your faith has saved you. Go in peace.”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "jqUmkXzlo1E",
+   "slug": "luke-7-36-50",
    "book": "Luke"
   },
   {
@@ -3652,6 +6284,78 @@
    "backLabel": "More Short quizzes",
    "videoId": "2ayhgPAivHw",
    "slug": "luke-10-25-37",
+   "book": "Luke"
+  },
+  {
+   "id": "short-luke-11-1-13",
+   "title": "Luke 11:1–13",
+   "blurb": "Jesus Teaches Us to Pray",
+   "passage": "Luke 11:1–13",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/_vWQXNsAsTg",
+     "label": "Watch the Short for Luke 11:1–13"
+    }
+   ],
+   "questions": [
+    {
+     "id": "luke-11-1-13-q1",
+     "question": "What did one of his disciples ask Jesus?",
+     "options": [
+      "Lord, teach us the law",
+      "Lord, teach us to pray",
+      "Lord, show us the Father",
+      "Lord, teach us to fast"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 11:1",
+     "text": "When he finished praying in a certain place, one of his disciples said to him, “Lord, teach us to pray, just as John also taught his disciples.”"
+    },
+    {
+     "id": "luke-11-1-13-q2",
+     "question": "What does the prayer ask God to give us day by day?",
+     "options": [
+      "our daily bread",
+      "our daily water",
+      "our daily peace",
+      "our daily strength"
+     ],
+     "answerIndex": 0,
+     "ref": "Luke 11:3",
+     "text": "Give us day by day our daily bread."
+    },
+    {
+     "id": "luke-11-1-13-q3",
+     "question": "What did the friend at midnight ask to borrow?",
+     "options": [
+      "a jar of oil",
+      "a cup of wine",
+      "two fish",
+      "three loaves of bread"
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 11:5",
+     "text": "He said to them, “Which of you, if you go to a friend at midnight and tell him, ‘Friend, lend me three loaves of bread,"
+    },
+    {
+     "id": "luke-11-1-13-q4",
+     "question": "What will the heavenly Father give to those who ask him?",
+     "options": [
+      "long life",
+      "the Holy Spirit",
+      "a new name",
+      "great riches"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 11:13",
+     "text": "If you then, being evil, know how to give good gifts to your children, how much more will your heavenly Father give the Holy Spirit to those who ask him?”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "_vWQXNsAsTg",
+   "slug": "luke-11-1-13",
    "book": "Luke"
   },
   {
@@ -3825,6 +6529,78 @@
    "book": "Luke"
   },
   {
+   "id": "short-luke-22-39-53",
+   "title": "Luke 22:39–53",
+   "blurb": "Jesus Prays at the Mount of Olives",
+   "passage": "Luke 22:39–53",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/fZMwlA55Vkk",
+     "label": "Watch the Short for Luke 22:39–53"
+    }
+   ],
+   "questions": [
+    {
+     "id": "luke-22-39-53-q1",
+     "question": "Where did Jesus go, as his custom was?",
+     "options": [
+      "the Mount of Zion",
+      "the Mount of Olives",
+      "the temple courts",
+      "the city of Bethany"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 22:39",
+     "text": "He came out and went, as his custom was, to the Mount of Olives. His disciples also followed him."
+    },
+    {
+     "id": "luke-22-39-53-q2",
+     "question": "What did Jesus pray?",
+     "options": [
+      "let your angels guard me",
+      "let my disciples stay awake",
+      "not my will, but yours, be done",
+      "let this hour pass from me"
+     ],
+     "answerIndex": 2,
+     "ref": "Luke 22:42",
+     "text": "saying, “Father, if you are willing, remove this cup from me. Nevertheless, not my will, but yours, be done.”"
+    },
+    {
+     "id": "luke-22-39-53-q3",
+     "question": "What did his sweat become like?",
+     "options": [
+      "great drops of blood",
+      "running water",
+      "drops of rain",
+      "morning dew"
+     ],
+     "answerIndex": 0,
+     "ref": "Luke 22:44",
+     "text": "Being in agony, he prayed more earnestly. His sweat became like great drops of blood falling down on the ground."
+    },
+    {
+     "id": "luke-22-39-53-q4",
+     "question": "Who was leading the crowd that came to Jesus?",
+     "options": [
+      "Peter, one of the twelve",
+      "one of the elders",
+      "a captain of the temple",
+      "Judas, one of the twelve"
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 22:47",
+     "text": "While he was still speaking, a crowd appeared. He who was called Judas, one of the twelve, was leading them. He came near to Jesus to kiss him."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "fZMwlA55Vkk",
+   "slug": "luke-22-39-53",
+   "book": "Luke"
+  },
+  {
    "id": "short-luke-23-33-46",
    "title": "Luke 23:33–46",
    "blurb": "The Crucifixion",
@@ -3907,6 +6683,150 @@
    "backLabel": "More Short quizzes",
    "videoId": "VPf-5dQiJq4",
    "slug": "luke-23-33-46",
+   "book": "Luke"
+  },
+  {
+   "id": "short-luke-24-1-12",
+   "title": "Luke 24:1–12",
+   "blurb": "The Empty Tomb",
+   "passage": "Luke 24:1–12",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/iGcYM-LsLuo",
+     "label": "Watch the Short for Luke 24:1–12"
+    }
+   ],
+   "questions": [
+    {
+     "id": "luke-24-1-12-q1",
+     "question": "What did they find rolled away from the tomb?",
+     "options": [
+      "the great door",
+      "the stone",
+      "the seal",
+      "the linen cloth"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 24:2",
+     "text": "They found the stone rolled away from the tomb."
+    },
+    {
+     "id": "luke-24-1-12-q2",
+     "question": "What did the two men say to them?",
+     "options": [
+      "Why did you bring these spices?",
+      "Why do you seek the living among the dead?",
+      "Why do you weep at this tomb?",
+      "Why have you come so early?"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 24:5",
+     "text": "Becoming terrified, they bowed their faces down to the earth. The men said to them, “Why do you seek the living among the dead?"
+    },
+    {
+     "id": "luke-24-1-12-q3",
+     "question": "Who were the women who told these things to the apostles?",
+     "options": [
+      "Elizabeth, Anna, and Joanna",
+      "Mary Magdalene, Joanna, and Mary the mother of James",
+      "Mary, Martha, and Susanna",
+      "Martha, Mary, and Salome"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 24:10",
+     "text": "Now they were Mary Magdalene, Joanna, and Mary the mother of James. The other women with them told these things to the apostles."
+    },
+    {
+     "id": "luke-24-1-12-q4",
+     "question": "Who got up and ran to the tomb?",
+     "options": [
+      "John",
+      "Cleopas",
+      "Andrew",
+      "Peter"
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 24:12",
+     "text": "But Peter got up and ran to the tomb. Stooping and looking in, he saw the strips of linen lying by themselves, and he departed to his home, wondering what had happened."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "iGcYM-LsLuo",
+   "slug": "luke-24-1-12",
+   "book": "Luke"
+  },
+  {
+   "id": "short-luke-24-13-27",
+   "title": "Luke 24:13–27",
+   "blurb": "The Road to Emmaus",
+   "passage": "Luke 24:13–27",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/ODPHWletDT8",
+     "label": "Watch the Short for Luke 24:13–27"
+    }
+   ],
+   "questions": [
+    {
+     "id": "luke-24-13-27-q1",
+     "question": "To what village were two of them going?",
+     "options": [
+      "Jericho",
+      "Emmaus",
+      "Cana",
+      "Bethany"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 24:13",
+     "text": "Behold, two of them were going that very day to a village named Emmaus, which was sixty stadia from Jerusalem."
+    },
+    {
+     "id": "luke-24-13-27-q2",
+     "question": "What were their eyes kept from doing?",
+     "options": [
+      "reading the Scriptures",
+      "seeing the road",
+      "looking at the sky",
+      "recognizing him"
+     ],
+     "answerIndex": 3,
+     "ref": "Luke 24:16",
+     "text": "But their eyes were kept from recognizing him."
+    },
+    {
+     "id": "luke-24-13-27-q3",
+     "question": "What was the name of one of the two?",
+     "options": [
+      "Simon",
+      "Cleopas",
+      "Nathanael",
+      "Thomas"
+     ],
+     "answerIndex": 1,
+     "ref": "Luke 24:18",
+     "text": "One of them, named Cleopas, answered him, “Are you the only stranger in Jerusalem who doesn’t know the things which have happened there in these days?”"
+    },
+    {
+     "id": "luke-24-13-27-q4",
+     "question": "Beginning from Moses and from all the prophets, what did Jesus do?",
+     "options": [
+      "he taught them a new prayer",
+      "he opened their eyes to see him",
+      "he explained to them in all the Scriptures the things concerning himself",
+      "he told them to return to Galilee"
+     ],
+     "answerIndex": 2,
+     "ref": "Luke 24:27",
+     "text": "Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "ODPHWletDT8",
+   "slug": "luke-24-13-27",
    "book": "Luke"
   },
   {
@@ -10144,6 +13064,234 @@
    "book": "John"
   },
   {
+   "id": "short-philippians-2-1-16",
+   "title": "Philippians 2:1–16",
+   "blurb": "The Humility of Christ",
+   "passage": "Philippians 2:1–16",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/yQBHnjudSd4",
+     "label": "Watch the Short for Philippians 2:1–16"
+    },
+    {
+     "url": "/books/philippians/",
+     "label": "Watch the complete book of Philippians"
+    }
+   ],
+   "questions": [
+    {
+     "id": "philippians-2-1-16-q1",
+     "question": "How should each one count others?",
+     "options": [
+      "as his own brothers",
+      "equal to himself",
+      "better than himself",
+      "as fellow servants"
+     ],
+     "answerIndex": 2,
+     "ref": "Philippians 2:3",
+     "text": "doing nothing through rivalry or through conceit, but in humility, each counting others better than himself;"
+    },
+    {
+     "id": "philippians-2-1-16-q2",
+     "question": "What form did Christ take, emptying himself?",
+     "options": [
+      "the form of a priest",
+      "the form of a servant",
+      "the form of an angel",
+      "the form of a king"
+     ],
+     "answerIndex": 1,
+     "ref": "Philippians 2:7",
+     "text": "but emptied himself, taking the form of a servant, being made in the likeness of men."
+    },
+    {
+     "id": "philippians-2-1-16-q3",
+     "question": "To what point did he humble himself, becoming obedient?",
+     "options": [
+      "death, yes, the death of the cross",
+      "prison and shame",
+      "suffering and exile",
+      "death, yes, the death of a servant"
+     ],
+     "answerIndex": 0,
+     "ref": "Philippians 2:8",
+     "text": "And being found in human form, he humbled himself, becoming obedient to the point of death, yes, the death of the cross."
+    },
+    {
+     "id": "philippians-2-1-16-q4",
+     "question": "What should every tongue confess?",
+     "options": [
+      "that Jesus is the King",
+      "that the Father is holy",
+      "that Jesus Christ is Lord",
+      "that God is one"
+     ],
+     "answerIndex": 2,
+     "ref": "Philippians 2:11",
+     "text": "and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "yQBHnjudSd4",
+   "slug": "philippians-2-1-16",
+   "book": "Philippians"
+  },
+  {
+   "id": "short-philippians-3-7-16",
+   "title": "Philippians 3:7–16",
+   "blurb": "Pressing On Toward the Goal",
+   "passage": "Philippians 3:7–16",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/TjD-SzdqnE0",
+     "label": "Watch the Short for Philippians 3:7–16"
+    },
+    {
+     "url": "/books/philippians/",
+     "label": "Watch the complete book of Philippians"
+    }
+   ],
+   "questions": [
+    {
+     "id": "philippians-3-7-16-q1",
+     "question": "How does Paul consider the things that were gain to him?",
+     "options": [
+      "as nothing to boast about",
+      "as a reason for joy",
+      "as a gift from God",
+      "as a loss for Christ"
+     ],
+     "answerIndex": 3,
+     "ref": "Philippians 3:7",
+     "text": "However, I consider those things that were gain to me as a loss for Christ."
+    },
+    {
+     "id": "philippians-3-7-16-q2",
+     "question": "What does he count all things, that he may gain Christ?",
+     "options": [
+      "nothing but dust",
+      "nothing but refuse",
+      "nothing but straw",
+      "nothing but loss"
+     ],
+     "answerIndex": 1,
+     "ref": "Philippians 3:8",
+     "text": "Yes most certainly, and I count all things to be a loss for the excellency of the knowledge of Christ Jesus, my Lord, for whom I suffered the loss of all things, and count them nothing but refuse, that I may gain Christ"
+    },
+    {
+     "id": "philippians-3-7-16-q3",
+     "question": "What does he forget?",
+     "options": [
+      "the things of yesterday",
+      "the things of the world",
+      "the things of the law",
+      "the things which are behind"
+     ],
+     "answerIndex": 3,
+     "ref": "Philippians 3:13",
+     "text": "Brothers, I don’t regard myself as yet having taken hold, but one thing I do: forgetting the things which are behind and stretching forward to the things which are before,"
+    },
+    {
+     "id": "philippians-3-7-16-q4",
+     "question": "Toward what does he press on?",
+     "options": [
+      "the goal for the prize of the high calling of God in Christ Jesus",
+      "the crown of righteousness",
+      "the finish of the race",
+      "the prize of eternal life"
+     ],
+     "answerIndex": 0,
+     "ref": "Philippians 3:14",
+     "text": "I press on toward the goal for the prize of the high calling of God in Christ Jesus."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "TjD-SzdqnE0",
+   "slug": "philippians-3-7-16",
+   "book": "Philippians"
+  },
+  {
+   "id": "short-philippians-4-4-13",
+   "title": "Philippians 4:4–13",
+   "blurb": "Rejoice in the Lord Always",
+   "passage": "Philippians 4:4–13",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/xkdfypC53r4",
+     "label": "Watch the Short for Philippians 4:4–13"
+    },
+    {
+     "url": "/books/philippians/",
+     "label": "Watch the complete book of Philippians"
+    }
+   ],
+   "questions": [
+    {
+     "id": "philippians-4-4-13-q1",
+     "question": "What does Paul say to do in the Lord always?",
+     "options": [
+      "Give thanks",
+      "Pray",
+      "Be strong",
+      "Rejoice"
+     ],
+     "answerIndex": 3,
+     "ref": "Philippians 4:4",
+     "text": "Rejoice in the Lord always! Again I will say, “Rejoice!”"
+    },
+    {
+     "id": "philippians-4-4-13-q2",
+     "question": "What will guard your hearts and your thoughts in Christ Jesus?",
+     "options": [
+      "the peace of God",
+      "the word of God",
+      "the Spirit of God",
+      "the love of God"
+     ],
+     "answerIndex": 0,
+     "ref": "Philippians 4:7",
+     "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus."
+    },
+    {
+     "id": "philippians-4-4-13-q3",
+     "question": "What has Paul learned in whatever state he is?",
+     "options": [
+      "to be patient in it",
+      "to be content in it",
+      "to be thankful in it",
+      "to be joyful in it"
+     ],
+     "answerIndex": 1,
+     "ref": "Philippians 4:11",
+     "text": "Not that I speak because of lack, for I have learned in whatever state I am, to be content in it."
+    },
+    {
+     "id": "philippians-4-4-13-q4",
+     "question": "Through whom can Paul do all things?",
+     "options": [
+      "God who guides me",
+      "the Lord who keeps me",
+      "Christ who strengthens me",
+      "the Spirit who helps me"
+     ],
+     "answerIndex": 2,
+     "ref": "Philippians 4:13",
+     "text": "I can do all things through Christ who strengthens me."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "xkdfypC53r4",
+   "slug": "philippians-4-4-13",
+   "book": "Philippians"
+  },
+  {
    "id": "short-james-1-2-5",
    "title": "James 1:2–5",
    "blurb": "Questions from this reading in the World English Bible.",
@@ -10372,6 +13520,158 @@
    "book": "James"
   },
   {
+   "id": "short-james-2-14-26",
+   "title": "James 2:14–26",
+   "blurb": "Faith and Works",
+   "passage": "James 2:14–26",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/hgCW7b3P9m0",
+     "label": "Watch the Short for James 2:14–26"
+    },
+    {
+     "url": "/books/james/",
+     "label": "Watch the complete book of James"
+    }
+   ],
+   "questions": [
+    {
+     "id": "james-2-14-26-q1",
+     "question": "What is faith if it has no works?",
+     "options": [
+      "weak but alive",
+      "dead in itself",
+      "small as a seed",
+      "hidden for a season"
+     ],
+     "answerIndex": 1,
+     "ref": "James 2:17",
+     "text": "Even so faith, if it has no works, is dead in itself."
+    },
+    {
+     "id": "james-2-14-26-q2",
+     "question": "Who also believe, and shudder?",
+     "options": [
+      "The prophets",
+      "The demons",
+      "The kings",
+      "The angels"
+     ],
+     "answerIndex": 1,
+     "ref": "James 2:19",
+     "text": "You believe that God is one. You do well. The demons also believe—and shudder."
+    },
+    {
+     "id": "james-2-14-26-q3",
+     "question": "What was Abraham called?",
+     "options": [
+      "the servant of God",
+      "the man of faith",
+      "the father of kings",
+      "the friend of God"
+     ],
+     "answerIndex": 3,
+     "ref": "James 2:23",
+     "text": "So the Scripture was fulfilled which says, “Abraham believed God, and it was accounted to him as righteousness,” and he was called the friend of God."
+    },
+    {
+     "id": "james-2-14-26-q4",
+     "question": "Who received the messengers and sent them out another way?",
+     "options": [
+      "Miriam the sister of Moses",
+      "Sarah the wife of Abraham",
+      "Rahab the prostitute",
+      "Deborah the prophetess"
+     ],
+     "answerIndex": 2,
+     "ref": "James 2:25",
+     "text": "In the same way, wasn’t Rahab the prostitute also justified by works when she received the messengers and sent them out another way?"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "hgCW7b3P9m0",
+   "slug": "james-2-14-26",
+   "book": "James"
+  },
+  {
+   "id": "short-james-3-1-12",
+   "title": "James 3:1–12",
+   "blurb": "Taming the Tongue",
+   "passage": "James 3:1–12",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/bZeeMnbr-8s",
+     "label": "Watch the Short for James 3:1–12"
+    },
+    {
+     "url": "/books/james/",
+     "label": "Watch the complete book of James"
+    }
+   ],
+   "questions": [
+    {
+     "id": "james-3-1-12-q1",
+     "question": "What do we put into the horses’ mouths so that they may obey us?",
+     "options": [
+      "ropes",
+      "rings",
+      "chains",
+      "bits"
+     ],
+     "answerIndex": 3,
+     "ref": "James 3:3",
+     "text": "Indeed, we put bits into the horses’ mouths so that they may obey us, and we guide their whole body."
+    },
+    {
+     "id": "james-3-1-12-q2",
+     "question": "What guides the ships, though they are so big?",
+     "options": [
+      "a long oar",
+      "a very small rudder",
+      "a great sail",
+      "a strong anchor"
+     ],
+     "answerIndex": 1,
+     "ref": "James 3:4",
+     "text": "Behold, the ships also, though they are so big and are driven by fierce winds, are yet guided by a very small rudder, wherever the pilot desires."
+    },
+    {
+     "id": "james-3-1-12-q3",
+     "question": "What can nobody tame?",
+     "options": [
+      "the tongue",
+      "the wind",
+      "the horse",
+      "the sea"
+     ],
+     "answerIndex": 0,
+     "ref": "James 3:8",
+     "text": "but nobody can tame the tongue. It is a restless evil, full of deadly poison."
+    },
+    {
+     "id": "james-3-1-12-q4",
+     "question": "Can a fig tree yield what?",
+     "options": [
+      "grapes",
+      "olives",
+      "almonds",
+      "dates"
+     ],
+     "answerIndex": 1,
+     "ref": "James 3:12",
+     "text": "Can a fig tree, my brothers, yield olives, or a vine figs? Thus no spring yields both salt water and fresh water."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "bZeeMnbr-8s",
+   "slug": "james-3-1-12",
+   "book": "James"
+  },
+  {
    "id": "short-james-4-7-10",
    "title": "James 4:7–10",
    "blurb": "\"Draw near to God, and he will draw near to you\"",
@@ -10521,6 +13821,82 @@
    "backLabel": "More Short quizzes",
    "videoId": "Trud5U5UX08",
    "slug": "revelation-3-20-22",
+   "book": "Revelation"
+  },
+  {
+   "id": "short-revelation-4-1-11",
+   "title": "Revelation 4:1–11",
+   "blurb": "The Throne in Heaven",
+   "passage": "Revelation 4:1–11",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/-Sv79ALOEXs",
+     "label": "Watch the Short for Revelation 4:1–11"
+    },
+    {
+     "url": "/books/revelation/",
+     "label": "Watch the complete book of Revelation"
+    }
+   ],
+   "questions": [
+    {
+     "id": "revelation-4-1-11-q1",
+     "question": "What did John see opened in heaven?",
+     "options": [
+      "a door",
+      "a scroll",
+      "a window",
+      "a cloud"
+     ],
+     "answerIndex": 0,
+     "ref": "Revelation 4:1",
+     "text": "After these things I looked and saw a door opened in heaven; and the first voice that I heard, like a trumpet speaking with me, was one saying, “Come up here, and I will show you the things which must happen after this.”"
+    },
+    {
+     "id": "revelation-4-1-11-q2",
+     "question": "How many elders were sitting around the throne?",
+     "options": [
+      "twelve elders",
+      "seven elders",
+      "seventy elders",
+      "twenty-four elders"
+     ],
+     "answerIndex": 3,
+     "ref": "Revelation 4:4",
+     "text": "Around the throne were twenty-four thrones. On the thrones were twenty-four elders sitting, dressed in white garments, with crowns of gold on their heads."
+    },
+    {
+     "id": "revelation-4-1-11-q3",
+     "question": "What was the first living creature like?",
+     "options": [
+      "a lion",
+      "a serpent",
+      "a bear",
+      "a horse"
+     ],
+     "answerIndex": 0,
+     "ref": "Revelation 4:7",
+     "text": "The first creature was like a lion, the second creature like a calf, the third creature had a face like a man, and the fourth was like a flying eagle."
+    },
+    {
+     "id": "revelation-4-1-11-q4",
+     "question": "How many wings does each of the four living creatures have?",
+     "options": [
+      "two wings",
+      "four wings",
+      "six wings",
+      "twelve wings"
+     ],
+     "answerIndex": 2,
+     "ref": "Revelation 4:8",
+     "text": "The four living creatures, each one of them having six wings, are full of eyes around and within. They have no rest day and night, saying, “Holy, holy, holy is the Lord God, the Almighty, who was and who is and who is to come!”"
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "-Sv79ALOEXs",
+   "slug": "revelation-4-1-11",
    "book": "Revelation"
   },
   {

@@ -70,7 +70,7 @@ assert 'id="video-search"' not in home and 'id="load-more"' not in home, "Old li
 assert 'href="styles.css"' in home and 'src="library.js"' not in home, "Unexpected UI assets"
 assert len(css)>8000 and '.hero' in css, "Editorial styles not published"
 assert home.count('class="product"')==len(featured), "Homepage product cards do not match featured merch items"
-assert "/merch/" in home and "Christmas sale" in home, "Homepage missing the merch-page sale link"
+assert "/merch/" in home and "Scripture shop" in home, "Homepage missing the merch-page shop link"
 shop, _=fetch("/merch/")
 assert merch["sale"]["headline"] in shop and merch["sale"]["subline"] in shop, "Live merch page missing the sale headline or subline"
 assert merch["sale"]["verse"] in shop and merch["sale"]["verseRef"] in shop, "Live merch page missing the Luke 2:10 line"

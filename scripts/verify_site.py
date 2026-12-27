@@ -206,7 +206,7 @@ verify('class="shop-cta" href="' + merch["shopUrl"] + '"' in shop and merch["sho
        "the merch section needs a prominent link to the whole storefront")
 verify("$" not in re.sub(r"<[^>]+>", " ", shop), "merch cards must not show prices")
 verify(merch["merchPageUrl"] in shop and merch["merchPageLinkLabel"] in shop, "homepage shop section needs a link to the merch page")
-verify('href="/merch/"' in html and "Christmas sale" in html, "homepage needs a Christmas sale link to the merch page")
+verify('href="/merch/"' in html and "Scripture shop" in html, "homepage needs a Scripture shop link to the merch page")
 
 merch_page = (SITE / "merch/index.html").read_text(encoding="utf-8")
 sale = merch["sale"]

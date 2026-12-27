@@ -151,7 +151,7 @@ function startStaticServer(dir) {
       assert.equal(await page.locator(`#shop .shop-cta[href='${merch.shopUrl}']:visible`).count(), 1,
         "The merch section needs one prominent link to the whole storefront");
       assert.ok(!(await page.locator("#shop").innerText()).includes("$"), "Merch must not show prices");
-      assert.ok((await page.locator("a[href='/merch/']").count()) >= 2, "Homepage needs Christmas sale links to /merch/");
+      assert.ok((await page.locator("a[href='/merch/']").count()) >= 2, "Homepage needs Scripture shop links to /merch/");
       assert.equal(await page.locator(`#shop a[href='${SUPPORT_URL}']`).count(), 0, "Merch must not contain the Buy Me a Coffee link");
       assert.equal(await page.locator(`a[href='${SUPPORT_URL}']`).count(), 1, "Expected exactly one Buy Me a Coffee link");
       assert.equal(await page.locator(`#support a[href='${SUPPORT_URL}']:visible`).count(), 1, "The support link belongs in the support section");
@@ -189,7 +189,7 @@ function startStaticServer(dir) {
           assert.deepEqual(await page.locator("#sale .product").evaluateAll(nodes => nodes.map(n => n.href)),
             merch.products.map(p => p.url), "/merch/ cards must follow merch.json order");
           assert.ok((await page.locator("#sale-heading").innerText()).includes(merch.sale.headline),
-            "/merch/ needs the Christmas sale headline");
+            "/merch/ needs the Scripture shop headline");
           assert.ok((await page.content()).includes(merch.sale.subline) && (await page.content()).includes(merch.sale.verse),
             "/merch/ needs the approved subline and Luke 2:10 line");
           if (merch.sale.pricesLive) {
