@@ -3313,6 +3313,54 @@
      "label": "1 John Chapter 5"
     }
    ]
+  },
+  {
+   "bibleBook": "Esther",
+   "slug": "esther",
+   "videoId": "F3cneQCKYtA",
+   "summary": "The full book of Esther tells how a young Jewish woman became queen of Persia and, with her cousin Mordecai, risked her life to save her people from Haman's plot to destroy them. It ends with the deliverance remembered in the feast of Purim.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Esther Chapter 1"
+    },
+    {
+     "t": 270,
+     "label": "Esther Chapter 2"
+    },
+    {
+     "t": 577,
+     "label": "Esther Chapter 3"
+    },
+    {
+     "t": 794,
+     "label": "Esther Chapter 4"
+    },
+    {
+     "t": 990,
+     "label": "Esther Chapter 5"
+    },
+    {
+     "t": 1170,
+     "label": "Esther Chapter 6"
+    },
+    {
+     "t": 1346,
+     "label": "Esther Chapter 7"
+    },
+    {
+     "t": 1482,
+     "label": "Esther Chapter 8"
+    },
+    {
+     "t": 1727,
+     "label": "Esther Chapter 9"
+    },
+    {
+     "t": 2110,
+     "label": "Esther Chapter 10"
+    }
+   ]
   }
  ]
 }
