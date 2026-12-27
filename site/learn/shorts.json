@@ -2466,6 +2466,82 @@
    "book": "Ruth"
   },
   {
+   "id": "short-job-1-1-12",
+   "title": "Job 1:1–12",
+   "blurb": "Job's Prosperity and Satan's Challenge",
+   "passage": "Job 1:1–12",
+   "videos": [
+    {
+     "url": "https://www.youtube.com/shorts/cOlAh4dngNM",
+     "label": "Watch the Short for Job 1:1–12"
+    },
+    {
+     "url": "/books/job/",
+     "label": "Watch the complete book of Job"
+    }
+   ],
+   "questions": [
+    {
+     "id": "job-1-1-12-q1",
+     "question": "In what land was Job?",
+     "options": [
+      "the land of Canaan",
+      "the land of Uz",
+      "the land of Egypt",
+      "the land of Edom"
+     ],
+     "answerIndex": 1,
+     "ref": "Job 1:1",
+     "text": "There was a man in the land of Uz, whose name was Job. That man was blameless and upright, and one who feared God, and turned away from evil."
+    },
+    {
+     "id": "job-1-1-12-q2",
+     "question": "How many sons and daughters were born to Job?",
+     "options": [
+      "twelve sons and three daughters",
+      "three sons and seven daughters",
+      "seven sons and three daughters",
+      "seven sons and seven daughters"
+     ],
+     "answerIndex": 2,
+     "ref": "Job 1:2",
+     "text": "There were born to him seven sons and three daughters."
+    },
+    {
+     "id": "job-1-1-12-q3",
+     "question": "Who also came among God's sons when they came to present themselves before the LORD?",
+     "options": [
+      "Satan",
+      "a messenger",
+      "an angel",
+      "a prophet"
+     ],
+     "answerIndex": 0,
+     "ref": "Job 1:6",
+     "text": "Now on the day when God’s sons came to present themselves before the LORD, Satan also came among them."
+    },
+    {
+     "id": "job-1-1-12-q4",
+     "question": "What did the LORD tell Satan not to stretch out his hand on?",
+     "options": [
+      "his servants",
+      "his children",
+      "himself",
+      "his livestock"
+     ],
+     "answerIndex": 2,
+     "ref": "Job 1:12",
+     "text": "The LORD said to Satan, “Behold, all that he has is in your power. Only on himself don’t stretch out your hand.” So Satan went out from the presence of the LORD."
+    }
+   ],
+   "lead": "Watch the Short to hear these verses read aloud, word for word from the World English Bible:",
+   "backUrl": "/learn/shorts/",
+   "backLabel": "More Short quizzes",
+   "videoId": "cOlAh4dngNM",
+   "slug": "job-1-1-12",
+   "book": "Job"
+  },
+  {
    "id": "short-job-1-13-22",
    "title": "Job 1:13–22",
    "blurb": "Job's Losses and Worship",

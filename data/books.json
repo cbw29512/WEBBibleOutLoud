@@ -3361,6 +3361,43 @@
      "label": "Esther Chapter 10"
     }
    ]
+  },
+  {
+   "bibleBook": "Micah",
+   "slug": "micah",
+   "videoId": "YMiHWzMrD7Y",
+   "summary": "The full book of Micah warns Israel and Judah of judgment for their sins and promises a ruler to come from Bethlehem. It sums up what the LORD requires: to act justly, love mercy and walk humbly with God.",
+   "durationSeconds": 1235,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Micah Chapter 1"
+    },
+    {
+     "t": 187,
+     "label": "Micah Chapter 2"
+    },
+    {
+     "t": 342,
+     "label": "Micah Chapter 3"
+    },
+    {
+     "t": 475,
+     "label": "Micah Chapter 4"
+    },
+    {
+     "t": 650,
+     "label": "Micah Chapter 5"
+    },
+    {
+     "t": 806,
+     "label": "Micah Chapter 6"
+    },
+    {
+     "t": 976,
+     "label": "Micah Chapter 7"
+    }
+   ]
   }
  ]
 }
