@@ -3459,6 +3459,62 @@
      "label": "Hebrews Chapter 13"
     }
    ]
+  },
+  {
+   "bibleBook": "Daniel",
+   "slug": "daniel",
+   "videoId": "cprnXiPgyOs",
+   "summary": "The full book of Daniel tells of Daniel and his friends staying faithful in Babylon: the fiery furnace, the writing on the wall, and the lions' den. It ends with Daniel's visions of kingdoms to come and the everlasting kingdom of God.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Daniel Chapter 1"
+    },
+    {
+     "t": 230,
+     "label": "Daniel Chapter 2"
+    },
+    {
+     "t": 810,
+     "label": "Daniel Chapter 3"
+    },
+    {
+     "t": 1233,
+     "label": "Daniel Chapter 4"
+    },
+    {
+     "t": 1722,
+     "label": "Daniel Chapter 5"
+    },
+    {
+     "t": 2124,
+     "label": "Daniel Chapter 6"
+    },
+    {
+     "t": 2486,
+     "label": "Daniel Chapter 7"
+    },
+    {
+     "t": 2858,
+     "label": "Daniel Chapter 8"
+    },
+    {
+     "t": 3190,
+     "label": "Daniel Chapter 9"
+    },
+    {
+     "t": 3570,
+     "label": "Daniel Chapter 10"
+    },
+    {
+     "t": 3821,
+     "label": "Daniel Chapter 11"
+    },
+    {
+     "t": 4409,
+     "label": "Daniel Chapter 12"
+    }
+   ]
   }
  ]
 }
