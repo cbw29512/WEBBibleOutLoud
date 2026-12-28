@@ -1,7 +1,7 @@
 {
   "description": "All currently public uploads with Bible-reference metadata. Complete books, Shorts, longer passages, and curated Greatest Bible Stories are shown in canonical scripture order.",
   "sourceChannel": "https://www.youtube.com/@WEBBibleOutLoud?sub_confirmation=1",
-  "lastSynced": "2026-12-21",
+  "lastSynced": "2026-12-28",
   "featuredShorts": 12,
   "videos": [
     {
@@ -2839,6 +2839,270 @@
       "chapter": 1,
       "verse": 1,
       "scope": "book"
+    },
+    {
+      "title": "1 Timothy 1–6 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
+      "url": "https://youtu.be/AamcCKBj8Do",
+      "type": "long",
+      "publishedAt": "2026-12-28T18:00:10Z",
+      "bibleBook": "1 Timothy",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Psalm 86:1–17 — A Prayer of David | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/ivQdqEum3Mc",
+      "type": "short",
+      "publishedAt": "2026-12-28T17:00:03Z",
+      "bibleBook": "Psalms",
+      "chapter": 86,
+      "verse": 1
+    },
+    {
+      "title": "1 Corinthians for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/4TP-Pwdjwog",
+      "type": "long",
+      "publishedAt": "2026-12-28T14:00:15Z",
+      "bibleBook": "1 Corinthians",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "1 Corinthians 1–16 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
+      "url": "https://youtu.be/o5g8tYjU_zc",
+      "type": "long",
+      "publishedAt": "2026-12-28T12:00:24Z",
+      "bibleBook": "1 Corinthians",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Mark 9:2–13 — The Transfiguration | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/PnmWJLVuU8E",
+      "type": "short",
+      "publishedAt": "2026-12-28T11:00:23Z",
+      "bibleBook": "Mark",
+      "chapter": 9,
+      "verse": 2
+    },
+    {
+      "title": "Psalm 116:1–19 — I Love the LORD | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/oaj5OiPMLj8",
+      "type": "short",
+      "publishedAt": "2026-12-28T05:00:02Z",
+      "bibleBook": "Psalms",
+      "chapter": 116,
+      "verse": 1
+    },
+    {
+      "title": "Exodus 15:1–13 — The Song of Moses | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/KsVkZx-61ro",
+      "type": "short",
+      "publishedAt": "2026-12-27T23:00:02Z",
+      "bibleBook": "Exodus",
+      "chapter": 15,
+      "verse": 1
+    },
+    {
+      "title": "Proverbs 8:22–36 — Wisdom Beside the Creator | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/dubbvVLJWPU",
+      "type": "short",
+      "publishedAt": "2026-12-27T17:00:26Z",
+      "bibleBook": "Proverbs",
+      "chapter": 8,
+      "verse": 22
+    },
+    {
+      "title": "Luke 1:39–56 — Mary Visits Elizabeth | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/w_jtkGums6k",
+      "type": "short",
+      "publishedAt": "2026-12-26T23:00:29Z",
+      "bibleBook": "Luke",
+      "chapter": 1,
+      "verse": 39
+    },
+    {
+      "title": "Mark 2:1–12 — Jesus Heals a Paralytic | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/200l-x8WzrE",
+      "type": "short",
+      "publishedAt": "2026-12-26T17:00:17Z",
+      "bibleBook": "Mark",
+      "chapter": 2,
+      "verse": 1
+    },
+    {
+      "title": "Psalm 90:1–17 — Teach Us to Count Our Days | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/VdV0FlDGDI8",
+      "type": "short",
+      "publishedAt": "2026-12-26T16:52:24Z",
+      "bibleBook": "Psalms",
+      "chapter": 90,
+      "verse": 1
+    },
+    {
+      "title": "Joshua 1:1–9 — Be Strong and Courageous | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/iTSKwYdbVC0",
+      "type": "short",
+      "publishedAt": "2026-12-26T16:25:09Z",
+      "bibleBook": "Joshua",
+      "chapter": 1,
+      "verse": 1
+    },
+    {
+      "title": "Mark 4:30–41 — The Mustard Seed and Jesus Calms the Storm | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/9EG6RMZh3_U",
+      "type": "short",
+      "publishedAt": "2026-12-25T23:00:01Z",
+      "bibleBook": "Mark",
+      "chapter": 4,
+      "verse": 30
+    },
+    {
+      "title": "Philippians 4:4–13 — Rejoice in the Lord Always | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/xkdfypC53r4",
+      "type": "short",
+      "publishedAt": "2026-12-25T17:00:31Z",
+      "bibleBook": "Philippians",
+      "chapter": 4,
+      "verse": 4
+    },
+    {
+      "title": "Mark 6:30–44 — Jesus Feeds the Five Thousand | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/AWI3VQgTYgY",
+      "type": "short",
+      "publishedAt": "2026-12-25T11:00:23Z",
+      "bibleBook": "Mark",
+      "chapter": 6,
+      "verse": 30
+    },
+    {
+      "title": "Ruth 3:1–13 — Ruth at the Threshing Floor | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/dxPGdBoxS5w",
+      "type": "short",
+      "publishedAt": "2026-12-25T05:00:33Z",
+      "bibleBook": "Ruth",
+      "chapter": 3,
+      "verse": 1
+    },
+    {
+      "title": "Joshua 6:12–20 — The Walls of Jericho Fall | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/G4uS8Alswxs",
+      "type": "short",
+      "publishedAt": "2026-12-24T23:00:39Z",
+      "bibleBook": "Joshua",
+      "chapter": 6,
+      "verse": 12
+    },
+    {
+      "title": "Joshua 3:9–17 — Crossing the Jordan | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/YZvgelyN3Os",
+      "type": "short",
+      "publishedAt": "2026-12-24T17:00:08Z",
+      "bibleBook": "Joshua",
+      "chapter": 3,
+      "verse": 9
+    },
+    {
+      "title": "Numbers 21:1–9 — The Bronze Serpent | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/mJNsZw87d9I",
+      "type": "short",
+      "publishedAt": "2026-12-24T11:00:20Z",
+      "bibleBook": "Numbers",
+      "chapter": 21,
+      "verse": 1
+    },
+    {
+      "title": "Exodus 32:1–14 — The Golden Calf | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/G4WqMmLJpUE",
+      "type": "short",
+      "publishedAt": "2026-12-24T05:00:17Z",
+      "bibleBook": "Exodus",
+      "chapter": 32,
+      "verse": 1
+    },
+    {
+      "title": "Exodus 17:1–7 — Water from the Rock | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/8O3XnIgYs4k",
+      "type": "short",
+      "publishedAt": "2026-12-23T23:00:26Z",
+      "bibleBook": "Exodus",
+      "chapter": 17,
+      "verse": 1
+    },
+    {
+      "title": "Exodus 12:1–14 — The Passover Lamb | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/fsCojQFLf7Y",
+      "type": "short",
+      "publishedAt": "2026-12-23T17:00:05Z",
+      "bibleBook": "Exodus",
+      "chapter": 12,
+      "verse": 1
+    },
+    {
+      "title": "Exodus 7:14–24 — The Nile Turned to Blood | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/enOjbuseDm4",
+      "type": "short",
+      "publishedAt": "2026-12-23T11:00:01Z",
+      "bibleBook": "Exodus",
+      "chapter": 7,
+      "verse": 14
+    },
+    {
+      "title": "Exodus 5:1–9 — Let My People Go | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/4pV0Aj_gBEA",
+      "type": "short",
+      "publishedAt": "2026-12-23T05:00:26Z",
+      "bibleBook": "Exodus",
+      "chapter": 5,
+      "verse": 1
+    },
+    {
+      "title": "Philippians 3:7–16 — Pressing On Toward the Goal | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/TjD-SzdqnE0",
+      "type": "short",
+      "publishedAt": "2026-12-22T23:00:04Z",
+      "bibleBook": "Philippians",
+      "chapter": 3,
+      "verse": 7
+    },
+    {
+      "title": "Ecclesiastes 12:1–14 — Remember Your Creator | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/omrKrIzJJJ8",
+      "type": "short",
+      "publishedAt": "2026-12-22T17:00:13Z",
+      "bibleBook": "Ecclesiastes",
+      "chapter": 12,
+      "verse": 1
+    },
+    {
+      "title": "Proverbs 31:10–31 — A Worthy Woman | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/gLwgVURSYa8",
+      "type": "short",
+      "publishedAt": "2026-12-22T11:00:36Z",
+      "bibleBook": "Proverbs",
+      "chapter": 31,
+      "verse": 10
+    },
+    {
+      "title": "Job 38:1–18 — The LORD Answers Job from the Whirlwind | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/e4WrUQYFviQ",
+      "type": "short",
+      "publishedAt": "2026-12-22T05:00:36Z",
+      "bibleBook": "Job",
+      "chapter": 38,
+      "verse": 1
+    },
+    {
+      "title": "James 3:1–12 — Taming the Tongue | WEB Bible Read Along #Shorts",
+      "url": "https://youtube.com/shorts/bZeeMnbr-8s",
+      "type": "short",
+      "publishedAt": "2026-12-21T23:00:13Z",
+      "bibleBook": "James",
+      "chapter": 3,
+      "verse": 1
     }
   ],
   "storyCollectionNote": "The curated stories currently have video coverage from the Gospel of John only. This is not a claim that other biblical stories have no available text."
