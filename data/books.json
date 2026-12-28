@@ -3515,6 +3515,110 @@
      "label": "Daniel Chapter 12"
     }
    ]
+  },
+  {
+   "bibleBook": "1 Corinthians",
+   "slug": "1-corinthians",
+   "videoId": "o5g8tYjU_zc",
+   "summary": "The full book of 1 Corinthians is Paul's letter to a divided church in Corinth, answering their questions about divisions, marriage, worship and spiritual gifts. It includes the great chapter on love and the teaching on the resurrection of the dead.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "1 Corinthians Chapter 1"
+    },
+    {
+     "t": 264,
+     "label": "1 Corinthians Chapter 2"
+    },
+    {
+     "t": 412,
+     "label": "1 Corinthians Chapter 3"
+    },
+    {
+     "t": 609,
+     "label": "1 Corinthians Chapter 4"
+    },
+    {
+     "t": 816,
+     "label": "1 Corinthians Chapter 5"
+    },
+    {
+     "t": 949,
+     "label": "1 Corinthians Chapter 6"
+    },
+    {
+     "t": 1144,
+     "label": "1 Corinthians Chapter 7"
+    },
+    {
+     "t": 1548,
+     "label": "1 Corinthians Chapter 8"
+    },
+    {
+     "t": 1669,
+     "label": "1 Corinthians Chapter 9"
+    },
+    {
+     "t": 1926,
+     "label": "1 Corinthians Chapter 10"
+    },
+    {
+     "t": 2203,
+     "label": "1 Corinthians Chapter 11"
+    },
+    {
+     "t": 2486,
+     "label": "1 Corinthians Chapter 12"
+    },
+    {
+     "t": 2743,
+     "label": "1 Corinthians Chapter 13"
+    },
+    {
+     "t": 2864,
+     "label": "1 Corinthians Chapter 14"
+    },
+    {
+     "t": 3233,
+     "label": "1 Corinthians Chapter 15"
+    },
+    {
+     "t": 3708,
+     "label": "1 Corinthians Chapter 16"
+    }
+   ]
+  },
+  {
+   "bibleBook": "1 Timothy",
+   "slug": "1-timothy",
+   "videoId": "AamcCKBj8Do",
+   "summary": "The full book of 1 Timothy is Paul's letter to his younger coworker Timothy about leading the church in Ephesus: sound teaching, prayer, and qualities for overseers and deacons. He urges Timothy to fight the good fight of faith.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "1 Timothy Chapter 1"
+    },
+    {
+     "t": 189,
+     "label": "1 Timothy Chapter 2"
+    },
+    {
+     "t": 303,
+     "label": "1 Timothy Chapter 3"
+    },
+    {
+     "t": 435,
+     "label": "1 Timothy Chapter 4"
+    },
+    {
+     "t": 573,
+     "label": "1 Timothy Chapter 5"
+    },
+    {
+     "t": 783,
+     "label": "1 Timothy Chapter 6"
+    }
+   ]
   }
  ]
 }
