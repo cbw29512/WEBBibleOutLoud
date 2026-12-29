@@ -3691,6 +3691,54 @@
    "summary": "The full book of Philemon is Paul's short personal letter asking Philemon to welcome back Onesimus, a runaway slave who had become a believer, no longer as a slave but as a dear brother.",
    "durationSeconds": 201,
    "chapters": []
+  },
+  {
+   "bibleBook": "Ezra",
+   "slug": "ezra",
+   "videoId": "wkl8_O9Ub0Q",
+   "summary": "The full book of Ezra tells of the Jews returning from exile in Babylon under the decree of Cyrus and rebuilding the temple in Jerusalem despite opposition. Later, Ezra the scribe comes to teach the law and calls the people back to faithfulness.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Ezra Chapter 1"
+    },
+    {
+     "t": 140,
+     "label": "Ezra Chapter 2"
+    },
+    {
+     "t": 610,
+     "label": "Ezra Chapter 3"
+    },
+    {
+     "t": 816,
+     "label": "Ezra Chapter 4"
+    },
+    {
+     "t": 1104,
+     "label": "Ezra Chapter 5"
+    },
+    {
+     "t": 1314,
+     "label": "Ezra Chapter 6"
+    },
+    {
+     "t": 1613,
+     "label": "Ezra Chapter 7"
+    },
+    {
+     "t": 1935,
+     "label": "Ezra Chapter 8"
+    },
+    {
+     "t": 2325,
+     "label": "Ezra Chapter 9"
+    },
+    {
+     "t": 2559,
+     "label": "Ezra Chapter 10"
+    }
+   ]
   }
  ]
 }
