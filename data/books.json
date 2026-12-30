@@ -3779,6 +3779,66 @@
      "label": "Song of Solomon Chapter 8"
     }
    ]
+  },
+  {
+   "bibleBook": "Nehemiah",
+   "slug": "nehemiah",
+   "videoId": "Cak2UQxZh0g",
+   "summary": "The full book of Nehemiah follows Nehemiah, cupbearer to the king of Persia, as he returns to Jerusalem to rebuild its broken walls in the face of fierce opposition. With the walls finished, Ezra reads the law to the people and they renew their covenant with God.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Nehemiah Chapter 1"
+    },
+    {
+     "t": 148,
+     "label": "Nehemiah Chapter 2"
+    },
+    {
+     "t": 409,
+     "label": "Nehemiah Chapter 3"
+    },
+    {
+     "t": 788,
+     "label": "Nehemiah Chapter 4"
+    },
+    {
+     "t": 1047,
+     "label": "Nehemiah Chapter 5"
+    },
+    {
+     "t": 1301,
+     "label": "Nehemiah Chapter 6"
+    },
+    {
+     "t": 1523,
+     "label": "Nehemiah Chapter 7"
+    },
+    {
+     "t": 2059,
+     "label": "Nehemiah Chapter 8"
+    },
+    {
+     "t": 2329,
+     "label": "Nehemiah Chapter 9"
+    },
+    {
+     "t": 2855,
+     "label": "Nehemiah Chapter 10"
+    },
+    {
+     "t": 3165,
+     "label": "Nehemiah Chapter 11"
+    },
+    {
+     "t": 3498,
+     "label": "Nehemiah Chapter 12"
+    },
+    {
+     "t": 3943,
+     "label": "Nehemiah Chapter 13"
+    }
+   ]
   }
  ]
 }
