@@ -3839,6 +3839,78 @@
      "label": "Nehemiah Chapter 13"
     }
    ]
+  },
+  {
+   "bibleBook": "Romans",
+   "slug": "romans",
+   "videoId": "dw0Q-x3If0Q",
+   "summary": "The full book of Romans is Paul's letter to the believers in Rome, setting out the Good News: all have sinned, and all who believe are made right with God by faith in Jesus Christ. It speaks of life in the Spirit, nothing separating us from the love of God, and how to live as a living sacrifice.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Romans Chapter 1"
+    },
+    {
+     "t": 304,
+     "label": "Romans Chapter 2"
+    },
+    {
+     "t": 557,
+     "label": "Romans Chapter 3"
+    },
+    {
+     "t": 822,
+     "label": "Romans Chapter 4"
+    },
+    {
+     "t": 1056,
+     "label": "Romans Chapter 5"
+    },
+    {
+     "t": 1255,
+     "label": "Romans Chapter 6"
+    },
+    {
+     "t": 1456,
+     "label": "Romans Chapter 7"
+    },
+    {
+     "t": 1696,
+     "label": "Romans Chapter 8"
+    },
+    {
+     "t": 2058,
+     "label": "Romans Chapter 9"
+    },
+    {
+     "t": 2349,
+     "label": "Romans Chapter 10"
+    },
+    {
+     "t": 2536,
+     "label": "Romans Chapter 11"
+    },
+    {
+     "t": 2877,
+     "label": "Romans Chapter 12"
+    },
+    {
+     "t": 3064,
+     "label": "Romans Chapter 13"
+    },
+    {
+     "t": 3217,
+     "label": "Romans Chapter 14"
+    },
+    {
+     "t": 3470,
+     "label": "Romans Chapter 15"
+    },
+    {
+     "t": 3770,
+     "label": "Romans Chapter 16"
+    }
+   ]
   }
  ]
 }
