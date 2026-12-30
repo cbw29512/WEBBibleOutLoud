@@ -3739,6 +3739,46 @@
      "label": "Ezra Chapter 10"
     }
    ]
+  },
+  {
+   "bibleBook": "Song of Solomon",
+   "slug": "song-of-solomon",
+   "videoId": "mhSdDkN0saU",
+   "summary": "The full book of the Song of Solomon is a poem of love between a bride and her beloved, told in their own voices with friends answering. It celebrates love that is as strong as death.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Song of Solomon Chapter 1"
+    },
+    {
+     "t": 140,
+     "label": "Song of Solomon Chapter 2"
+    },
+    {
+     "t": 294,
+     "label": "Song of Solomon Chapter 3"
+    },
+    {
+     "t": 404,
+     "label": "Song of Solomon Chapter 4"
+    },
+    {
+     "t": 570,
+     "label": "Song of Solomon Chapter 5"
+    },
+    {
+     "t": 746,
+     "label": "Song of Solomon Chapter 6"
+    },
+    {
+     "t": 872,
+     "label": "Song of Solomon Chapter 7"
+    },
+    {
+     "t": 996,
+     "label": "Song of Solomon Chapter 8"
+    }
+   ]
   }
  ]
 }
