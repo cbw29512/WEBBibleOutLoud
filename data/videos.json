@@ -3413,6 +3413,36 @@
       "chapter": 1,
       "verse": 1,
       "scope": "book"
+    },
+    {
+      "title": "Daniel 3 & 6 — The Fiery Furnace & Daniel in the Lions' Den | Audio Bible With Text (WEB, No Music)",
+      "url": "https://youtu.be/9j0q2j4lDr0",
+      "type": "long",
+      "publishedAt": "2026-12-31T22:30:20Z",
+      "bibleBook": "Daniel",
+      "chapter": 3,
+      "verse": 1,
+      "scope": "passage"
+    },
+    {
+      "title": "2 Samuel for Sleep — Voice Only, Black Screen | Full Book Audio Bible (WEB, No Music)",
+      "url": "https://youtu.be/IV_HcofgjW4",
+      "type": "long",
+      "publishedAt": "2026-12-31T22:00:08Z",
+      "bibleBook": "2 Samuel",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "book"
+    },
+    {
+      "title": "Exodus 1–2 — Birth of Moses & Escape from Egypt | Audio Bible With Text, Every Verse (WEB, No Music)",
+      "url": "https://youtu.be/p0f_mR6Vh9I",
+      "type": "long",
+      "publishedAt": "2026-12-31T20:00:15Z",
+      "bibleBook": "Exodus",
+      "chapter": 1,
+      "verse": 1,
+      "scope": "passage"
     }
   ],
   "storyCollectionNote": "The curated stories currently have video coverage from the Gospel of John only. This is not a claim that other biblical stories have no available text."
