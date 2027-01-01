@@ -1568,7 +1568,7 @@
   {
    "bibleBook": "Luke",
    "slug": "luke",
-   "videoId": "RYJQgQz6hxc",
+   "videoId": "KrpsdMUl_dU",
    "summary": "Luke begins with the births of John the Baptist and Jesus, and follows Jesus through Galilee as he teaches, heals, and welcomes outsiders. He tells the parables of the good Samaritan, the lost sheep, and the prodigal son, then goes up to Jerusalem, where he is crucified and raised; the book ends with him meeting his disciples and ascending.",
    "chapters": [
     {
@@ -4201,6 +4201,126 @@
     {
      "t": 8666,
      "label": "1 Kings Chapter 22"
+    }
+   ]
+  },
+  {
+   "bibleBook": "Acts",
+   "slug": "acts",
+   "videoId": "cre_Erl2B3A",
+   "summary": "The full book of Acts begins with Jesus' ascension and the Holy Spirit poured out at Pentecost, then follows the apostles as the Good News spreads from Jerusalem. It tells of Peter, Stephen and Paul's journeys, and ends with Paul preaching in Rome.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "Acts Chapter 1"
+    },
+    {
+     "t": 257,
+     "label": "Acts Chapter 2"
+    },
+    {
+     "t": 668,
+     "label": "Acts Chapter 3"
+    },
+    {
+     "t": 917,
+     "label": "Acts Chapter 4"
+    },
+    {
+     "t": 1255,
+     "label": "Acts Chapter 5"
+    },
+    {
+     "t": 1651,
+     "label": "Acts Chapter 6"
+    },
+    {
+     "t": 1797,
+     "label": "Acts Chapter 7"
+    },
+    {
+     "t": 2354,
+     "label": "Acts Chapter 8"
+    },
+    {
+     "t": 2704,
+     "label": "Acts Chapter 9"
+    },
+    {
+     "t": 3103,
+     "label": "Acts Chapter 10"
+    },
+    {
+     "t": 3542,
+     "label": "Acts Chapter 11"
+    },
+    {
+     "t": 3803,
+     "label": "Acts Chapter 12"
+    },
+    {
+     "t": 4061,
+     "label": "Acts Chapter 13"
+    },
+    {
+     "t": 4554,
+     "label": "Acts Chapter 14"
+    },
+    {
+     "t": 4806,
+     "label": "Acts Chapter 15"
+    },
+    {
+     "t": 5178,
+     "label": "Acts Chapter 16"
+    },
+    {
+     "t": 5558,
+     "label": "Acts Chapter 17"
+    },
+    {
+     "t": 5901,
+     "label": "Acts Chapter 18"
+    },
+    {
+     "t": 6180,
+     "label": "Acts Chapter 19"
+    },
+    {
+     "t": 6575,
+     "label": "Acts Chapter 20"
+    },
+    {
+     "t": 6924,
+     "label": "Acts Chapter 21"
+    },
+    {
+     "t": 7340,
+     "label": "Acts Chapter 22"
+    },
+    {
+     "t": 7630,
+     "label": "Acts Chapter 23"
+    },
+    {
+     "t": 7984,
+     "label": "Acts Chapter 24"
+    },
+    {
+     "t": 8229,
+     "label": "Acts Chapter 25"
+    },
+    {
+     "t": 8518,
+     "label": "Acts Chapter 26"
+    },
+    {
+     "t": 8828,
+     "label": "Acts Chapter 27"
+    },
+    {
+     "t": 9237,
+     "label": "Acts Chapter 28"
     }
    ]
   }
