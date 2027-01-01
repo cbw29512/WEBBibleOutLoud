@@ -510,15 +510,14 @@
       "scope": "book"
     },
     {
-      "title": "Matthew 1–28 — The Book of Matthew, Full Book | Audio Bible With Text, Every Verse (WEB, No Music)",
-      "url": "https://youtu.be/EnHSjYIjNJ0",
+      "title": "Matthew 1–28 | Full Book Read Aloud | World English Bible | Black Screen Read Along",
+      "url": "https://youtu.be/UZ6zxY-zsFg",
       "type": "long",
-      "publishedAt": "2026-11-30T17:18:10Z",
+      "publishedAt": "2027-01-01T18:00:22Z",
       "bibleBook": "Matthew",
       "chapter": 1,
       "verse": 1,
-      "scope": "book",
-      "status": "coming_soon"
+      "scope": "book"
     },
     {
       "title": "Luke 15:11–21 — The Prodigal Son, Part 1 | WEB Bible Read Along #Shorts",
@@ -3479,6 +3478,26 @@
       "publishedAt": "2027-01-01T01:00:00Z",
       "bibleBook": "Matthew",
       "chapter": 3,
+      "verse": 1,
+      "scope": "passage"
+    },
+    {
+      "title": "Exodus 7–11 — The Ten Plagues of Egypt | Audio Bible With Text, Every Verse (WEB, No Music)",
+      "url": "https://youtu.be/PeZa6nwMpUw",
+      "type": "long",
+      "publishedAt": "2027-01-01T20:00:02Z",
+      "bibleBook": "Exodus",
+      "chapter": 7,
+      "verse": 1,
+      "scope": "passage"
+    },
+    {
+      "title": "Matthew 13 — Parables of the Kingdom | Audio Bible With Text, Every Verse (WEB, No Music)",
+      "url": "https://youtu.be/Gt845d-VUCk",
+      "type": "long",
+      "publishedAt": "2027-01-01T16:00:32Z",
+      "bibleBook": "Matthew",
+      "chapter": 13,
       "verse": 1,
       "scope": "passage"
     }
