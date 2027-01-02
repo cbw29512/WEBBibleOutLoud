@@ -4323,6 +4323,138 @@
      "label": "Acts Chapter 28"
     }
    ]
+  },
+  {
+   "bibleBook": "1 Samuel",
+   "slug": "1-samuel",
+   "videoId": "8jGsMuaLbCo",
+   "summary": "The full book of 1 Samuel tells of Hannah's prayer and the birth of Samuel, Israel's demand for a king, and the reign of Saul. It follows young David, from his victory over Goliath through years of running from Saul, and ends with Saul's death on Mount Gilboa.",
+   "chapters": [
+    {
+     "t": 0,
+     "label": "1 Samuel Chapter 1"
+    },
+    {
+     "t": 293,
+     "label": "1 Samuel Chapter 2"
+    },
+    {
+     "t": 711,
+     "label": "1 Samuel Chapter 3"
+    },
+    {
+     "t": 933,
+     "label": "1 Samuel Chapter 4"
+    },
+    {
+     "t": 1213,
+     "label": "1 Samuel Chapter 5"
+    },
+    {
+     "t": 1367,
+     "label": "1 Samuel Chapter 6"
+    },
+    {
+     "t": 1641,
+     "label": "1 Samuel Chapter 7"
+    },
+    {
+     "t": 1835,
+     "label": "1 Samuel Chapter 8"
+    },
+    {
+     "t": 2041,
+     "label": "1 Samuel Chapter 9"
+    },
+    {
+     "t": 2412,
+     "label": "1 Samuel Chapter 10"
+    },
+    {
+     "t": 2730,
+     "label": "1 Samuel Chapter 11"
+    },
+    {
+     "t": 2910,
+     "label": "1 Samuel Chapter 12"
+    },
+    {
+     "t": 3201,
+     "label": "1 Samuel Chapter 13"
+    },
+    {
+     "t": 3477,
+     "label": "1 Samuel Chapter 14"
+    },
+    {
+     "t": 4101,
+     "label": "1 Samuel Chapter 15"
+    },
+    {
+     "t": 4480,
+     "label": "1 Samuel Chapter 16"
+    },
+    {
+     "t": 4752,
+     "label": "1 Samuel Chapter 17"
+    },
+    {
+     "t": 5386,
+     "label": "1 Samuel Chapter 18"
+    },
+    {
+     "t": 5705,
+     "label": "1 Samuel Chapter 19"
+    },
+    {
+     "t": 5981,
+     "label": "1 Samuel Chapter 20"
+    },
+    {
+     "t": 6467,
+     "label": "1 Samuel Chapter 21"
+    },
+    {
+     "t": 6654,
+     "label": "1 Samuel Chapter 22"
+    },
+    {
+     "t": 6942,
+     "label": "1 Samuel Chapter 23"
+    },
+    {
+     "t": 7265,
+     "label": "1 Samuel Chapter 24"
+    },
+    {
+     "t": 7508,
+     "label": "1 Samuel Chapter 25"
+    },
+    {
+     "t": 8041,
+     "label": "1 Samuel Chapter 26"
+    },
+    {
+     "t": 8368,
+     "label": "1 Samuel Chapter 27"
+    },
+    {
+     "t": 8517,
+     "label": "1 Samuel Chapter 28"
+    },
+    {
+     "t": 8835,
+     "label": "1 Samuel Chapter 29"
+    },
+    {
+     "t": 8990,
+     "label": "1 Samuel Chapter 30"
+    },
+    {
+     "t": 9349,
+     "label": "1 Samuel Chapter 31"
+    }
+   ]
   }
  ]
 }
